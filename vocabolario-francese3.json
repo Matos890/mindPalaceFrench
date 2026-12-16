@@ -1,0 +1,682 @@
+{
+  "exportedAt": "2026-12-01T21:06:11.951Z",
+  "app": "Atelier Français",
+  "items": [
+    {
+      "id": "v_1796143999108_irzv",
+      "french": "enfoncer",
+      "meaning": "spingere in profondità, sfondare",
+      "note": "",
+      "createdAt": 1796143999108
+    },
+    {
+      "id": "v_1796143669484_pees",
+      "french": "Les yeux cernés",
+      "meaning": "Gli occhi cerchiati, stanchi",
+      "note": "",
+      "createdAt": 1796143669484
+    },
+    {
+      "id": "v_1796143647717_2r3f",
+      "french": "éclat",
+      "meaning": "scheggia",
+      "note": "",
+      "createdAt": 1796143647717
+    },
+    {
+      "id": "v_1796143628457_asr2",
+      "french": "serviette",
+      "meaning": "fazzoletto",
+      "note": "",
+      "createdAt": 1796143628457
+    },
+    {
+      "id": "v_1796143307865_v8n4",
+      "french": "mouchoir",
+      "meaning": "fazzoletto",
+      "note": "",
+      "createdAt": 1796143307865
+    },
+    {
+      "id": "v_1796143189876_ved8",
+      "french": "les yeux écarquillés",
+      "meaning": "gli occhi sbarrati",
+      "note": "",
+      "createdAt": 1796143189876
+    },
+    {
+      "id": "v_1796142198824_0gvs",
+      "french": "véritablement",
+      "meaning": "per davvero",
+      "note": "",
+      "createdAt": 1796142198824
+    },
+    {
+      "id": "v_1796142133148_kej7",
+      "french": "la paume",
+      "meaning": "il palmo",
+      "note": "",
+      "createdAt": 1796142133148
+    },
+    {
+      "id": "v_1796141966801_gfki",
+      "french": "bouchée",
+      "meaning": "boccone",
+      "note": "",
+      "createdAt": 1796141966801
+    },
+    {
+      "id": "v_1796141728167_ahhp",
+      "french": "gémissement",
+      "meaning": "lamento, gemito",
+      "note": "",
+      "createdAt": 1796141728167
+    },
+    {
+      "id": "v_1796134331304_y16k",
+      "french": "à tout prix",
+      "meaning": "a tutti i costi",
+      "note": "",
+      "createdAt": 1796134331304
+    },
+    {
+      "id": "v_1796133651613_tryx",
+      "french": "plein à craquer",
+      "meaning": "strapieno, pieno zeppo",
+      "note": "",
+      "createdAt": 1796133651613
+    },
+    {
+      "id": "v_1796133635222_my1v",
+      "french": "craquer",
+      "meaning": "scricchiolare, crocchiare, cedere, strapparsi, rompersi",
+      "note": "",
+      "createdAt": 1796133635222
+    },
+    {
+      "id": "v_1796132625097_1nfm",
+      "french": "à ce moment là",
+      "meaning": "In quel momento",
+      "note": "",
+      "createdAt": 1796132625097
+    },
+    {
+      "id": "v_1796132599099_zlf6",
+      "french": "se décider",
+      "meaning": "decidersi",
+      "note": "",
+      "createdAt": 1796132599099
+    },
+    {
+      "id": "v_1796117316584_nfdz",
+      "french": "mécanicien",
+      "meaning": "meccanico",
+      "note": "",
+      "createdAt": 1796117316584
+    },
+    {
+      "id": "v_1796117188196_ns9l",
+      "french": "musicien",
+      "meaning": "musicista",
+      "note": "",
+      "createdAt": 1796117188196
+    },
+    {
+      "id": "v_1796117180085_s4ut",
+      "french": "informaticien",
+      "meaning": "informatico",
+      "note": "",
+      "createdAt": 1796117180085
+    },
+    {
+      "id": "v_1796117171542_bw0c",
+      "french": "fleuriste",
+      "meaning": "fioraio",
+      "note": "",
+      "createdAt": 1796117171542
+    },
+    {
+      "id": "v_1796054127652_edga",
+      "french": "Coup de foudre",
+      "meaning": "Colpo di fulmine",
+      "note": "",
+      "createdAt": 1796054127652
+    },
+    {
+      "id": "v_1796053180538_sevd",
+      "french": "À mesure que",
+      "meaning": "Man mano che",
+      "note": "",
+      "createdAt": 1796053180538
+    },
+    {
+      "id": "v_1796053160856_rk5b",
+      "french": "Oublier quelqu’un",
+      "meaning": "Scordarsi qualcuno",
+      "note": "NON OUBLIER DE",
+      "createdAt": 1796053160856
+    },
+    {
+      "id": "v_1796053119671_d240",
+      "french": "gicler",
+      "meaning": "spruzzare",
+      "note": "",
+      "createdAt": 1796053119671
+    },
+    {
+      "id": "v_1796053107602_xwrp",
+      "french": "Mettre au pied du mur",
+      "meaning": "Mettere con le spalle al muro",
+      "note": "",
+      "createdAt": 1796053107602
+    },
+    {
+      "id": "v_1796053094083_4y74",
+      "french": "le bout de la langue",
+      "meaning": "Sulla punta della lingua",
+      "note": "",
+      "createdAt": 1796053094083
+    },
+    {
+      "id": "v_1796053080125_dfse",
+      "french": "Tout au long de",
+      "meaning": "Durante",
+      "note": "",
+      "createdAt": 1796053080125
+    },
+    {
+      "id": "v_1796053062639_qk13",
+      "french": "En l’espace de",
+      "meaning": "Nell'arco di",
+      "note": "",
+      "createdAt": 1796053062639
+    },
+    {
+      "id": "v_1796053053509_8tli",
+      "french": "du regard",
+      "meaning": "Con lo sguardo",
+      "note": "",
+      "createdAt": 1796053053509
+    },
+    {
+      "id": "v_1796053040672_w9fr",
+      "french": "après quelque temps",
+      "meaning": "Dopo un po' di tempo",
+      "note": "",
+      "createdAt": 1796053040672
+    },
+    {
+      "id": "v_1796053024869_g4me",
+      "french": "affichant",
+      "meaning": "esibendo",
+      "note": "",
+      "createdAt": 1796053024869
+    },
+    {
+      "id": "v_1796053017128_un7u",
+      "french": "hanches",
+      "meaning": "Fianchi",
+      "note": "",
+      "createdAt": 1796053017128
+    },
+    {
+      "id": "v_1796053006209_fya7",
+      "french": "embonpoint",
+      "meaning": "Corpulenza",
+      "note": "",
+      "createdAt": 1796053006209
+    },
+    {
+      "id": "v_1796052998853_exu8",
+      "french": "Comblé",
+      "meaning": "Pieno",
+      "note": "",
+      "createdAt": 1796052998853
+    },
+    {
+      "id": "v_1796052990267_ulrj",
+      "french": "Dès lors",
+      "meaning": "Da allora",
+      "note": "",
+      "createdAt": 1796052990267
+    },
+    {
+      "id": "v_1796052980883_9834",
+      "french": "Épingle",
+      "meaning": "Spilla",
+      "note": "",
+      "createdAt": 1796052980883
+    },
+    {
+      "id": "v_1796052946048_g9fv",
+      "french": "Broche",
+      "meaning": "Spiedo",
+      "note": "",
+      "createdAt": 1796052946048
+    },
+    {
+      "id": "v_1796052938945_6hqe",
+      "french": "guichet",
+      "meaning": "Sportello biglietti",
+      "note": "",
+      "createdAt": 1796052938945
+    },
+    {
+      "id": "v_1796052929446_u3mb",
+      "french": "d’épouvante",
+      "meaning": "Dallo spavento",
+      "note": "",
+      "createdAt": 1796052929446
+    },
+    {
+      "id": "v_1796052916176_l7nw",
+      "french": "Polaire",
+      "meaning": "Felpa",
+      "note": "",
+      "createdAt": 1796052916176
+    },
+    {
+      "id": "v_1796052895966_d0mh",
+      "french": "Clappement",
+      "meaning": "Schiocco, colpo",
+      "note": "",
+      "createdAt": 1796052895966
+    },
+    {
+      "id": "v_1796052867723_n083",
+      "french": "À ras bord",
+      "meaning": "colmi",
+      "note": "",
+      "createdAt": 1796052867723
+    },
+    {
+      "id": "v_1796052852688_4xy2",
+      "french": "Prendre de l’ampleur",
+      "meaning": "Ingrandirsi",
+      "note": "",
+      "createdAt": 1796052852688
+    },
+    {
+      "id": "v_1796052838619_2ece",
+      "french": "De quelque nature que ce soit",
+      "meaning": "Di qualsiasi natura siano",
+      "note": "",
+      "createdAt": 1796052838619
+    },
+    {
+      "id": "v_1796052821104_mckr",
+      "french": "se répandir",
+      "meaning": "Spargersi",
+      "note": "",
+      "createdAt": 1796052821104
+    },
+    {
+      "id": "v_1796052810047_3spl",
+      "french": "autodénigrement",
+      "meaning": "autodenigrazione",
+      "note": "",
+      "createdAt": 1796052810047
+    },
+    {
+      "id": "v_1796052798850_uv7v",
+      "french": "toquin",
+      "meaning": "dispettoso, sfacciato",
+      "note": "",
+      "createdAt": 1796052798850
+    },
+    {
+      "id": "v_1796052785828_xvbl",
+      "french": "affiché",
+      "meaning": "falso, recitato, qualcosa di esibito",
+      "note": "",
+      "createdAt": 1796052785828
+    },
+    {
+      "id": "v_1796052764351_k517",
+      "french": "démêlé l'écheveau",
+      "meaning": "sbrogliare la matassa",
+      "note": "",
+      "createdAt": 1796052764351
+    },
+    {
+      "id": "v_1796052730731_jyg3",
+      "french": "Bon comme du pai",
+      "meaning": "Buono come il pane",
+      "note": "",
+      "createdAt": 1796052730731
+    },
+    {
+      "id": "v_1796052719063_q3v9",
+      "french": "Promener le chien",
+      "meaning": "Portare fuori il cane",
+      "note": "",
+      "createdAt": 1796052719063
+    },
+    {
+      "id": "v_1796052682111_spt6",
+      "french": "Parsemer",
+      "meaning": "disseminare",
+      "note": "",
+      "createdAt": 1796052682111
+    },
+    {
+      "id": "v_1796052643534_tp9o",
+      "french": "Regagner",
+      "meaning": "rientrare in un luogo",
+      "note": "",
+      "createdAt": 1796052643534
+    },
+    {
+      "id": "v_1796052607247_4gyh",
+      "french": "De la même manière, de la même façon, de la façon habituelle",
+      "meaning": "Nella stessa maniera, nello stesso modo",
+      "note": "MAI DANS LA MÊME MANIÈRE",
+      "createdAt": 1796052607247
+    },
+    {
+      "id": "v_1796052561157_3qvb",
+      "french": "Fatto sta",
+      "meaning": "le fait est qu’",
+      "note": "",
+      "createdAt": 1796052561157
+    },
+    {
+      "id": "v_1796052546280_897y",
+      "french": "leggere sul viso",
+      "meaning": "lire sur le visage",
+      "note": "",
+      "createdAt": 1796052546280
+    },
+    {
+      "id": "v_1796052531555_0mws",
+      "french": "À voix basse",
+      "meaning": "Con la voce bassa",
+      "note": "",
+      "createdAt": 1796052531555
+    },
+    {
+      "id": "v_1796052513119_znh8",
+      "french": "Se donner en spectacle",
+      "meaning": "Mettersi in ridicolo",
+      "note": "",
+      "createdAt": 1796052513119
+    },
+    {
+      "id": "v_1796052494616_vaww",
+      "french": "service réclamation",
+      "meaning": "ufficio reclami",
+      "note": "",
+      "createdAt": 1796052494616
+    },
+    {
+      "id": "v_1796052478263_ygmu",
+      "french": "hûitre",
+      "meaning": "ostrica",
+      "note": "",
+      "createdAt": 1796052478263
+    },
+    {
+      "id": "v_1796052470203_jrgx",
+      "french": "judas",
+      "meaning": "spioncino",
+      "note": "",
+      "createdAt": 1796052470203
+    },
+    {
+      "id": "v_1796052461344_klll",
+      "french": "bague",
+      "meaning": "anello",
+      "note": "",
+      "createdAt": 1796052461344
+    },
+    {
+      "id": "v_1796052439814_7poq",
+      "french": "Par la suite",
+      "meaning": "In seguito",
+      "note": "",
+      "createdAt": 1796052439814
+    },
+    {
+      "id": "v_1796052428008_s39l",
+      "french": "recoin",
+      "meaning": "angolo nascosto",
+      "note": "",
+      "createdAt": 1796052428008
+    },
+    {
+      "id": "v_1796052410614_mzeo",
+      "french": "tapageuse",
+      "meaning": "bordellica, casinara",
+      "note": "",
+      "createdAt": 1796052410614
+    },
+    {
+      "id": "v_1796052367792_w3oj",
+      "french": "Prendre quelqu’un par le bras",
+      "meaning": "Prendere qualcuno sotto braccia",
+      "note": "",
+      "createdAt": 1796052367792
+    },
+    {
+      "id": "v_1796052348027_5t95",
+      "french": "Tenir quelqu’un en respect",
+      "meaning": "Tenere qualcuno a distanza",
+      "note": "",
+      "createdAt": 1796052348027
+    },
+    {
+      "id": "v_1796052327096_ogsh",
+      "french": "Bienséances",
+      "meaning": "Buona educazione, decoro, convenienze",
+      "note": "",
+      "createdAt": 1796052327096
+    },
+    {
+      "id": "v_1796052276071_62jv",
+      "french": "Se faire du souci",
+      "meaning": "stare in pensiero, preoccuparsi",
+      "note": "",
+      "createdAt": 1796052276071
+    },
+    {
+      "id": "v_1796052224454_xg7x",
+      "french": "cloison",
+      "meaning": "parete",
+      "note": "",
+      "createdAt": 1796052224454
+    },
+    {
+      "id": "v_1796052138950_shen",
+      "french": "faire des manières",
+      "meaning": "fare delle storie, fare dei complimenti, atteggiarsi",
+      "note": "Elle faisait trop de manières",
+      "createdAt": 1796052138950
+    },
+    {
+      "id": "v_1796072727243_2l95",
+      "french": "fougue",
+      "meaning": "foga",
+      "note": "",
+      "wikiSummary": "",
+      "createdAt": 1796072727244
+    },
+    {
+      "id": "v_1796072281084_9q94",
+      "french": "droit dans les yeux",
+      "meaning": "dritto in faccia, dritto negli occhi",
+      "note": "",
+      "wikiSummary": "",
+      "createdAt": 1796072281084
+    },
+    {
+      "id": "v_1796072067403_whdi",
+      "french": "siffler",
+      "meaning": "Sibillare, soffiare",
+      "note": "Le vent siffle, le serpent siffle",
+      "wikiSummary": "",
+      "createdAt": 1796072067403
+    },
+    {
+      "id": "v_1796071930332_aabd",
+      "french": "bien à propos",
+      "meaning": "azzeccato, appropriato, tempestivamente",
+      "note": "",
+      "wikiSummary": "",
+      "createdAt": 1796071930332
+    },
+    {
+      "id": "v_1796071842610_snza",
+      "french": "le long de",
+      "meaning": "lungo la",
+      "note": "",
+      "wikiSummary": "",
+      "createdAt": 1796071842610
+    },
+    {
+      "id": "v_1796058501415_29wj",
+      "french": "mal finir",
+      "meaning": "fare una brutta fine",
+      "note": "",
+      "wikiSummary": "",
+      "createdAt": 1796058501415
+    },
+    {
+      "id": "v_1796057260951_0sve",
+      "french": "garder sous contrôle, tenir en respect, maîtriser, contenir",
+      "meaning": "tenere a bada",
+      "note": "",
+      "wikiSummary": "",
+      "createdAt": 1796057260951
+    },
+    {
+      "id": "v_1796057195617_z3x5",
+      "french": "bien de",
+      "meaning": "molte...",
+      "note": "",
+      "wikiSummary": "",
+      "createdAt": 1796057195617
+    },
+    {
+      "id": "v_1796056949739_thdb",
+      "french": "remontrances",
+      "meaning": "rimostranze",
+      "note": "",
+      "wikiSummary": "",
+      "createdAt": 1796056949739
+    },
+    {
+      "id": "v_1796056496631_jdgi",
+      "french": "en réalité",
+      "meaning": "in realtà",
+      "note": "",
+      "wikiSummary": "",
+      "createdAt": 1796056496631
+    },
+    {
+      "id": "v_1796055649759_rllb",
+      "french": "Faire face à / face à",
+      "meaning": "di fronte a",
+      "note": "far fronte ad una situazione",
+      "wikiSummary": "",
+      "createdAt": 1796055649759
+    },
+    {
+      "id": "v_1796055614699_0fjg",
+      "french": "en face",
+      "meaning": "di fronte",
+      "note": "IL CONTESTO È SPAZIALE",
+      "wikiSummary": "",
+      "createdAt": 1796055614699
+    },
+    {
+      "id": "v_1796055285734_v30p",
+      "french": "d'ordinaire, d'habitude",
+      "meaning": "di solito",
+      "note": "",
+      "wikiSummary": "",
+      "createdAt": 1796055285734
+    },
+    {
+      "id": "v_1796055221867_0xak",
+      "french": "mensonge",
+      "meaning": "bugia",
+      "note": "",
+      "wikiSummary": "",
+      "createdAt": 1796055221867
+    },
+    {
+      "id": "v_1796055071481_eveq",
+      "french": "désinvolte",
+      "meaning": "disinvolto",
+      "note": "",
+      "wikiSummary": "",
+      "createdAt": 1796055071481
+    },
+    {
+      "id": "v_1796055039131_u0ix",
+      "french": "embarras",
+      "meaning": "imbarazzo",
+      "note": "",
+      "wikiSummary": "",
+      "createdAt": 1796055039131
+    },
+    {
+      "id": "v_1796054964899_ze76",
+      "french": "déplacé, hors de propos",
+      "meaning": "fuori luogo",
+      "note": "",
+      "wikiSummary": "",
+      "createdAt": 1796054964899
+    },
+    {
+      "id": "v_1796054804104_6w0l",
+      "french": "embarrasse",
+      "meaning": "imbarazzo",
+      "note": "",
+      "wikiSummary": "",
+      "createdAt": 1796054804104
+    },
+    {
+      "id": "v1",
+      "french": "avoir l'air",
+      "meaning": "sembrare, avere l’aria",
+      "note": "Espressione molto comune + aggettivo o de + infinito",
+      "createdAt": 1796054184881
+    },
+    {
+      "id": "v2",
+      "french": "quand même",
+      "meaning": "comunque, lo stesso, nonostante tutto",
+      "note": "Spesso a fine frase",
+      "createdAt": 1796054284881
+    },
+    {
+      "id": "v3",
+      "french": "se débrouiller",
+      "meaning": "cavarsela, arrangiarsi",
+      "note": "Verbo pronominale",
+      "createdAt": 1796054384881
+    },
+    {
+      "id": "v4",
+      "french": "en train de",
+      "meaning": "stare facendo (qualcosa)",
+      "note": "Être en train de + infinito",
+      "createdAt": 1796054484881
+    },
+    {
+      "id": "v5",
+      "french": "hors de question",
+      "meaning": "fuori questione, non se ne parla proprio",
+      "note": "Espressione idiomatica",
+      "createdAt": 1796054584881
+    },
+    {
+      "id": "v6",
+      "french": "appréhender",
+      "meaning": "temere, paventare / cogliere, afferrare",
+      "note": "Falso amico parziale: non significa solo apprendere",
+      "createdAt": 1796054634881
+    }
+  ]
+}

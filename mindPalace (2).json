@@ -1,0 +1,652 @@
+{
+  "exportedAt": "2026-12-15T12:05:02.706Z",
+  "app": "Atelier Français - Test Vocale",
+  "items": [
+    {
+      "id": "sp_1797334473323_7oyd",
+      "french": "remontrances",
+      "meaning": "rimostranze",
+      "note": "",
+      "createdAt": 1797334473323
+    },
+    {
+      "id": "sp_1797334502395_peo2",
+      "french": "dès que",
+      "meaning": "non appena",
+      "note": "",
+      "createdAt": 1797334502395
+    },
+    {
+      "id": "sp_1797334551907_m7hc",
+      "french": "démêler l'écheveau",
+      "meaning": "sbrogliare la matassa",
+      "note": "",
+      "createdAt": 1797334551907
+    },
+    {
+      "id": "sp_1797334590651_48p5",
+      "french": "chatoyance",
+      "meaning": "cangianza",
+      "note": "",
+      "createdAt": 1797334590651
+    },
+    {
+      "id": "sp_1797334602515_nyzk",
+      "french": "cachot",
+      "meaning": "cella",
+      "note": "",
+      "createdAt": 1797334602515
+    },
+    {
+      "id": "sp_1797334645843_f5v8",
+      "french": "éclat",
+      "meaning": "scheggia",
+      "note": "",
+      "createdAt": 1797334645843
+    },
+    {
+      "id": "sp_1797334672939_kns8",
+      "french": "se souvenir",
+      "meaning": "ricordarsi",
+      "note": "",
+      "createdAt": 1797334672939
+    },
+    {
+      "id": "sp_1797334689507_mr4e",
+      "french": "de manière à",
+      "meaning": "in modo",
+      "note": "",
+      "createdAt": 1797334689507
+    },
+    {
+      "id": "sp_1797334702331_w85p",
+      "french": "ahuri",
+      "meaning": "attonito",
+      "note": "",
+      "createdAt": 1797334702331
+    },
+    {
+      "id": "sp_1797334711835_yyjt",
+      "french": "effarement",
+      "meaning": "sgomento",
+      "note": "",
+      "createdAt": 1797334711835
+    },
+    {
+      "id": "sp_1797334725363_m5gz",
+      "french": "quoi que",
+      "meaning": "qualunque cosa",
+      "note": "",
+      "createdAt": 1797334725363
+    },
+    {
+      "id": "sp_1797334737459_ysqd",
+      "french": "jonc",
+      "meaning": "giunco",
+      "note": "",
+      "createdAt": 1797334737459
+    },
+    {
+      "id": "sp_1797334751619_orjo",
+      "french": "mince",
+      "meaning": "esile",
+      "note": "",
+      "createdAt": 1797334751619
+    },
+    {
+      "id": "sp_1797334768315_vg6g",
+      "french": "bienséance",
+      "meaning": "convenevoli",
+      "note": "",
+      "createdAt": 1797334768315
+    },
+    {
+      "id": "sp_1797334794811_l0jf",
+      "french": "éclater en sanglots",
+      "meaning": "scoppiare a piangere",
+      "note": "",
+      "createdAt": 1797334794811
+    },
+    {
+      "id": "sp_1797334801427_yv4l",
+      "french": "taudis",
+      "meaning": "tugurio",
+      "note": "",
+      "createdAt": 1797334801427
+    },
+    {
+      "id": "sp_1797334808227_j2u0",
+      "french": "enfoncer",
+      "meaning": "sfondare",
+      "note": "",
+      "createdAt": 1797334808227
+    },
+    {
+      "id": "sp_1797334822179_1hgn",
+      "french": "cheveux bouclés",
+      "meaning": "capelli ricci",
+      "note": "",
+      "createdAt": 1797334822179
+    },
+    {
+      "id": "sp_1797334828723_996u",
+      "french": "au carré",
+      "meaning": "a caschetto",
+      "note": "",
+      "createdAt": 1797334828723
+    },
+    {
+      "id": "sp_1797334833923_76rl",
+      "french": "sabre",
+      "meaning": "sciabola",
+      "note": "",
+      "createdAt": 1797334833923
+    },
+    {
+      "id": "sp_1797334839883_harh",
+      "french": "mécanicien",
+      "meaning": "meccanico",
+      "note": "",
+      "createdAt": 1797334839883
+    },
+    {
+      "id": "sp_1797334847771_0emm",
+      "french": "envoyer valser",
+      "meaning": "mandare all'aria",
+      "note": "",
+      "createdAt": 1797334847771
+    },
+    {
+      "id": "sp_1797334856747_t0rg",
+      "french": "guichet",
+      "meaning": "sportello",
+      "note": "",
+      "createdAt": 1797334856747
+    },
+    {
+      "id": "sp_1797334890123_03bb",
+      "french": "Amoncellement",
+      "meaning": "mucchio",
+      "note": "",
+      "createdAt": 1797334890123
+    },
+    {
+      "id": "sp_1797334917756_k8w1",
+      "french": "avoire affaire à",
+      "meaning": "avere a che fare",
+      "note": "",
+      "createdAt": 1797334917756
+    },
+    {
+      "id": "sp_1797334924003_8pyu",
+      "french": "murmure",
+      "meaning": "mormorio",
+      "note": "",
+      "createdAt": 1797334924003
+    },
+    {
+      "id": "sp_1797334934531_y8xh",
+      "french": "mettre au pied du mur",
+      "meaning": "mettere con le spalle al muro",
+      "note": "",
+      "createdAt": 1797334934531
+    },
+    {
+      "id": "sp_1797334939755_4cji",
+      "french": "entretien",
+      "meaning": "colloquio",
+      "note": "",
+      "createdAt": 1797334939755
+    },
+    {
+      "id": "sp_1797334960587_dn1l",
+      "french": "oublier quelqu'un",
+      "meaning": "scordarsi di qualcuno",
+      "note": "",
+      "createdAt": 1797334960587
+    },
+    {
+      "id": "sp_1797335003131_n6z7",
+      "french": "péremptoire",
+      "meaning": "perentorio",
+      "note": "",
+      "createdAt": 1797335003131
+    },
+    {
+      "id": "sp_1797335025019_8wps",
+      "french": "désœuvrement",
+      "meaning": "ozio, inoperosità",
+      "note": "",
+      "createdAt": 1797335025019
+    },
+    {
+      "id": "sp_1797335043235_5sbz",
+      "french": "en face",
+      "meaning": "in faccia",
+      "note": "",
+      "createdAt": 1797335043235
+    },
+    {
+      "id": "sp_1797335054987_hbvt",
+      "french": "blême",
+      "meaning": "pallido",
+      "note": "",
+      "createdAt": 1797335054987
+    },
+    {
+      "id": "sp_1797335074051_nrtg",
+      "french": "les yeux écarquillés",
+      "meaning": "gli occhi sbarrati",
+      "note": "",
+      "createdAt": 1797335074051
+    },
+    {
+      "id": "sp_1797335086731_a32m",
+      "french": "crépus",
+      "meaning": "crespi",
+      "note": "",
+      "createdAt": 1797335086731
+    },
+    {
+      "id": "sp_1797335102683_dnaq",
+      "french": "le plus important au monde",
+      "meaning": "il più importante al mondo",
+      "note": "",
+      "createdAt": 1797335102683
+    },
+    {
+      "id": "sp_1797335124011_7dwp",
+      "french": "le début",
+      "meaning": "l'inizio",
+      "note": "",
+      "createdAt": 1797335124011
+    },
+    {
+      "id": "sp_1797335131171_cneg",
+      "french": "laisse",
+      "meaning": "guinzaglio",
+      "note": "",
+      "createdAt": 1797335131171
+    },
+    {
+      "id": "sp_1797335144003_jyrn",
+      "french": "fuseau",
+      "meaning": "fuso",
+      "note": "",
+      "createdAt": 1797335144003
+    },
+    {
+      "id": "sp_1797335175883_5mu1",
+      "french": "plein à craquer",
+      "meaning": "pieno zeppo",
+      "note": "",
+      "createdAt": 1797335175883
+    },
+    {
+      "id": "sp_1797335199403_xh8t",
+      "french": "polaire",
+      "meaning": "felpa",
+      "note": "",
+      "createdAt": 1797335199403
+    },
+    {
+      "id": "sp_1797335207931_skq0",
+      "french": "s'arrêter",
+      "meaning": "soffermarsi",
+      "note": "",
+      "createdAt": 1797335207931
+    },
+    {
+      "id": "sp_1797335233731_ep2e",
+      "french": "emmitoufler",
+      "meaning": "imbacuccare",
+      "note": "",
+      "createdAt": 1797335233731
+    },
+    {
+      "id": "sp_1797335254962_dryz",
+      "french": "carrelage",
+      "meaning": "piasterelle",
+      "note": "",
+      "createdAt": 1797335254962
+    },
+    {
+      "id": "sp_1797335264691_jivp",
+      "french": "prope",
+      "meaning": "propio, pulito",
+      "note": "",
+      "createdAt": 1797335264691
+    },
+    {
+      "id": "sp_1797335277794_fb1a",
+      "french": "natte",
+      "meaning": "stuoia",
+      "note": "",
+      "createdAt": 1797335277794
+    },
+    {
+      "id": "sp_1797335295939_c36u",
+      "french": "gicler",
+      "meaning": "spruzzare",
+      "note": "",
+      "createdAt": 1797335295939
+    },
+    {
+      "id": "sp_1797335307699_n7cp",
+      "french": "épouvantail",
+      "meaning": "spaventapasseri",
+      "note": "",
+      "createdAt": 1797335307699
+    },
+    {
+      "id": "sp_1797335314299_mi9a",
+      "french": "cas",
+      "meaning": "caso",
+      "note": "",
+      "createdAt": 1797335314299
+    },
+    {
+      "id": "sp_1797335322139_rrfi",
+      "french": "en réalité",
+      "meaning": "in realtà",
+      "note": "",
+      "createdAt": 1797335322139
+    },
+    {
+      "id": "sp_1797335333323_rj04",
+      "french": "mensonge",
+      "meaning": "bugia",
+      "note": "",
+      "createdAt": 1797335333323
+    },
+    {
+      "id": "sp_1797335343379_iv9e",
+      "french": "le compte",
+      "meaning": "il conto",
+      "note": "",
+      "createdAt": 1797335343379
+    },
+    {
+      "id": "sp_1797335360291_tolz",
+      "french": "déchirant",
+      "meaning": "straziante",
+      "note": "",
+      "createdAt": 1797335360291
+    },
+    {
+      "id": "sp_1797335373619_e52m",
+      "french": "ruse",
+      "meaning": "trucco, astuzio",
+      "note": "",
+      "createdAt": 1797335373619
+    },
+    {
+      "id": "sp_1797335386955_3amt",
+      "french": "faire des histoires",
+      "meaning": "fare storie",
+      "note": "",
+      "createdAt": 1797335386955
+    },
+    {
+      "id": "sp_1797335397355_u2pr",
+      "french": "se débrouiller",
+      "meaning": "caversela",
+      "note": "",
+      "createdAt": 1797335397355
+    },
+    {
+      "id": "sp_1797335443691_2twe",
+      "french": "embrouillamini",
+      "meaning": "imbroglio",
+      "note": "",
+      "createdAt": 1797335443691
+    },
+    {
+      "id": "sp_1797335455771_xle7",
+      "french": "être à côté de la plaque",
+      "meaning": "fuori strada",
+      "note": "",
+      "createdAt": 1797335455771
+    },
+    {
+      "id": "sp_1797335472315_ywz4",
+      "french": "délier",
+      "meaning": "sciogliere",
+      "note": "",
+      "createdAt": 1797335472315
+    },
+    {
+      "id": "sp_1797335501514_ej6j",
+      "french": "hûitre",
+      "meaning": "ostrica",
+      "note": "",
+      "createdAt": 1797335501514
+    },
+    {
+      "id": "sp_1797335507819_wf2y",
+      "french": "claquer",
+      "meaning": "sbattere",
+      "note": "",
+      "createdAt": 1797335507819
+    },
+    {
+      "id": "sp_1797335520339_skp2",
+      "french": "brocanteur",
+      "meaning": "antiquario",
+      "note": "",
+      "createdAt": 1797335520339
+    },
+    {
+      "id": "sp_1797335549487_zn7u",
+      "french": "ne pas se sentir de",
+      "meaning": "non sentirsi di",
+      "note": "",
+      "createdAt": 1797335549487
+    },
+    {
+      "id": "sp_1797335588211_pltk",
+      "french": "émissions télé",
+      "meaning": "programmi televisivi",
+      "note": "",
+      "createdAt": 1797335588211
+    },
+    {
+      "id": "sp_1797335613163_36rb",
+      "french": "appréhender",
+      "meaning": "temere, cogliere",
+      "note": "",
+      "createdAt": 1797335613163
+    },
+    {
+      "id": "sp_1797335628323_m2k5",
+      "french": "ronger",
+      "meaning": "corrodere",
+      "note": "",
+      "createdAt": 1797335628323
+    },
+    {
+      "id": "sp_1797335650027_7l0z",
+      "french": "ravisseur",
+      "meaning": "rapitore",
+      "note": "",
+      "createdAt": 1797335650027
+    },
+    {
+      "id": "sp_1797335676835_w0zu",
+      "french": "sembler être",
+      "meaning": "sembrar essere",
+      "note": "",
+      "createdAt": 1797335676835
+    },
+    {
+      "id": "sp_1797335682763_fvzd",
+      "french": "replet",
+      "meaning": "cicciottello",
+      "note": "",
+      "createdAt": 1797335682763
+    },
+    {
+      "id": "sp_1797335692011_7ikr",
+      "french": "gober",
+      "meaning": "ingozzare",
+      "note": "",
+      "createdAt": 1797335692011
+    },
+    {
+      "id": "sp_1797335700563_mkv1",
+      "french": "dans le but de",
+      "meaning": "con lo scopo di",
+      "note": "",
+      "createdAt": 1797335700563
+    },
+    {
+      "id": "sp_1797335711043_jzr9",
+      "french": "vigie",
+      "meaning": "sentinella",
+      "note": "",
+      "createdAt": 1797335711043
+    },
+    {
+      "id": "sp_1797335723083_oltg",
+      "french": "essence",
+      "meaning": "benzina",
+      "note": "",
+      "createdAt": 1797335723083
+    },
+    {
+      "id": "sp_1797335739459_pz1m",
+      "french": "coing",
+      "meaning": "mela cotogna",
+      "note": "",
+      "createdAt": 1797335739459
+    },
+    {
+      "id": "sp_1797335752427_bv24",
+      "french": "cannaie",
+      "meaning": "canneto",
+      "note": "",
+      "createdAt": 1797335752427
+    },
+    {
+      "id": "sp_1797335778915_1wk5",
+      "french": "chaînes à niege",
+      "meaning": "catene da neve",
+      "note": "",
+      "createdAt": 1797335778915
+    },
+    {
+      "id": "sp_1797335801307_plz6",
+      "french": "bandoulière",
+      "meaning": "a tracolla",
+      "note": "",
+      "createdAt": 1797335801307
+    },
+    {
+      "id": "sp_1797335812491_0c8t",
+      "french": "être en train de",
+      "meaning": "star facendo",
+      "note": "",
+      "createdAt": 1797335812491
+    },
+    {
+      "id": "sp_1797335826635_3p23",
+      "french": "écrouer",
+      "meaning": "imprigionare",
+      "note": "",
+      "createdAt": 1797335826635
+    },
+    {
+      "id": "sp_1797335850155_pux7",
+      "french": "cheveux ébouriffés",
+      "meaning": "capelli arruffati",
+      "note": "",
+      "createdAt": 1797335850155
+    },
+    {
+      "id": "sp_1797335887923_symr",
+      "french": "escarpé",
+      "meaning": "scarpata",
+      "note": "",
+      "createdAt": 1797335887923
+    },
+    {
+      "id": "sp_1797335893699_pl2t",
+      "french": "imprevu",
+      "meaning": "imprevisto",
+      "note": "",
+      "createdAt": 1797335893699
+    },
+    {
+      "id": "sp_1797335912571_ubq8",
+      "french": "à l'improviste",
+      "meaning": "all'improvviso",
+      "note": "",
+      "createdAt": 1797335912571
+    },
+    {
+      "id": "sp_1797335941643_jr97",
+      "french": "chanceler",
+      "meaning": "barcollare",
+      "note": "",
+      "createdAt": 1797335941643
+    },
+    {
+      "id": "sp_1797335952803_9c4g",
+      "french": "usagé",
+      "meaning": "usato",
+      "note": "",
+      "createdAt": 1797335952803
+    },
+    {
+      "id": "sp_1797335959483_e84i",
+      "french": "hommage",
+      "meaning": "omaggio",
+      "note": "",
+      "createdAt": 1797335959483
+    },
+    {
+      "id": "sp_1797335973635_z41w",
+      "french": "terni",
+      "meaning": "appannaggio",
+      "note": "",
+      "createdAt": 1797335973635
+    },
+    {
+      "id": "sp_1797335981747_n183",
+      "french": "embrun",
+      "meaning": "schizzo",
+      "note": "",
+      "createdAt": 1797335981747
+    },
+    {
+      "id": "sp_1797335994619_p23i",
+      "french": "japper",
+      "meaning": "guaire",
+      "note": "",
+      "createdAt": 1797335994619
+    },
+    {
+      "id": "sp_1797336005219_vwn8",
+      "french": "entrailles",
+      "meaning": "viscere",
+      "note": "",
+      "createdAt": 1797336005219
+    },
+    {
+      "id": "sp_1797336016267_pmlo",
+      "french": "véritablement",
+      "meaning": "per davvero",
+      "note": "",
+      "createdAt": 1797336016267
+    },
+    {
+      "id": "sp_1797336031473_ewox",
+      "french": "orgueil",
+      "meaning": "orgoglio",
+      "note": "",
+      "createdAt": 1797336031473
+    }
+  ]
+}
+
+

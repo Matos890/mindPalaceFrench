@@ -1,0 +1,7006 @@
+{
+  "exportedAt": "2026-12-07T17:28:00.000Z",
+  "app": "Atelier Français",
+  "items": [
+    {
+      "id": "loc_0001",
+      "french": "avoir beau + inf.",
+      "meaning": "avere un bel da fare, fare invano",
+      "note": "Es. J'ai beau essayer",
+      "createdAt": 1767224600000
+    },
+    {
+      "id": "loc_0002",
+      "french": "avoir lieu",
+      "meaning": "avere luogo, svolgersi",
+      "note": "Impersonale / eventi",
+      "createdAt": 1767224601000
+    },
+    {
+      "id": "loc_0003",
+      "french": "avoir raison",
+      "meaning": "avere ragione",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224602000
+    },
+    {
+      "id": "loc_0004",
+      "french": "avoir tort",
+      "meaning": "avere torto",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224603000
+    },
+    {
+      "id": "loc_0005",
+      "french": "avoir envie de",
+      "meaning": "avere voglia di",
+      "note": "+ sostantivo o infinito",
+      "createdAt": 1767224604000
+    },
+    {
+      "id": "loc_0006",
+      "french": "avoir besoin de",
+      "meaning": "avere bisogno di",
+      "note": "+ sostantivo o infinito",
+      "createdAt": 1767224605000
+    },
+    {
+      "id": "loc_0007",
+      "french": "avoir peur de",
+      "meaning": "avere paura di",
+      "note": "+ sostantivo o infinito",
+      "createdAt": 1767224606000
+    },
+    {
+      "id": "loc_0008",
+      "french": "avoir honte de",
+      "meaning": "vergognarsi di, provare vergogna",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224607000
+    },
+    {
+      "id": "loc_0009",
+      "french": "avoir sommeil",
+      "meaning": "avere sonno",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224608000
+    },
+    {
+      "id": "loc_0010",
+      "french": "avoir faim",
+      "meaning": "avere fame",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224609000
+    },
+    {
+      "id": "loc_0011",
+      "french": "avoir soif",
+      "meaning": "avere sete",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224610000
+    },
+    {
+      "id": "loc_0012",
+      "french": "avoir chaud",
+      "meaning": "avere caldo",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224611000
+    },
+    {
+      "id": "loc_0013",
+      "french": "avoir froid",
+      "meaning": "avere freddo",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224612000
+    },
+    {
+      "id": "loc_0014",
+      "french": "avoir l'air",
+      "meaning": "sembrare, avere l'aria",
+      "note": "+ aggettivo / de + infinito",
+      "createdAt": 1767224613000
+    },
+    {
+      "id": "loc_0015",
+      "french": "avoir du mal à + inf.",
+      "meaning": "fare fatica a, stentare a",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224614000
+    },
+    {
+      "id": "loc_0016",
+      "french": "avoir affaire à",
+      "meaning": "avere a che fare con",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224615000
+    },
+    {
+      "id": "loc_0017",
+      "french": "avoir cours",
+      "meaning": "essere in vigore, avere corso",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224616000
+    },
+    {
+      "id": "loc_0018",
+      "french": "avoir gain de cause",
+      "meaning": "avere ragione, spuntarla",
+      "note": "Registro giuridico/formale",
+      "createdAt": 1767224617000
+    },
+    {
+      "id": "loc_0019",
+      "french": "avoir le cafard",
+      "meaning": "avere il magone, sentirsi giù",
+      "note": "Familiare",
+      "createdAt": 1767224618000
+    },
+    {
+      "id": "loc_0020",
+      "french": "avoir la pêche",
+      "meaning": "essere in forma, avere energia",
+      "note": "Familiare",
+      "createdAt": 1767224619000
+    },
+    {
+      "id": "loc_0021",
+      "french": "avoir la chair de poule",
+      "meaning": "avere la pelle d'oca",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224620000
+    },
+    {
+      "id": "loc_0022",
+      "french": "avoir le trac",
+      "meaning": "avere l'ansia da prestazione, strizza",
+      "note": "Familiare",
+      "createdAt": 1767224621000
+    },
+    {
+      "id": "loc_0023",
+      "french": "avoir le coup de foudre",
+      "meaning": "avere un colpo di fulmine",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224622000
+    },
+    {
+      "id": "loc_0024",
+      "french": "avoir les nerfs",
+      "meaning": "avere i nervi a fior di pelle",
+      "note": "Familiare",
+      "createdAt": 1767224623000
+    },
+    {
+      "id": "loc_0025",
+      "french": "avoir les yeux plus gros que le ventre",
+      "meaning": "fare il passo più lungo della gamba a tavola",
+      "note": "Idiomatico",
+      "createdAt": 1767224624000
+    },
+    {
+      "id": "loc_0026",
+      "french": "avoir un œil sur",
+      "meaning": "tenere d'occhio, dare un'occhiata a",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224625000
+    },
+    {
+      "id": "loc_0027",
+      "french": "avoir vent de",
+      "meaning": "venire a sapere di, avere sentore di",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224626000
+    },
+    {
+      "id": "loc_0028",
+      "french": "avoir recours à",
+      "meaning": "ricorrere a, fare appello a",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224627000
+    },
+    {
+      "id": "loc_0029",
+      "french": "avoir trait à",
+      "meaning": "riguardare, attenere a",
+      "note": "Formale",
+      "createdAt": 1767224628000
+    },
+    {
+      "id": "loc_0030",
+      "french": "avoir soin de",
+      "meaning": "aver cura di, preoccuparsi di",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224629000
+    },
+    {
+      "id": "loc_0031",
+      "french": "avoir beau jeu de",
+      "meaning": "avere buon gioco nel",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224630000
+    },
+    {
+      "id": "loc_0032",
+      "french": "avoir du culot",
+      "meaning": "avere faccia tosta, sfacciataggine",
+      "note": "Familiare",
+      "createdAt": 1767224631000
+    },
+    {
+      "id": "loc_0033",
+      "french": "avoir un poil dans la main",
+      "meaning": "essere pigro come una talpa",
+      "note": "Familiare/umoristico",
+      "createdAt": 1767224632000
+    },
+    {
+      "id": "loc_0034",
+      "french": "avoir d'autres chats à fouetter",
+      "meaning": "avere altro a cui pensare",
+      "note": "Idiomatico",
+      "createdAt": 1767224633000
+    },
+    {
+      "id": "loc_0035",
+      "french": "avoir la main verte",
+      "meaning": "avere il pollice verde",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224634000
+    },
+    {
+      "id": "loc_0036",
+      "french": "avoir le bras long",
+      "meaning": "avere agganci, essere influente",
+      "note": "Idiomatico",
+      "createdAt": 1767224635000
+    },
+    {
+      "id": "loc_0037",
+      "french": "avoir le cœur net",
+      "meaning": "togliersi il dubbio, chiarirsi le idee",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224636000
+    },
+    {
+      "id": "loc_0038",
+      "french": "avoir le moral dans les chaussettes",
+      "meaning": "avere il morale sotto i tacchi",
+      "note": "Familiare",
+      "createdAt": 1767224637000
+    },
+    {
+      "id": "loc_0039",
+      "french": "avoir mot à dire",
+      "meaning": "avere voce in capitolo",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224638000
+    },
+    {
+      "id": "loc_0040",
+      "french": "avoir pignon sur rue",
+      "meaning": "essere ben avviato, avere visibilità",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224639000
+    },
+    {
+      "id": "loc_0041",
+      "french": "avoir une dent contre",
+      "meaning": "avere il dente avvelenato con",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224640000
+    },
+    {
+      "id": "loc_0042",
+      "french": "avoir une longueur d'avance",
+      "meaning": "avere un passo avanti, essere in vantaggio",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224641000
+    },
+    {
+      "id": "loc_0043",
+      "french": "avoir des fourmis dans les jambes",
+      "meaning": "avere le formiche alle gambe",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224642000
+    },
+    {
+      "id": "loc_0044",
+      "french": "avoir la tête dans les nuages",
+      "meaning": "avere la testa fra le nuvole",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224643000
+    },
+    {
+      "id": "loc_0045",
+      "french": "avoir les pieds sur terre",
+      "meaning": "avere i piedi per terra",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224644000
+    },
+    {
+      "id": "loc_0046",
+      "french": "avoir carte blanche",
+      "meaning": "avere carta bianca",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224645000
+    },
+    {
+      "id": "loc_0047",
+      "french": "avoir droit à",
+      "meaning": "avere diritto a",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224646000
+    },
+    {
+      "id": "loc_0048",
+      "french": "avoir confiance en",
+      "meaning": "avere fiducia in",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224647000
+    },
+    {
+      "id": "loc_0049",
+      "french": "avoir hâte de + inf.",
+      "meaning": "non vedere l'ora di",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224648000
+    },
+    {
+      "id": "loc_0050",
+      "french": "avoir l'intention de + inf.",
+      "meaning": "avere intenzione di",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224649000
+    },
+    {
+      "id": "loc_0051",
+      "french": "faire attention à",
+      "meaning": "fare attenzione a, stare attento a",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224650000
+    },
+    {
+      "id": "loc_0052",
+      "french": "faire part de",
+      "meaning": "comunicare, rendere noto, partecipare",
+      "note": "Es. faire part d'un décès / d'une nouvelle",
+      "createdAt": 1767224651000
+    },
+    {
+      "id": "loc_0053",
+      "french": "faire semblant de + inf.",
+      "meaning": "fare finta di",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224652000
+    },
+    {
+      "id": "loc_0054",
+      "french": "faire preuve de",
+      "meaning": "dare prova di, mostrare",
+      "note": "Es. faire preuve de courage",
+      "createdAt": 1767224653000
+    },
+    {
+      "id": "loc_0055",
+      "french": "faire face à",
+      "meaning": "far fronte a, affrontare",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224654000
+    },
+    {
+      "id": "loc_0056",
+      "french": "faire confiance à",
+      "meaning": "fidarsi di, dare fiducia a",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224655000
+    },
+    {
+      "id": "loc_0057",
+      "french": "faire plaisir à",
+      "meaning": "fare piacere a",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224656000
+    },
+    {
+      "id": "loc_0058",
+      "french": "faire mal à",
+      "meaning": "fare male a",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224657000
+    },
+    {
+      "id": "loc_0059",
+      "french": "faire peur à",
+      "meaning": "fare paura a, spaventare",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224658000
+    },
+    {
+      "id": "loc_0060",
+      "french": "faire pitié",
+      "meaning": "fare pietà, far compassione",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224659000
+    },
+    {
+      "id": "loc_0061",
+      "french": "faire honte",
+      "meaning": "fare vergognare, essere vergognoso",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224660000
+    },
+    {
+      "id": "loc_0062",
+      "french": "faire chaud",
+      "meaning": "fare caldo",
+      "note": "Impersonale / meteo",
+      "createdAt": 1767224661000
+    },
+    {
+      "id": "loc_0063",
+      "french": "faire froid",
+      "meaning": "fare freddo",
+      "note": "Impersonale / meteo",
+      "createdAt": 1767224662000
+    },
+    {
+      "id": "loc_0064",
+      "french": "faire beau",
+      "meaning": "essere bel tempo, fare bel tempo",
+      "note": "Impersonale / meteo",
+      "createdAt": 1767224663000
+    },
+    {
+      "id": "loc_0065",
+      "french": "faire mauvais",
+      "meaning": "essere brutto tempo, fare brutto tempo",
+      "note": "Impersonale / meteo",
+      "createdAt": 1767224664000
+    },
+    {
+      "id": "loc_0066",
+      "french": "faire jour",
+      "meaning": "fare giorno, albeggiare",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224665000
+    },
+    {
+      "id": "loc_0067",
+      "french": "faire nuit",
+      "meaning": "fare buio, calare la notte",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224666000
+    },
+    {
+      "id": "loc_0068",
+      "french": "faire exprès de + inf.",
+      "meaning": "farlo apposta a, fare apposta a",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224667000
+    },
+    {
+      "id": "loc_0069",
+      "french": "faire la grasse matinée",
+      "meaning": "fare tardi la mattina, dormire fino a tardi",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224668000
+    },
+    {
+      "id": "loc_0070",
+      "french": "faire la queue",
+      "meaning": "fare la fila, fare la coda",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224669000
+    },
+    {
+      "id": "loc_0071",
+      "french": "faire la vaisselle",
+      "meaning": "lavare i piatti",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224670000
+    },
+    {
+      "id": "loc_0072",
+      "french": "faire le ménage",
+      "meaning": "fare le pulizie",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224671000
+    },
+    {
+      "id": "loc_0073",
+      "french": "faire les courses",
+      "meaning": "fare la spesa",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224672000
+    },
+    {
+      "id": "loc_0074",
+      "french": "faire des économies",
+      "meaning": "risparmiare, mettere da parte soldi",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224673000
+    },
+    {
+      "id": "loc_0075",
+      "french": "faire un chèque",
+      "meaning": "fare un assegno, staccare un assegno",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224674000
+    },
+    {
+      "id": "loc_0076",
+      "french": "faire un vœu",
+      "meaning": "esprimere un desiderio",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224675000
+    },
+    {
+      "id": "loc_0077",
+      "french": "faire un voyage",
+      "meaning": "fare un viaggio",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224676000
+    },
+    {
+      "id": "loc_0078",
+      "french": "faire une promenade",
+      "meaning": "fare una passeggiata",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224677000
+    },
+    {
+      "id": "loc_0079",
+      "french": "faire une gaffe",
+      "meaning": "fare una gaffe, scivolare su una buccia di banana",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224678000
+    },
+    {
+      "id": "loc_0080",
+      "french": "faire marche arrière",
+      "meaning": "fare marcia indietro, tornare sui propri passi",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224679000
+    },
+    {
+      "id": "loc_0081",
+      "french": "faire mouche",
+      "meaning": "fare centro, colpire nel segno",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224680000
+    },
+    {
+      "id": "loc_0082",
+      "french": "faire long feu",
+      "meaning": "fare fiasco, andare a vuoto",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224681000
+    },
+    {
+      "id": "loc_0083",
+      "french": "faire d'une pierre deux coups",
+      "meaning": "prendere due piccioni con una fava",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224682000
+    },
+    {
+      "id": "loc_0084",
+      "french": "faire la pluie et le beau temps",
+      "meaning": "fare il bello e il cattivo tempo",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224683000
+    },
+    {
+      "id": "loc_0085",
+      "french": "faire les frais de",
+      "meaning": "fare le spese di",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224684000
+    },
+    {
+      "id": "loc_0086",
+      "french": "faire main basse sur",
+      "meaning": "mettere le mani su, impadronirsi di",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224685000
+    },
+    {
+      "id": "loc_0087",
+      "french": "faire mine de + inf.",
+      "meaning": "far finta di, mostrare di",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224686000
+    },
+    {
+      "id": "loc_0088",
+      "french": "faire office de",
+      "meaning": "fare le veci di, fungere da",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224687000
+    },
+    {
+      "id": "loc_0089",
+      "french": "faire rage",
+      "meaning": "infuriare, imperversare",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224688000
+    },
+    {
+      "id": "loc_0090",
+      "french": "faire sensation",
+      "meaning": "fare scalpore, destare sensazione",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224689000
+    },
+    {
+      "id": "loc_0091",
+      "french": "faire son chemin",
+      "meaning": "farsi strada, progredire",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224690000
+    },
+    {
+      "id": "loc_0092",
+      "french": "faire tache",
+      "meaning": "stonare, essere fuori luogo",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224691000
+    },
+    {
+      "id": "loc_0093",
+      "french": "faire tilt",
+      "meaning": "scattare la scintilla, capire all'improvviso",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224692000
+    },
+    {
+      "id": "loc_0094",
+      "french": "faire valoir",
+      "meaning": "far valere, rivendicare",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224693000
+    },
+    {
+      "id": "loc_0095",
+      "french": "faire le point",
+      "meaning": "fare il punto della situazione",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224694000
+    },
+    {
+      "id": "loc_0096",
+      "french": "faire la sourde oreille",
+      "meaning": "fare orecchie da mercante",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224695000
+    },
+    {
+      "id": "loc_0097",
+      "french": "faire bonne figure",
+      "meaning": "fare bella figura",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224696000
+    },
+    {
+      "id": "loc_0098",
+      "french": "faire grise mine",
+      "meaning": "fare il broncio, avere il muso lungo",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224697000
+    },
+    {
+      "id": "loc_0099",
+      "french": "faire mouche",
+      "meaning": "colpire nel segno, centrare l'obiettivo",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224698000
+    },
+    {
+      "id": "loc_0100",
+      "french": "faire fi de",
+      "meaning": "disdegnare, non curarsi di",
+      "note": "Sostenuto",
+      "createdAt": 1767224699000
+    },
+    {
+      "id": "loc_0101",
+      "french": "prendre en compte",
+      "meaning": "tenere conto di, prendere in considerazione",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224700000
+    },
+    {
+      "id": "loc_0102",
+      "french": "prendre en charge",
+      "meaning": "prendersi carico di, farsi carico di",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224701000
+    },
+    {
+      "id": "loc_0103",
+      "french": "prendre place",
+      "meaning": "prendere posto, accomodarsi",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224702000
+    },
+    {
+      "id": "loc_0104",
+      "french": "prendre parti pour",
+      "meaning": "schierarsi dalla parte di, prendere le parti di",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224703000
+    },
+    {
+      "id": "loc_0105",
+      "french": "prendre soin de",
+      "meaning": "prendersi cura di, aver cura di",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224704000
+    },
+    {
+      "id": "loc_0106",
+      "french": "prendre rendez-vous",
+      "meaning": "prendere appuntamento",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224705000
+    },
+    {
+      "id": "loc_0107",
+      "french": "prendre conscience de",
+      "meaning": "prendere coscienza di, rendersi conto di",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224706000
+    },
+    {
+      "id": "loc_0108",
+      "french": "prendre congé",
+      "meaning": "congedarsi, prendere congedo",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224707000
+    },
+    {
+      "id": "loc_0109",
+      "french": "prendre goût à",
+      "meaning": "prenderci gusto, appassionarsi a",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224708000
+    },
+    {
+      "id": "loc_0110",
+      "french": "prendre le large",
+      "meaning": "prendere il largo, allontanarsi",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224709000
+    },
+    {
+      "id": "loc_0111",
+      "french": "prendre le métro",
+      "meaning": "prendere la metropolitana",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224710000
+    },
+    {
+      "id": "loc_0112",
+      "french": "prendre le train",
+      "meaning": "prendere il treno",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224711000
+    },
+    {
+      "id": "loc_0113",
+      "french": "prendre le volant",
+      "meaning": "mettersi al volante",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224712000
+    },
+    {
+      "id": "loc_0114",
+      "french": "prendre la parole",
+      "meaning": "prendere la parola",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224713000
+    },
+    {
+      "id": "loc_0115",
+      "french": "prendre la porte",
+      "meaning": "prendere la porta, essere licenziato/uscire",
+      "note": "Familiare",
+      "createdAt": 1767224714000
+    },
+    {
+      "id": "loc_0116",
+      "french": "prendre la poudre d'escampette",
+      "meaning": "darsela a gambe, svignarsela",
+      "note": "Familiare/idiomatico",
+      "createdAt": 1767224715000
+    },
+    {
+      "id": "loc_0117",
+      "french": "prendre l'air",
+      "meaning": "prendere una boccata d'aria, uscire",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224716000
+    },
+    {
+      "id": "loc_0118",
+      "french": "prendre un coup de vieux",
+      "meaning": "invecchiare di colpo, accusare gli anni",
+      "note": "Familiare",
+      "createdAt": 1767224717000
+    },
+    {
+      "id": "loc_0119",
+      "french": "prendre un verre",
+      "meaning": "bere qualcosa, prendere un aperitivo",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224718000
+    },
+    {
+      "id": "loc_0120",
+      "french": "prendre une décision",
+      "meaning": "prendere una decisione",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224719000
+    },
+    {
+      "id": "loc_0121",
+      "french": "prendre une douche",
+      "meaning": "fare una doccia",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224720000
+    },
+    {
+      "id": "loc_0122",
+      "french": "prendre une photo",
+      "meaning": "scattare una foto, fare una foto",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224721000
+    },
+    {
+      "id": "loc_0123",
+      "french": "prendre des gants",
+      "meaning": "andarci coi piedi di piombo, usare tatto",
+      "note": "Idiomatico",
+      "createdAt": 1767224722000
+    },
+    {
+      "id": "loc_0124",
+      "french": "prendre des nouvelles",
+      "meaning": "chiedere notizie, informarsi su come sta qualcuno",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224723000
+    },
+    {
+      "id": "loc_0125",
+      "french": "prendre des risques",
+      "meaning": "prendersi dei rischi, correre rischi",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224724000
+    },
+    {
+      "id": "loc_0126",
+      "french": "prendre du recul",
+      "meaning": "prendere le distanze, fare un passo indietro",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224725000
+    },
+    {
+      "id": "loc_0127",
+      "french": "prendre du poids",
+      "meaning": "ingrassare, mettere su peso",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224726000
+    },
+    {
+      "id": "loc_0128",
+      "french": "prendre feu",
+      "meaning": "prendere fuoco, incendiarsi",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224727000
+    },
+    {
+      "id": "loc_0129",
+      "french": "prendre fin",
+      "meaning": "finire, terminare, avere termine",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224728000
+    },
+    {
+      "id": "loc_0130",
+      "french": "prendre forme",
+      "meaning": "prendere forma, concretizzarsi",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224729000
+    },
+    {
+      "id": "loc_0131",
+      "french": "prendre racine",
+      "meaning": "mettere radici, radicarsi",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224730000
+    },
+    {
+      "id": "loc_0132",
+      "french": "prendre son temps",
+      "meaning": "prendersi il proprio tempo, non avere fretta",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224731000
+    },
+    {
+      "id": "loc_0133",
+      "french": "prendre sur soi",
+      "meaning": "farsi forza, contenersi",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224732000
+    },
+    {
+      "id": "loc_0134",
+      "french": "prendre tout son sens",
+      "meaning": "acquistare pieno significato",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224733000
+    },
+    {
+      "id": "loc_0135",
+      "french": "prendre un pari",
+      "meaning": "fare una scommessa",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224734000
+    },
+    {
+      "id": "loc_0136",
+      "french": "prendre à témoin",
+      "meaning": "chiamare a testimone",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224735000
+    },
+    {
+      "id": "loc_0137",
+      "french": "prendre à partie",
+      "meaning": "prendersela con, attaccare verbalmente",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224736000
+    },
+    {
+      "id": "loc_0138",
+      "french": "prendre en flagrant délit",
+      "meaning": "cogliere in flagrante",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224737000
+    },
+    {
+      "id": "loc_0139",
+      "french": "prendre le dessus",
+      "meaning": "prendere il sopravvento, avere la meglio",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224738000
+    },
+    {
+      "id": "loc_0140",
+      "french": "prendre le pli",
+      "meaning": "prendere l'abitudine, ingranare",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224739000
+    },
+    {
+      "id": "loc_0141",
+      "french": "mettre en place",
+      "meaning": "mettere in atto, avviare, realizzare",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224740000
+    },
+    {
+      "id": "loc_0142",
+      "french": "mettre en œuvre",
+      "meaning": "attuare, mettere in pratica",
+      "note": "Formale/istituzionale",
+      "createdAt": 1767224741000
+    },
+    {
+      "id": "loc_0143",
+      "french": "mettre en valeur",
+      "meaning": "valorizzare, mettere in risalto",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224742000
+    },
+    {
+      "id": "loc_0144",
+      "french": "mettre en garde",
+      "meaning": "mettere in guardia, avvertire",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224743000
+    },
+    {
+      "id": "loc_0145",
+      "french": "mettre en cause",
+      "meaning": "mettere in discussione, incriminare",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224744000
+    },
+    {
+      "id": "loc_0146",
+      "french": "mettre en scène",
+      "meaning": "mettere in scena",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224745000
+    },
+    {
+      "id": "loc_0147",
+      "french": "mettre en avant",
+      "meaning": "mettere in evidenza, privilegiare",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224746000
+    },
+    {
+      "id": "loc_0148",
+      "french": "mettre en doute",
+      "meaning": "mettere in dubbio",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224747000
+    },
+    {
+      "id": "loc_0149",
+      "french": "mettre en relation",
+      "meaning": "mettere in contatto, collegare",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224748000
+    },
+    {
+      "id": "loc_0150",
+      "french": "mettre en ligne",
+      "meaning": "mettere online, pubblicare in rete",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224749000
+    },
+    {
+      "id": "loc_0151",
+      "french": "mettre en route",
+      "meaning": "avviare, mettere in moto, accendere",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224750000
+    },
+    {
+      "id": "loc_0152",
+      "french": "mettre en colère",
+      "meaning": "fare arrabbiare, far infuriare",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224751000
+    },
+    {
+      "id": "loc_0153",
+      "french": "mettre en appétit",
+      "meaning": "mettere appetito, stuzzicare l'appetito",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224752000
+    },
+    {
+      "id": "loc_0154",
+      "french": "mettre fin à",
+      "meaning": "porre fine a, far cessare",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224753000
+    },
+    {
+      "id": "loc_0155",
+      "french": "mettre la main à la pâte",
+      "meaning": "rimboccarsi le maniche, dare una mano",
+      "note": "Idiomatico",
+      "createdAt": 1767224754000
+    },
+    {
+      "id": "loc_0156",
+      "french": "mettre la puce à l'oreille",
+      "meaning": "mettere la pulce nell'orecchio",
+      "note": "Idiomatico",
+      "createdAt": 1767224755000
+    },
+    {
+      "id": "loc_0157",
+      "french": "mettre les bouchées doubles",
+      "meaning": "accelerare il ritmo, darsi da fare",
+      "note": "Idiomatico",
+      "createdAt": 1767224756000
+    },
+    {
+      "id": "loc_0158",
+      "french": "mettre les points sur les i",
+      "meaning": "mettere i puntini sulle i",
+      "note": "Idiomatico",
+      "createdAt": 1767224757000
+    },
+    {
+      "id": "loc_0159",
+      "french": "mettre au courant",
+      "meaning": "informare, mettere al corrente",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224758000
+    },
+    {
+      "id": "loc_0160",
+      "french": "mettre au point",
+      "meaning": "mettere a punto, perfezionare",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224759000
+    },
+    {
+      "id": "loc_0161",
+      "french": "mettre au jour",
+      "meaning": "portare alla luce, scoprire",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224760000
+    },
+    {
+      "id": "loc_0162",
+      "french": "mettre au monde",
+      "meaning": "mettere al mondo, partorire",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224761000
+    },
+    {
+      "id": "loc_0163",
+      "french": "mettre de côté",
+      "meaning": "mettere da parte, risparmiare",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224762000
+    },
+    {
+      "id": "loc_0164",
+      "french": "mettre hors de cause",
+      "meaning": "scagionare, mettere fuori causa",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224763000
+    },
+    {
+      "id": "loc_0165",
+      "french": "mettre la charrue avant les bœufs",
+      "meaning": "mettere il carro davanti ai buoi",
+      "note": "Idiomatico",
+      "createdAt": 1767224764000
+    },
+    {
+      "id": "loc_0166",
+      "french": "mettre le couvert",
+      "meaning": "apparecchiare la tavola",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224765000
+    },
+    {
+      "id": "loc_0167",
+      "french": "mettre le doigt sur",
+      "meaning": "mettere il dito su, individuare il problema",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224766000
+    },
+    {
+      "id": "loc_0168",
+      "french": "mettre pied à terre",
+      "meaning": "mettere piede a terra, scendere",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224767000
+    },
+    {
+      "id": "loc_0169",
+      "french": "mettre sous clé",
+      "meaning": "mettere sotto chiave",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224768000
+    },
+    {
+      "id": "loc_0170",
+      "french": "mettre à jour",
+      "meaning": "aggiornare, mettere al giorno",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224769000
+    },
+    {
+      "id": "loc_0171",
+      "french": "mettre à profit",
+      "meaning": "sfruttare, mettere a frutto",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224770000
+    },
+    {
+      "id": "loc_0172",
+      "french": "mettre à l'abri",
+      "meaning": "mettere al riparo, proteggere",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224771000
+    },
+    {
+      "id": "loc_0173",
+      "french": "mettre à l'aise",
+      "meaning": "mettere a proprio agio",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224772000
+    },
+    {
+      "id": "loc_0174",
+      "french": "mettre à l'épreuve",
+      "meaning": "mettere alla prova",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224773000
+    },
+    {
+      "id": "loc_0175",
+      "french": "mettre à nu",
+      "meaning": "mettere a nudo, svelare",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224774000
+    },
+    {
+      "id": "loc_0176",
+      "french": "mettre à rude épreuve",
+      "meaning": "mettere a dura prova",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224775000
+    },
+    {
+      "id": "loc_0177",
+      "french": "mettre un terme à",
+      "meaning": "porre termine a, concludere",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224776000
+    },
+    {
+      "id": "loc_0178",
+      "french": "mettre en relief",
+      "meaning": "mettere in rilievo",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224777000
+    },
+    {
+      "id": "loc_0179",
+      "french": "mettre en péril",
+      "meaning": "mettere a repentaglio, compromettere",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224778000
+    },
+    {
+      "id": "loc_0180",
+      "french": "mettre en veille",
+      "meaning": "mettere in standby, sospendere",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224779000
+    },
+    {
+      "id": "loc_0181",
+      "french": "donner lieu à",
+      "meaning": "dare luogo a, provocare, generare",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224780000
+    },
+    {
+      "id": "loc_0182",
+      "french": "donner raison à",
+      "meaning": "dare ragione a",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224781000
+    },
+    {
+      "id": "loc_0183",
+      "french": "donner tort à",
+      "meaning": "dare torto a",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224782000
+    },
+    {
+      "id": "loc_0184",
+      "french": "donner envie de",
+      "meaning": "far venire voglia di",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224783000
+    },
+    {
+      "id": "loc_0185",
+      "french": "donner un coup de main",
+      "meaning": "dare una mano, aiutare",
+      "note": "Familiare",
+      "createdAt": 1767224784000
+    },
+    {
+      "id": "loc_0186",
+      "french": "donner un coup de fil",
+      "meaning": "fare una telefonata, dare uno squillo",
+      "note": "Familiare",
+      "createdAt": 1767224785000
+    },
+    {
+      "id": "loc_0187",
+      "french": "donner carte blanche",
+      "meaning": "dare carta bianca",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224786000
+    },
+    {
+      "id": "loc_0188",
+      "french": "donner le change",
+      "meaning": "depistare, sviare l'attenzione",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224787000
+    },
+    {
+      "id": "loc_0189",
+      "french": "donner le la",
+      "meaning": "dare il via, dettare il tono",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224788000
+    },
+    {
+      "id": "loc_0190",
+      "french": "donner suite à",
+      "meaning": "dare seguito a",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224789000
+    },
+    {
+      "id": "loc_0191",
+      "french": "tenir compte de",
+      "meaning": "tenere conto di",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224790000
+    },
+    {
+      "id": "loc_0192",
+      "french": "tenir tête à",
+      "meaning": "tenere testa a, opporsi a",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224791000
+    },
+    {
+      "id": "loc_0193",
+      "french": "tenir parole",
+      "meaning": "mantenere la parola",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224792000
+    },
+    {
+      "id": "loc_0194",
+      "french": "tenir au courant",
+      "meaning": "tenere al corrente, informare",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224793000
+    },
+    {
+      "id": "loc_0195",
+      "french": "tenir en haleine",
+      "meaning": "tenere con il fiato sospeso",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224794000
+    },
+    {
+      "id": "loc_0196",
+      "french": "tenir en échec",
+      "meaning": "tenere in scacco, bloccare",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224795000
+    },
+    {
+      "id": "loc_0197",
+      "french": "tenir lieu de",
+      "meaning": "fare le veci di, sostituire",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224796000
+    },
+    {
+      "id": "loc_0198",
+      "french": "tenir rigueur à quelqu'un de",
+      "meaning": "serbare rancore a qualcuno per",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224797000
+    },
+    {
+      "id": "loc_0199",
+      "french": "tenir bon",
+      "meaning": "tenere duro, resistere",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224798000
+    },
+    {
+      "id": "loc_0200",
+      "french": "tenir le coup",
+      "meaning": "reggere, resistere allo sforzo",
+      "note": "Familiare",
+      "createdAt": 1767224799000
+    },
+    {
+      "id": "loc_0201",
+      "french": "porter atteinte à",
+      "meaning": "ledere, arrecare danno a",
+      "note": "Formale/giuridico",
+      "createdAt": 1767224800000
+    },
+    {
+      "id": "loc_0202",
+      "french": "porter plainte",
+      "meaning": "sporgere denuncia, querelare",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224801000
+    },
+    {
+      "id": "loc_0203",
+      "french": "porter secours",
+      "meaning": "portare soccorso, soccorrere",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224802000
+    },
+    {
+      "id": "loc_0204",
+      "french": "porter un jugement",
+      "meaning": "esprimere un giudizio, giudicare",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224803000
+    },
+    {
+      "id": "loc_0205",
+      "french": "porter ses fruits",
+      "meaning": "dare i suoi frutti",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224804000
+    },
+    {
+      "id": "loc_0206",
+      "french": "porter sur les nerfs",
+      "meaning": "dare sui nervi, innervosire",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224805000
+    },
+    {
+      "id": "loc_0207",
+      "french": "passer outre",
+      "meaning": "passare sopra a, ignorare",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224806000
+    },
+    {
+      "id": "loc_0208",
+      "french": "passer le temps",
+      "meaning": "passare il tempo, trascorrere il tempo",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224807000
+    },
+    {
+      "id": "loc_0209",
+      "french": "passer un examen",
+      "meaning": "sostenere un esame",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224808000
+    },
+    {
+      "id": "loc_0210",
+      "french": "passer à côté de",
+      "meaning": "lasciarsi sfuggire, non cogliere",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224809000
+    },
+    {
+      "id": "loc_0211",
+      "french": "passer l'éponge",
+      "meaning": "mettere una pietra sopra, perdonare",
+      "note": "Idiomatico",
+      "createdAt": 1767224810000
+    },
+    {
+      "id": "loc_0212",
+      "french": "aller de soi",
+      "meaning": "essere ovvio, andare da sé",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224811000
+    },
+    {
+      "id": "loc_0213",
+      "french": "aller de pair avec",
+      "meaning": "andare di pari passo con",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224812000
+    },
+    {
+      "id": "loc_0214",
+      "french": "aller droit au but",
+      "meaning": "andare dritto al sodo",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224813000
+    },
+    {
+      "id": "loc_0215",
+      "french": "aller voir",
+      "meaning": "andare a vedere, andare a trovare",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224814000
+    },
+    {
+      "id": "loc_0216",
+      "french": "venir à bout de",
+      "meaning": "venire a capo di, riuscire a risolvere",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224815000
+    },
+    {
+      "id": "loc_0217",
+      "french": "venir de + inf.",
+      "meaning": "avere appena fatto qualcosa",
+      "note": "Passato recente",
+      "createdAt": 1767224816000
+    },
+    {
+      "id": "loc_0218",
+      "french": "venir en aide à",
+      "meaning": "venire in aiuto di, soccorrere",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224817000
+    },
+    {
+      "id": "loc_0219",
+      "french": "venir à manquer",
+      "meaning": "venire a mancare, scarseggiare",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224818000
+    },
+    {
+      "id": "loc_0220",
+      "french": "venir à l'esprit",
+      "meaning": "venire in mente",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224819000
+    },
+    {
+      "id": "loc_0221",
+      "french": "se rendre compte de",
+      "meaning": "rendersi conto di",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224820000
+    },
+    {
+      "id": "loc_0222",
+      "french": "se rendre à",
+      "meaning": "recarsi a, andare in un luogo",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224821000
+    },
+    {
+      "id": "loc_0223",
+      "french": "se souvenir de",
+      "meaning": "ricordarsi di",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224822000
+    },
+    {
+      "id": "loc_0224",
+      "french": "se passer de",
+      "meaning": "fare a meno di",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224823000
+    },
+    {
+      "id": "loc_0225",
+      "french": "se méfier de",
+      "meaning": "diffidare di, non fidarsi di",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224824000
+    },
+    {
+      "id": "loc_0226",
+      "french": "se plaindre de",
+      "meaning": "lamentarsi di",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224825000
+    },
+    {
+      "id": "loc_0227",
+      "french": "se moquer de",
+      "meaning": "prendersi gioco di, ridere di",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224826000
+    },
+    {
+      "id": "loc_0228",
+      "french": "se charger de",
+      "meaning": "incaricarsi di, occuparsi di",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224827000
+    },
+    {
+      "id": "loc_0229",
+      "french": "se montrer à la hauteur",
+      "meaning": "mostrarsi all'altezza",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224828000
+    },
+    {
+      "id": "loc_0230",
+      "french": "se mettre en colère",
+      "meaning": "arrabbiarsi, infuriarsi",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224829000
+    },
+    {
+      "id": "loc_0231",
+      "french": "se mettre au travail",
+      "meaning": "mettersi al lavoro",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224830000
+    },
+    {
+      "id": "loc_0232",
+      "french": "se mettre d'accord",
+      "meaning": "mettersi d'accordo",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224831000
+    },
+    {
+      "id": "loc_0233",
+      "french": "se mettre en route",
+      "meaning": "mettersi in cammino, partire",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224832000
+    },
+    {
+      "id": "loc_0234",
+      "french": "se mettre à l'abri",
+      "meaning": "mettersi al riparo",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224833000
+    },
+    {
+      "id": "loc_0235",
+      "french": "se mettre à + inf.",
+      "meaning": "mettersi a, iniziare a",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224834000
+    },
+    {
+      "id": "loc_0236",
+      "french": "se tirer d'affaire",
+      "meaning": "cavarsela, uscire da una situazione difficile",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224835000
+    },
+    {
+      "id": "loc_0237",
+      "french": "se tromper de",
+      "meaning": "sbagliarsi su, prendere per errore",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224836000
+    },
+    {
+      "id": "loc_0238",
+      "french": "se faire mal",
+      "meaning": "farsi male",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224837000
+    },
+    {
+      "id": "loc_0239",
+      "french": "se faire attendre",
+      "meaning": "farsi attendere, tardare",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224838000
+    },
+    {
+      "id": "loc_0240",
+      "french": "se faire une idée",
+      "meaning": "farsi un'idea",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224839000
+    },
+    {
+      "id": "loc_0241",
+      "french": "se donner la peine de",
+      "meaning": "prendersi la briga di, disturbarsi a",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224840000
+    },
+    {
+      "id": "loc_0242",
+      "french": "se donner rendez-vous",
+      "meaning": "darsi appuntamento",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224841000
+    },
+    {
+      "id": "loc_0243",
+      "french": "se livrer à",
+      "meaning": "dedicarsi a, abbandonarsi a",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224842000
+    },
+    {
+      "id": "loc_0244",
+      "french": "se prêter à",
+      "meaning": "prestarsi a, essere adatto a",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224843000
+    },
+    {
+      "id": "loc_0245",
+      "french": "se tenir à carreau",
+      "meaning": "rigare dritto, stare buono",
+      "note": "Familiare",
+      "createdAt": 1767224844000
+    },
+    {
+      "id": "loc_0246",
+      "french": "se tenir au courant",
+      "meaning": "tenersi aggiornato, informarsi",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224845000
+    },
+    {
+      "id": "loc_0247",
+      "french": "se voir confier",
+      "meaning": "vedersi affidare, ricevere l'incarico di",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224846000
+    },
+    {
+      "id": "loc_0248",
+      "french": "se voir refuser",
+      "meaning": "vedersi rifiutare, ricevere un rifiuto",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224847000
+    },
+    {
+      "id": "loc_0249",
+      "french": "s'apercevoir de",
+      "meaning": "accorgersi di",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224848000
+    },
+    {
+      "id": "loc_0250",
+      "french": "s'attendre à",
+      "meaning": "aspettarsi qualcosa",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224849000
+    },
+    {
+      "id": "loc_0251",
+      "french": "s'occuper de",
+      "meaning": "occuparsi di",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224850000
+    },
+    {
+      "id": "loc_0252",
+      "french": "s'en prendre à",
+      "meaning": "prendersela con",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224851000
+    },
+    {
+      "id": "loc_0253",
+      "french": "s'en aller",
+      "meaning": "andarsene, andar via",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224852000
+    },
+    {
+      "id": "loc_0254",
+      "french": "s'agir de",
+      "meaning": "trattarsi di",
+      "note": "Impersonale: il s'agit de",
+      "createdAt": 1767224853000
+    },
+    {
+      "id": "loc_0255",
+      "french": "s'ennuyer à mourir",
+      "meaning": "annoiarsi a morte",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224854000
+    },
+    {
+      "id": "loc_0256",
+      "french": "s'efforcer de + inf.",
+      "meaning": "sforzarsi di, cercare di",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224855000
+    },
+    {
+      "id": "loc_0257",
+      "french": "s'empresser de + inf.",
+      "meaning": "affrettarsi a, premurarsi di",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224856000
+    },
+    {
+      "id": "loc_0258",
+      "french": "s'étonner de",
+      "meaning": "stupirsi di, meravigliarsi di",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224857000
+    },
+    {
+      "id": "loc_0259",
+      "french": "s'habituer à",
+      "meaning": "abituarsi a",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224858000
+    },
+    {
+      "id": "loc_0260",
+      "french": "s'intéresser à",
+      "meaning": "interessarsi a",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224859000
+    },
+    {
+      "id": "loc_0261",
+      "french": "tirer profit de",
+      "meaning": "trarre vantaggio da, approfittare di",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224860000
+    },
+    {
+      "id": "loc_0262",
+      "french": "tirer parti de",
+      "meaning": "trarre partito da, sfruttare",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224861000
+    },
+    {
+      "id": "loc_0263",
+      "french": "tirer au clair",
+      "meaning": "chiarire, fare luce su",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224862000
+    },
+    {
+      "id": "loc_0264",
+      "french": "tirer la sonnette d'alarme",
+      "meaning": "lanciare l'allarme, suonare il campanello d'allarme",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224863000
+    },
+    {
+      "id": "loc_0265",
+      "french": "tirer les marrons du feu",
+      "meaning": "cavare le castagne dal fuoco",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224864000
+    },
+    {
+      "id": "loc_0266",
+      "french": "tomber d'accord",
+      "meaning": "trovare un accordo, convenire",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224865000
+    },
+    {
+      "id": "loc_0267",
+      "french": "tomber dans le panneau",
+      "meaning": "cadere nel tranello, cascarci",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224866000
+    },
+    {
+      "id": "loc_0268",
+      "french": "tomber à pic",
+      "meaning": "capitare a fagiolo, arrivare al momento giusto",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224867000
+    },
+    {
+      "id": "loc_0269",
+      "french": "tomber à l'eau",
+      "meaning": "andare a monte, sfumare",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224868000
+    },
+    {
+      "id": "loc_0270",
+      "french": "tomber sous le sens",
+      "meaning": "essere evidente, saltare agli occhi",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224869000
+    },
+    {
+      "id": "loc_0271",
+      "french": "tourner autour du pot",
+      "meaning": "girare intorno al problema, menare il can per l'aia",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224870000
+    },
+    {
+      "id": "loc_0272",
+      "french": "tourner la page",
+      "meaning": "voltare pagina",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224871000
+    },
+    {
+      "id": "loc_0273",
+      "french": "tourner le dos à",
+      "meaning": "voltare le spalle a",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224872000
+    },
+    {
+      "id": "loc_0274",
+      "french": "tourner mal",
+      "meaning": "mettersi male, andare storto",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224873000
+    },
+    {
+      "id": "loc_0275",
+      "french": "trouver grâce aux yeux de",
+      "meaning": "trovare grazia agli occhi di, piacere a",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224874000
+    },
+    {
+      "id": "loc_0276",
+      "french": "trouver moyen de + inf.",
+      "meaning": "trovare il modo di",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224875000
+    },
+    {
+      "id": "loc_0277",
+      "french": "valoir la peine de + inf.",
+      "meaning": "valere la pena di",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224876000
+    },
+    {
+      "id": "loc_0278",
+      "french": "valoir son pesant d'or",
+      "meaning": "valere a peso d'oro",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224877000
+    },
+    {
+      "id": "loc_0279",
+      "french": "voir clair dans",
+      "meaning": "vederci chiaro in, capire bene",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224878000
+    },
+    {
+      "id": "loc_0280",
+      "french": "voir le jour",
+      "meaning": "vedere la luce, nascere",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224879000
+    },
+    {
+      "id": "loc_0281",
+      "french": "vouloir dire",
+      "meaning": "voler dire, significare",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224880000
+    },
+    {
+      "id": "loc_0282",
+      "french": "y voir clair",
+      "meaning": "vederci chiaro, capire la situazione",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224881000
+    },
+    {
+      "id": "loc_0283",
+      "french": "en avoir marre de",
+      "meaning": "esserne stufo, averne abbastanza di",
+      "note": "Familiare",
+      "createdAt": 1767224882000
+    },
+    {
+      "id": "loc_0284",
+      "french": "en vouloir à quelqu'un",
+      "meaning": "averla a male con qualcuno, serbare rancore",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224883000
+    },
+    {
+      "id": "loc_0285",
+      "french": "en venir aux mains",
+      "meaning": "venire alle mani",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224884000
+    },
+    {
+      "id": "loc_0286",
+      "french": "en venir à + inf.",
+      "meaning": "arrivare a, finire per",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224885000
+    },
+    {
+      "id": "loc_0287",
+      "french": "en finir avec",
+      "meaning": "farla finita con, chiudere con",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224886000
+    },
+    {
+      "id": "loc_0288",
+      "french": "en profiter pour + inf.",
+      "meaning": "approfittarne per",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224887000
+    },
+    {
+      "id": "loc_0289",
+      "french": "n'avoir rien à voir avec",
+      "meaning": "non avere nulla a che fare con",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224888000
+    },
+    {
+      "id": "loc_0290",
+      "french": "ne pas savoir où donner de la tête",
+      "meaning": "non sapere più dove girarsi, essere sommerso",
+      "note": "Locuzione verbale francese",
+      "createdAt": 1767224889000
+    },
+    {
+      "id": "loc_0291",
+      "french": "chercher à ce projet",
+      "meaning": "cercare di questo progetto",
+      "note": "Tentativo / scopo",
+      "createdAt": 1767224890000
+    },
+    {
+      "id": "loc_0292",
+      "french": "chercher à la situation",
+      "meaning": "cercare di la situazione",
+      "note": "Tentativo / scopo",
+      "createdAt": 1767224891000
+    },
+    {
+      "id": "loc_0293",
+      "french": "chercher à une décision importante",
+      "meaning": "cercare di una decisione importante",
+      "note": "Tentativo / scopo",
+      "createdAt": 1767224892000
+    },
+    {
+      "id": "loc_0294",
+      "french": "chercher à les conséquences",
+      "meaning": "cercare di le conseguenze",
+      "note": "Tentativo / scopo",
+      "createdAt": 1767224893000
+    },
+    {
+      "id": "loc_0295",
+      "french": "chercher à ce problème",
+      "meaning": "cercare di questo problema",
+      "note": "Tentativo / scopo",
+      "createdAt": 1767224894000
+    },
+    {
+      "id": "loc_0296",
+      "french": "chercher à la vérité",
+      "meaning": "cercare di la verità",
+      "note": "Tentativo / scopo",
+      "createdAt": 1767224895000
+    },
+    {
+      "id": "loc_0297",
+      "french": "chercher à le risque",
+      "meaning": "cercare di il rischio",
+      "note": "Tentativo / scopo",
+      "createdAt": 1767224896000
+    },
+    {
+      "id": "loc_0298",
+      "french": "chercher à les règles",
+      "meaning": "cercare di le regole",
+      "note": "Tentativo / scopo",
+      "createdAt": 1767224897000
+    },
+    {
+      "id": "loc_0299",
+      "french": "chercher à la proposition",
+      "meaning": "cercare di la proposta",
+      "note": "Tentativo / scopo",
+      "createdAt": 1767224898000
+    },
+    {
+      "id": "loc_0300",
+      "french": "chercher à l'occasion",
+      "meaning": "cercare di l'occasione",
+      "note": "Tentativo / scopo",
+      "createdAt": 1767224899000
+    },
+    {
+      "id": "loc_0301",
+      "french": "chercher à le budget",
+      "meaning": "cercare di il budget",
+      "note": "Tentativo / scopo",
+      "createdAt": 1767224900000
+    },
+    {
+      "id": "loc_0302",
+      "french": "chercher à les délais",
+      "meaning": "cercare di le scadenze",
+      "note": "Tentativo / scopo",
+      "createdAt": 1767224901000
+    },
+    {
+      "id": "loc_0303",
+      "french": "chercher à l'offre",
+      "meaning": "cercare di l'offerta",
+      "note": "Tentativo / scopo",
+      "createdAt": 1767224902000
+    },
+    {
+      "id": "loc_0304",
+      "french": "chercher à la demande",
+      "meaning": "cercare di la richiesta",
+      "note": "Tentativo / scopo",
+      "createdAt": 1767224903000
+    },
+    {
+      "id": "loc_0305",
+      "french": "chercher à le contrat",
+      "meaning": "cercare di il contratto",
+      "note": "Tentativo / scopo",
+      "createdAt": 1767224904000
+    },
+    {
+      "id": "loc_0306",
+      "french": "chercher à le changement",
+      "meaning": "cercare di il cambiamento",
+      "note": "Tentativo / scopo",
+      "createdAt": 1767224905000
+    },
+    {
+      "id": "loc_0307",
+      "french": "chercher à la priorité",
+      "meaning": "cercare di la priorità",
+      "note": "Tentativo / scopo",
+      "createdAt": 1767224906000
+    },
+    {
+      "id": "loc_0308",
+      "french": "chercher à la responsabilité",
+      "meaning": "cercare di la responsabilità",
+      "note": "Tentativo / scopo",
+      "createdAt": 1767224907000
+    },
+    {
+      "id": "loc_0309",
+      "french": "chercher à le message",
+      "meaning": "cercare di il messaggio",
+      "note": "Tentativo / scopo",
+      "createdAt": 1767224908000
+    },
+    {
+      "id": "loc_0310",
+      "french": "chercher à la nouvelle",
+      "meaning": "cercare di la notizia",
+      "note": "Tentativo / scopo",
+      "createdAt": 1767224909000
+    },
+    {
+      "id": "loc_0311",
+      "french": "réussir à ce projet",
+      "meaning": "riuscire a questo progetto",
+      "note": "Esito positivo",
+      "createdAt": 1767224910000
+    },
+    {
+      "id": "loc_0312",
+      "french": "réussir à la situation",
+      "meaning": "riuscire a la situazione",
+      "note": "Esito positivo",
+      "createdAt": 1767224911000
+    },
+    {
+      "id": "loc_0313",
+      "french": "réussir à une décision importante",
+      "meaning": "riuscire a una decisione importante",
+      "note": "Esito positivo",
+      "createdAt": 1767224912000
+    },
+    {
+      "id": "loc_0314",
+      "french": "réussir à les conséquences",
+      "meaning": "riuscire a le conseguenze",
+      "note": "Esito positivo",
+      "createdAt": 1767224913000
+    },
+    {
+      "id": "loc_0315",
+      "french": "réussir à ce problème",
+      "meaning": "riuscire a questo problema",
+      "note": "Esito positivo",
+      "createdAt": 1767224914000
+    },
+    {
+      "id": "loc_0316",
+      "french": "réussir à la vérité",
+      "meaning": "riuscire a la verità",
+      "note": "Esito positivo",
+      "createdAt": 1767224915000
+    },
+    {
+      "id": "loc_0317",
+      "french": "réussir à le risque",
+      "meaning": "riuscire a il rischio",
+      "note": "Esito positivo",
+      "createdAt": 1767224916000
+    },
+    {
+      "id": "loc_0318",
+      "french": "réussir à les règles",
+      "meaning": "riuscire a le regole",
+      "note": "Esito positivo",
+      "createdAt": 1767224917000
+    },
+    {
+      "id": "loc_0319",
+      "french": "réussir à la proposition",
+      "meaning": "riuscire a la proposta",
+      "note": "Esito positivo",
+      "createdAt": 1767224918000
+    },
+    {
+      "id": "loc_0320",
+      "french": "réussir à l'occasion",
+      "meaning": "riuscire a l'occasione",
+      "note": "Esito positivo",
+      "createdAt": 1767224919000
+    },
+    {
+      "id": "loc_0321",
+      "french": "réussir à le budget",
+      "meaning": "riuscire a il budget",
+      "note": "Esito positivo",
+      "createdAt": 1767224920000
+    },
+    {
+      "id": "loc_0322",
+      "french": "réussir à les délais",
+      "meaning": "riuscire a le scadenze",
+      "note": "Esito positivo",
+      "createdAt": 1767224921000
+    },
+    {
+      "id": "loc_0323",
+      "french": "réussir à l'offre",
+      "meaning": "riuscire a l'offerta",
+      "note": "Esito positivo",
+      "createdAt": 1767224922000
+    },
+    {
+      "id": "loc_0324",
+      "french": "réussir à la demande",
+      "meaning": "riuscire a la richiesta",
+      "note": "Esito positivo",
+      "createdAt": 1767224923000
+    },
+    {
+      "id": "loc_0325",
+      "french": "réussir à le contrat",
+      "meaning": "riuscire a il contratto",
+      "note": "Esito positivo",
+      "createdAt": 1767224924000
+    },
+    {
+      "id": "loc_0326",
+      "french": "réussir à le changement",
+      "meaning": "riuscire a il cambiamento",
+      "note": "Esito positivo",
+      "createdAt": 1767224925000
+    },
+    {
+      "id": "loc_0327",
+      "french": "réussir à la priorité",
+      "meaning": "riuscire a la priorità",
+      "note": "Esito positivo",
+      "createdAt": 1767224926000
+    },
+    {
+      "id": "loc_0328",
+      "french": "réussir à la responsabilité",
+      "meaning": "riuscire a la responsabilità",
+      "note": "Esito positivo",
+      "createdAt": 1767224927000
+    },
+    {
+      "id": "loc_0329",
+      "french": "réussir à le message",
+      "meaning": "riuscire a il messaggio",
+      "note": "Esito positivo",
+      "createdAt": 1767224928000
+    },
+    {
+      "id": "loc_0330",
+      "french": "réussir à la nouvelle",
+      "meaning": "riuscire a la notizia",
+      "note": "Esito positivo",
+      "createdAt": 1767224929000
+    },
+    {
+      "id": "loc_0331",
+      "french": "arriver à ce projet",
+      "meaning": "riuscire a questo progetto",
+      "note": "Raggiungimento",
+      "createdAt": 1767224930000
+    },
+    {
+      "id": "loc_0332",
+      "french": "arriver à la situation",
+      "meaning": "riuscire a la situazione",
+      "note": "Raggiungimento",
+      "createdAt": 1767224931000
+    },
+    {
+      "id": "loc_0333",
+      "french": "arriver à une décision importante",
+      "meaning": "riuscire a una decisione importante",
+      "note": "Raggiungimento",
+      "createdAt": 1767224932000
+    },
+    {
+      "id": "loc_0334",
+      "french": "arriver à les conséquences",
+      "meaning": "riuscire a le conseguenze",
+      "note": "Raggiungimento",
+      "createdAt": 1767224933000
+    },
+    {
+      "id": "loc_0335",
+      "french": "arriver à ce problème",
+      "meaning": "riuscire a questo problema",
+      "note": "Raggiungimento",
+      "createdAt": 1767224934000
+    },
+    {
+      "id": "loc_0336",
+      "french": "arriver à la vérité",
+      "meaning": "riuscire a la verità",
+      "note": "Raggiungimento",
+      "createdAt": 1767224935000
+    },
+    {
+      "id": "loc_0337",
+      "french": "arriver à le risque",
+      "meaning": "riuscire a il rischio",
+      "note": "Raggiungimento",
+      "createdAt": 1767224936000
+    },
+    {
+      "id": "loc_0338",
+      "french": "arriver à les règles",
+      "meaning": "riuscire a le regole",
+      "note": "Raggiungimento",
+      "createdAt": 1767224937000
+    },
+    {
+      "id": "loc_0339",
+      "french": "arriver à la proposition",
+      "meaning": "riuscire a la proposta",
+      "note": "Raggiungimento",
+      "createdAt": 1767224938000
+    },
+    {
+      "id": "loc_0340",
+      "french": "arriver à l'occasion",
+      "meaning": "riuscire a l'occasione",
+      "note": "Raggiungimento",
+      "createdAt": 1767224939000
+    },
+    {
+      "id": "loc_0341",
+      "french": "arriver à le budget",
+      "meaning": "riuscire a il budget",
+      "note": "Raggiungimento",
+      "createdAt": 1767224940000
+    },
+    {
+      "id": "loc_0342",
+      "french": "arriver à les délais",
+      "meaning": "riuscire a le scadenze",
+      "note": "Raggiungimento",
+      "createdAt": 1767224941000
+    },
+    {
+      "id": "loc_0343",
+      "french": "arriver à l'offre",
+      "meaning": "riuscire a l'offerta",
+      "note": "Raggiungimento",
+      "createdAt": 1767224942000
+    },
+    {
+      "id": "loc_0344",
+      "french": "arriver à la demande",
+      "meaning": "riuscire a la richiesta",
+      "note": "Raggiungimento",
+      "createdAt": 1767224943000
+    },
+    {
+      "id": "loc_0345",
+      "french": "arriver à le contrat",
+      "meaning": "riuscire a il contratto",
+      "note": "Raggiungimento",
+      "createdAt": 1767224944000
+    },
+    {
+      "id": "loc_0346",
+      "french": "arriver à le changement",
+      "meaning": "riuscire a il cambiamento",
+      "note": "Raggiungimento",
+      "createdAt": 1767224945000
+    },
+    {
+      "id": "loc_0347",
+      "french": "arriver à la priorité",
+      "meaning": "riuscire a la priorità",
+      "note": "Raggiungimento",
+      "createdAt": 1767224946000
+    },
+    {
+      "id": "loc_0348",
+      "french": "arriver à la responsabilité",
+      "meaning": "riuscire a la responsabilità",
+      "note": "Raggiungimento",
+      "createdAt": 1767224947000
+    },
+    {
+      "id": "loc_0349",
+      "french": "arriver à le message",
+      "meaning": "riuscire a il messaggio",
+      "note": "Raggiungimento",
+      "createdAt": 1767224948000
+    },
+    {
+      "id": "loc_0350",
+      "french": "arriver à la nouvelle",
+      "meaning": "riuscire a la notizia",
+      "note": "Raggiungimento",
+      "createdAt": 1767224949000
+    },
+    {
+      "id": "loc_0351",
+      "french": "continuer à ce projet",
+      "meaning": "continuare a questo progetto",
+      "note": "Continuità",
+      "createdAt": 1767224950000
+    },
+    {
+      "id": "loc_0352",
+      "french": "continuer à la situation",
+      "meaning": "continuare a la situazione",
+      "note": "Continuità",
+      "createdAt": 1767224951000
+    },
+    {
+      "id": "loc_0353",
+      "french": "continuer à une décision importante",
+      "meaning": "continuare a una decisione importante",
+      "note": "Continuità",
+      "createdAt": 1767224952000
+    },
+    {
+      "id": "loc_0354",
+      "french": "continuer à les conséquences",
+      "meaning": "continuare a le conseguenze",
+      "note": "Continuità",
+      "createdAt": 1767224953000
+    },
+    {
+      "id": "loc_0355",
+      "french": "continuer à ce problème",
+      "meaning": "continuare a questo problema",
+      "note": "Continuità",
+      "createdAt": 1767224954000
+    },
+    {
+      "id": "loc_0356",
+      "french": "continuer à la vérité",
+      "meaning": "continuare a la verità",
+      "note": "Continuità",
+      "createdAt": 1767224955000
+    },
+    {
+      "id": "loc_0357",
+      "french": "continuer à le risque",
+      "meaning": "continuare a il rischio",
+      "note": "Continuità",
+      "createdAt": 1767224956000
+    },
+    {
+      "id": "loc_0358",
+      "french": "continuer à les règles",
+      "meaning": "continuare a le regole",
+      "note": "Continuità",
+      "createdAt": 1767224957000
+    },
+    {
+      "id": "loc_0359",
+      "french": "continuer à la proposition",
+      "meaning": "continuare a la proposta",
+      "note": "Continuità",
+      "createdAt": 1767224958000
+    },
+    {
+      "id": "loc_0360",
+      "french": "continuer à l'occasion",
+      "meaning": "continuare a l'occasione",
+      "note": "Continuità",
+      "createdAt": 1767224959000
+    },
+    {
+      "id": "loc_0361",
+      "french": "continuer à le budget",
+      "meaning": "continuare a il budget",
+      "note": "Continuità",
+      "createdAt": 1767224960000
+    },
+    {
+      "id": "loc_0362",
+      "french": "continuer à les délais",
+      "meaning": "continuare a le scadenze",
+      "note": "Continuità",
+      "createdAt": 1767224961000
+    },
+    {
+      "id": "loc_0363",
+      "french": "continuer à l'offre",
+      "meaning": "continuare a l'offerta",
+      "note": "Continuità",
+      "createdAt": 1767224962000
+    },
+    {
+      "id": "loc_0364",
+      "french": "continuer à la demande",
+      "meaning": "continuare a la richiesta",
+      "note": "Continuità",
+      "createdAt": 1767224963000
+    },
+    {
+      "id": "loc_0365",
+      "french": "continuer à le contrat",
+      "meaning": "continuare a il contratto",
+      "note": "Continuità",
+      "createdAt": 1767224964000
+    },
+    {
+      "id": "loc_0366",
+      "french": "continuer à le changement",
+      "meaning": "continuare a il cambiamento",
+      "note": "Continuità",
+      "createdAt": 1767224965000
+    },
+    {
+      "id": "loc_0367",
+      "french": "continuer à la priorité",
+      "meaning": "continuare a la priorità",
+      "note": "Continuità",
+      "createdAt": 1767224966000
+    },
+    {
+      "id": "loc_0368",
+      "french": "continuer à la responsabilité",
+      "meaning": "continuare a la responsabilità",
+      "note": "Continuità",
+      "createdAt": 1767224967000
+    },
+    {
+      "id": "loc_0369",
+      "french": "continuer à le message",
+      "meaning": "continuare a il messaggio",
+      "note": "Continuità",
+      "createdAt": 1767224968000
+    },
+    {
+      "id": "loc_0370",
+      "french": "continuer à la nouvelle",
+      "meaning": "continuare a la notizia",
+      "note": "Continuità",
+      "createdAt": 1767224969000
+    },
+    {
+      "id": "loc_0371",
+      "french": "commencer à ce projet",
+      "meaning": "iniziare a questo progetto",
+      "note": "Avvio",
+      "createdAt": 1767224970000
+    },
+    {
+      "id": "loc_0372",
+      "french": "commencer à la situation",
+      "meaning": "iniziare a la situazione",
+      "note": "Avvio",
+      "createdAt": 1767224971000
+    },
+    {
+      "id": "loc_0373",
+      "french": "commencer à une décision importante",
+      "meaning": "iniziare a una decisione importante",
+      "note": "Avvio",
+      "createdAt": 1767224972000
+    },
+    {
+      "id": "loc_0374",
+      "french": "commencer à les conséquences",
+      "meaning": "iniziare a le conseguenze",
+      "note": "Avvio",
+      "createdAt": 1767224973000
+    },
+    {
+      "id": "loc_0375",
+      "french": "commencer à ce problème",
+      "meaning": "iniziare a questo problema",
+      "note": "Avvio",
+      "createdAt": 1767224974000
+    },
+    {
+      "id": "loc_0376",
+      "french": "commencer à la vérité",
+      "meaning": "iniziare a la verità",
+      "note": "Avvio",
+      "createdAt": 1767224975000
+    },
+    {
+      "id": "loc_0377",
+      "french": "commencer à le risque",
+      "meaning": "iniziare a il rischio",
+      "note": "Avvio",
+      "createdAt": 1767224976000
+    },
+    {
+      "id": "loc_0378",
+      "french": "commencer à les règles",
+      "meaning": "iniziare a le regole",
+      "note": "Avvio",
+      "createdAt": 1767224977000
+    },
+    {
+      "id": "loc_0379",
+      "french": "commencer à la proposition",
+      "meaning": "iniziare a la proposta",
+      "note": "Avvio",
+      "createdAt": 1767224978000
+    },
+    {
+      "id": "loc_0380",
+      "french": "commencer à l'occasion",
+      "meaning": "iniziare a l'occasione",
+      "note": "Avvio",
+      "createdAt": 1767224979000
+    },
+    {
+      "id": "loc_0381",
+      "french": "commencer à le budget",
+      "meaning": "iniziare a il budget",
+      "note": "Avvio",
+      "createdAt": 1767224980000
+    },
+    {
+      "id": "loc_0382",
+      "french": "commencer à les délais",
+      "meaning": "iniziare a le scadenze",
+      "note": "Avvio",
+      "createdAt": 1767224981000
+    },
+    {
+      "id": "loc_0383",
+      "french": "commencer à l'offre",
+      "meaning": "iniziare a l'offerta",
+      "note": "Avvio",
+      "createdAt": 1767224982000
+    },
+    {
+      "id": "loc_0384",
+      "french": "commencer à la demande",
+      "meaning": "iniziare a la richiesta",
+      "note": "Avvio",
+      "createdAt": 1767224983000
+    },
+    {
+      "id": "loc_0385",
+      "french": "commencer à le contrat",
+      "meaning": "iniziare a il contratto",
+      "note": "Avvio",
+      "createdAt": 1767224984000
+    },
+    {
+      "id": "loc_0386",
+      "french": "commencer à le changement",
+      "meaning": "iniziare a il cambiamento",
+      "note": "Avvio",
+      "createdAt": 1767224985000
+    },
+    {
+      "id": "loc_0387",
+      "french": "commencer à la priorité",
+      "meaning": "iniziare a la priorità",
+      "note": "Avvio",
+      "createdAt": 1767224986000
+    },
+    {
+      "id": "loc_0388",
+      "french": "commencer à la responsabilité",
+      "meaning": "iniziare a la responsabilità",
+      "note": "Avvio",
+      "createdAt": 1767224987000
+    },
+    {
+      "id": "loc_0389",
+      "french": "commencer à le message",
+      "meaning": "iniziare a il messaggio",
+      "note": "Avvio",
+      "createdAt": 1767224988000
+    },
+    {
+      "id": "loc_0390",
+      "french": "commencer à la nouvelle",
+      "meaning": "iniziare a la notizia",
+      "note": "Avvio",
+      "createdAt": 1767224989000
+    },
+    {
+      "id": "loc_0391",
+      "french": "cesser de ce projet",
+      "meaning": "smettere di questo progetto",
+      "note": "Interruzione",
+      "createdAt": 1767224990000
+    },
+    {
+      "id": "loc_0392",
+      "french": "cesser de la situation",
+      "meaning": "smettere di la situazione",
+      "note": "Interruzione",
+      "createdAt": 1767224991000
+    },
+    {
+      "id": "loc_0393",
+      "french": "cesser de une décision importante",
+      "meaning": "smettere di una decisione importante",
+      "note": "Interruzione",
+      "createdAt": 1767224992000
+    },
+    {
+      "id": "loc_0394",
+      "french": "cesser de les conséquences",
+      "meaning": "smettere di le conseguenze",
+      "note": "Interruzione",
+      "createdAt": 1767224993000
+    },
+    {
+      "id": "loc_0395",
+      "french": "cesser de ce problème",
+      "meaning": "smettere di questo problema",
+      "note": "Interruzione",
+      "createdAt": 1767224994000
+    },
+    {
+      "id": "loc_0396",
+      "french": "cesser de la vérité",
+      "meaning": "smettere di la verità",
+      "note": "Interruzione",
+      "createdAt": 1767224995000
+    },
+    {
+      "id": "loc_0397",
+      "french": "cesser de le risque",
+      "meaning": "smettere di il rischio",
+      "note": "Interruzione",
+      "createdAt": 1767224996000
+    },
+    {
+      "id": "loc_0398",
+      "french": "cesser de les règles",
+      "meaning": "smettere di le regole",
+      "note": "Interruzione",
+      "createdAt": 1767224997000
+    },
+    {
+      "id": "loc_0399",
+      "french": "cesser de la proposition",
+      "meaning": "smettere di la proposta",
+      "note": "Interruzione",
+      "createdAt": 1767224998000
+    },
+    {
+      "id": "loc_0400",
+      "french": "cesser de l'occasion",
+      "meaning": "smettere di l'occasione",
+      "note": "Interruzione",
+      "createdAt": 1767224999000
+    },
+    {
+      "id": "loc_0401",
+      "french": "cesser de le budget",
+      "meaning": "smettere di il budget",
+      "note": "Interruzione",
+      "createdAt": 1767225000000
+    },
+    {
+      "id": "loc_0402",
+      "french": "cesser de les délais",
+      "meaning": "smettere di le scadenze",
+      "note": "Interruzione",
+      "createdAt": 1767225001000
+    },
+    {
+      "id": "loc_0403",
+      "french": "cesser de l'offre",
+      "meaning": "smettere di l'offerta",
+      "note": "Interruzione",
+      "createdAt": 1767225002000
+    },
+    {
+      "id": "loc_0404",
+      "french": "cesser de la demande",
+      "meaning": "smettere di la richiesta",
+      "note": "Interruzione",
+      "createdAt": 1767225003000
+    },
+    {
+      "id": "loc_0405",
+      "french": "cesser de le contrat",
+      "meaning": "smettere di il contratto",
+      "note": "Interruzione",
+      "createdAt": 1767225004000
+    },
+    {
+      "id": "loc_0406",
+      "french": "cesser de le changement",
+      "meaning": "smettere di il cambiamento",
+      "note": "Interruzione",
+      "createdAt": 1767225005000
+    },
+    {
+      "id": "loc_0407",
+      "french": "cesser de la priorité",
+      "meaning": "smettere di la priorità",
+      "note": "Interruzione",
+      "createdAt": 1767225006000
+    },
+    {
+      "id": "loc_0408",
+      "french": "cesser de la responsabilité",
+      "meaning": "smettere di la responsabilità",
+      "note": "Interruzione",
+      "createdAt": 1767225007000
+    },
+    {
+      "id": "loc_0409",
+      "french": "cesser de le message",
+      "meaning": "smettere di il messaggio",
+      "note": "Interruzione",
+      "createdAt": 1767225008000
+    },
+    {
+      "id": "loc_0410",
+      "french": "cesser de la nouvelle",
+      "meaning": "smettere di la notizia",
+      "note": "Interruzione",
+      "createdAt": 1767225009000
+    },
+    {
+      "id": "loc_0411",
+      "french": "décider de ce projet",
+      "meaning": "decidere di questo progetto",
+      "note": "Scelta",
+      "createdAt": 1767225010000
+    },
+    {
+      "id": "loc_0412",
+      "french": "décider de la situation",
+      "meaning": "decidere di la situazione",
+      "note": "Scelta",
+      "createdAt": 1767225011000
+    },
+    {
+      "id": "loc_0413",
+      "french": "décider de une décision importante",
+      "meaning": "decidere di una decisione importante",
+      "note": "Scelta",
+      "createdAt": 1767225012000
+    },
+    {
+      "id": "loc_0414",
+      "french": "décider de les conséquences",
+      "meaning": "decidere di le conseguenze",
+      "note": "Scelta",
+      "createdAt": 1767225013000
+    },
+    {
+      "id": "loc_0415",
+      "french": "décider de ce problème",
+      "meaning": "decidere di questo problema",
+      "note": "Scelta",
+      "createdAt": 1767225014000
+    },
+    {
+      "id": "loc_0416",
+      "french": "décider de la vérité",
+      "meaning": "decidere di la verità",
+      "note": "Scelta",
+      "createdAt": 1767225015000
+    },
+    {
+      "id": "loc_0417",
+      "french": "décider de le risque",
+      "meaning": "decidere di il rischio",
+      "note": "Scelta",
+      "createdAt": 1767225016000
+    },
+    {
+      "id": "loc_0418",
+      "french": "décider de les règles",
+      "meaning": "decidere di le regole",
+      "note": "Scelta",
+      "createdAt": 1767225017000
+    },
+    {
+      "id": "loc_0419",
+      "french": "décider de la proposition",
+      "meaning": "decidere di la proposta",
+      "note": "Scelta",
+      "createdAt": 1767225018000
+    },
+    {
+      "id": "loc_0420",
+      "french": "décider de l'occasion",
+      "meaning": "decidere di l'occasione",
+      "note": "Scelta",
+      "createdAt": 1767225019000
+    },
+    {
+      "id": "loc_0421",
+      "french": "décider de le budget",
+      "meaning": "decidere di il budget",
+      "note": "Scelta",
+      "createdAt": 1767225020000
+    },
+    {
+      "id": "loc_0422",
+      "french": "décider de les délais",
+      "meaning": "decidere di le scadenze",
+      "note": "Scelta",
+      "createdAt": 1767225021000
+    },
+    {
+      "id": "loc_0423",
+      "french": "décider de l'offre",
+      "meaning": "decidere di l'offerta",
+      "note": "Scelta",
+      "createdAt": 1767225022000
+    },
+    {
+      "id": "loc_0424",
+      "french": "décider de la demande",
+      "meaning": "decidere di la richiesta",
+      "note": "Scelta",
+      "createdAt": 1767225023000
+    },
+    {
+      "id": "loc_0425",
+      "french": "décider de le contrat",
+      "meaning": "decidere di il contratto",
+      "note": "Scelta",
+      "createdAt": 1767225024000
+    },
+    {
+      "id": "loc_0426",
+      "french": "décider de le changement",
+      "meaning": "decidere di il cambiamento",
+      "note": "Scelta",
+      "createdAt": 1767225025000
+    },
+    {
+      "id": "loc_0427",
+      "french": "décider de la priorité",
+      "meaning": "decidere di la priorità",
+      "note": "Scelta",
+      "createdAt": 1767225026000
+    },
+    {
+      "id": "loc_0428",
+      "french": "décider de la responsabilité",
+      "meaning": "decidere di la responsabilità",
+      "note": "Scelta",
+      "createdAt": 1767225027000
+    },
+    {
+      "id": "loc_0429",
+      "french": "décider de le message",
+      "meaning": "decidere di il messaggio",
+      "note": "Scelta",
+      "createdAt": 1767225028000
+    },
+    {
+      "id": "loc_0430",
+      "french": "décider de la nouvelle",
+      "meaning": "decidere di la notizia",
+      "note": "Scelta",
+      "createdAt": 1767225029000
+    },
+    {
+      "id": "loc_0431",
+      "french": "refuser de ce projet",
+      "meaning": "rifiutarsi di questo progetto",
+      "note": "Rifiuto",
+      "createdAt": 1767225030000
+    },
+    {
+      "id": "loc_0432",
+      "french": "refuser de la situation",
+      "meaning": "rifiutarsi di la situazione",
+      "note": "Rifiuto",
+      "createdAt": 1767225031000
+    },
+    {
+      "id": "loc_0433",
+      "french": "refuser de une décision importante",
+      "meaning": "rifiutarsi di una decisione importante",
+      "note": "Rifiuto",
+      "createdAt": 1767225032000
+    },
+    {
+      "id": "loc_0434",
+      "french": "refuser de les conséquences",
+      "meaning": "rifiutarsi di le conseguenze",
+      "note": "Rifiuto",
+      "createdAt": 1767225033000
+    },
+    {
+      "id": "loc_0435",
+      "french": "refuser de ce problème",
+      "meaning": "rifiutarsi di questo problema",
+      "note": "Rifiuto",
+      "createdAt": 1767225034000
+    },
+    {
+      "id": "loc_0436",
+      "french": "refuser de la vérité",
+      "meaning": "rifiutarsi di la verità",
+      "note": "Rifiuto",
+      "createdAt": 1767225035000
+    },
+    {
+      "id": "loc_0437",
+      "french": "refuser de le risque",
+      "meaning": "rifiutarsi di il rischio",
+      "note": "Rifiuto",
+      "createdAt": 1767225036000
+    },
+    {
+      "id": "loc_0438",
+      "french": "refuser de les règles",
+      "meaning": "rifiutarsi di le regole",
+      "note": "Rifiuto",
+      "createdAt": 1767225037000
+    },
+    {
+      "id": "loc_0439",
+      "french": "refuser de la proposition",
+      "meaning": "rifiutarsi di la proposta",
+      "note": "Rifiuto",
+      "createdAt": 1767225038000
+    },
+    {
+      "id": "loc_0440",
+      "french": "refuser de l'occasion",
+      "meaning": "rifiutarsi di l'occasione",
+      "note": "Rifiuto",
+      "createdAt": 1767225039000
+    },
+    {
+      "id": "loc_0441",
+      "french": "refuser de le budget",
+      "meaning": "rifiutarsi di il budget",
+      "note": "Rifiuto",
+      "createdAt": 1767225040000
+    },
+    {
+      "id": "loc_0442",
+      "french": "refuser de les délais",
+      "meaning": "rifiutarsi di le scadenze",
+      "note": "Rifiuto",
+      "createdAt": 1767225041000
+    },
+    {
+      "id": "loc_0443",
+      "french": "refuser de l'offre",
+      "meaning": "rifiutarsi di l'offerta",
+      "note": "Rifiuto",
+      "createdAt": 1767225042000
+    },
+    {
+      "id": "loc_0444",
+      "french": "refuser de la demande",
+      "meaning": "rifiutarsi di la richiesta",
+      "note": "Rifiuto",
+      "createdAt": 1767225043000
+    },
+    {
+      "id": "loc_0445",
+      "french": "refuser de le contrat",
+      "meaning": "rifiutarsi di il contratto",
+      "note": "Rifiuto",
+      "createdAt": 1767225044000
+    },
+    {
+      "id": "loc_0446",
+      "french": "refuser de le changement",
+      "meaning": "rifiutarsi di il cambiamento",
+      "note": "Rifiuto",
+      "createdAt": 1767225045000
+    },
+    {
+      "id": "loc_0447",
+      "french": "refuser de la priorité",
+      "meaning": "rifiutarsi di la priorità",
+      "note": "Rifiuto",
+      "createdAt": 1767225046000
+    },
+    {
+      "id": "loc_0448",
+      "french": "refuser de la responsabilité",
+      "meaning": "rifiutarsi di la responsabilità",
+      "note": "Rifiuto",
+      "createdAt": 1767225047000
+    },
+    {
+      "id": "loc_0449",
+      "french": "refuser de le message",
+      "meaning": "rifiutarsi di il messaggio",
+      "note": "Rifiuto",
+      "createdAt": 1767225048000
+    },
+    {
+      "id": "loc_0450",
+      "french": "refuser de la nouvelle",
+      "meaning": "rifiutarsi di la notizia",
+      "note": "Rifiuto",
+      "createdAt": 1767225049000
+    },
+    {
+      "id": "loc_0451",
+      "french": "accepter de ce projet",
+      "meaning": "accettare di questo progetto",
+      "note": "Accettazione",
+      "createdAt": 1767225050000
+    },
+    {
+      "id": "loc_0452",
+      "french": "accepter de la situation",
+      "meaning": "accettare di la situazione",
+      "note": "Accettazione",
+      "createdAt": 1767225051000
+    },
+    {
+      "id": "loc_0453",
+      "french": "accepter de une décision importante",
+      "meaning": "accettare di una decisione importante",
+      "note": "Accettazione",
+      "createdAt": 1767225052000
+    },
+    {
+      "id": "loc_0454",
+      "french": "accepter de les conséquences",
+      "meaning": "accettare di le conseguenze",
+      "note": "Accettazione",
+      "createdAt": 1767225053000
+    },
+    {
+      "id": "loc_0455",
+      "french": "accepter de ce problème",
+      "meaning": "accettare di questo problema",
+      "note": "Accettazione",
+      "createdAt": 1767225054000
+    },
+    {
+      "id": "loc_0456",
+      "french": "accepter de la vérité",
+      "meaning": "accettare di la verità",
+      "note": "Accettazione",
+      "createdAt": 1767225055000
+    },
+    {
+      "id": "loc_0457",
+      "french": "accepter de le risque",
+      "meaning": "accettare di il rischio",
+      "note": "Accettazione",
+      "createdAt": 1767225056000
+    },
+    {
+      "id": "loc_0458",
+      "french": "accepter de les règles",
+      "meaning": "accettare di le regole",
+      "note": "Accettazione",
+      "createdAt": 1767225057000
+    },
+    {
+      "id": "loc_0459",
+      "french": "accepter de la proposition",
+      "meaning": "accettare di la proposta",
+      "note": "Accettazione",
+      "createdAt": 1767225058000
+    },
+    {
+      "id": "loc_0460",
+      "french": "accepter de l'occasion",
+      "meaning": "accettare di l'occasione",
+      "note": "Accettazione",
+      "createdAt": 1767225059000
+    },
+    {
+      "id": "loc_0461",
+      "french": "accepter de le budget",
+      "meaning": "accettare di il budget",
+      "note": "Accettazione",
+      "createdAt": 1767225060000
+    },
+    {
+      "id": "loc_0462",
+      "french": "accepter de les délais",
+      "meaning": "accettare di le scadenze",
+      "note": "Accettazione",
+      "createdAt": 1767225061000
+    },
+    {
+      "id": "loc_0463",
+      "french": "accepter de l'offre",
+      "meaning": "accettare di l'offerta",
+      "note": "Accettazione",
+      "createdAt": 1767225062000
+    },
+    {
+      "id": "loc_0464",
+      "french": "accepter de la demande",
+      "meaning": "accettare di la richiesta",
+      "note": "Accettazione",
+      "createdAt": 1767225063000
+    },
+    {
+      "id": "loc_0465",
+      "french": "accepter de le contrat",
+      "meaning": "accettare di il contratto",
+      "note": "Accettazione",
+      "createdAt": 1767225064000
+    },
+    {
+      "id": "loc_0466",
+      "french": "accepter de le changement",
+      "meaning": "accettare di il cambiamento",
+      "note": "Accettazione",
+      "createdAt": 1767225065000
+    },
+    {
+      "id": "loc_0467",
+      "french": "accepter de la priorité",
+      "meaning": "accettare di la priorità",
+      "note": "Accettazione",
+      "createdAt": 1767225066000
+    },
+    {
+      "id": "loc_0468",
+      "french": "accepter de la responsabilité",
+      "meaning": "accettare di la responsabilità",
+      "note": "Accettazione",
+      "createdAt": 1767225067000
+    },
+    {
+      "id": "loc_0469",
+      "french": "accepter de le message",
+      "meaning": "accettare di il messaggio",
+      "note": "Accettazione",
+      "createdAt": 1767225068000
+    },
+    {
+      "id": "loc_0470",
+      "french": "accepter de la nouvelle",
+      "meaning": "accettare di la notizia",
+      "note": "Accettazione",
+      "createdAt": 1767225069000
+    },
+    {
+      "id": "loc_0471",
+      "french": "promettre de ce projet",
+      "meaning": "promettere di questo progetto",
+      "note": "Impegno",
+      "createdAt": 1767225070000
+    },
+    {
+      "id": "loc_0472",
+      "french": "promettre de la situation",
+      "meaning": "promettere di la situazione",
+      "note": "Impegno",
+      "createdAt": 1767225071000
+    },
+    {
+      "id": "loc_0473",
+      "french": "promettre de une décision importante",
+      "meaning": "promettere di una decisione importante",
+      "note": "Impegno",
+      "createdAt": 1767225072000
+    },
+    {
+      "id": "loc_0474",
+      "french": "promettre de les conséquences",
+      "meaning": "promettere di le conseguenze",
+      "note": "Impegno",
+      "createdAt": 1767225073000
+    },
+    {
+      "id": "loc_0475",
+      "french": "promettre de ce problème",
+      "meaning": "promettere di questo problema",
+      "note": "Impegno",
+      "createdAt": 1767225074000
+    },
+    {
+      "id": "loc_0476",
+      "french": "promettre de la vérité",
+      "meaning": "promettere di la verità",
+      "note": "Impegno",
+      "createdAt": 1767225075000
+    },
+    {
+      "id": "loc_0477",
+      "french": "promettre de le risque",
+      "meaning": "promettere di il rischio",
+      "note": "Impegno",
+      "createdAt": 1767225076000
+    },
+    {
+      "id": "loc_0478",
+      "french": "promettre de les règles",
+      "meaning": "promettere di le regole",
+      "note": "Impegno",
+      "createdAt": 1767225077000
+    },
+    {
+      "id": "loc_0479",
+      "french": "promettre de la proposition",
+      "meaning": "promettere di la proposta",
+      "note": "Impegno",
+      "createdAt": 1767225078000
+    },
+    {
+      "id": "loc_0480",
+      "french": "promettre de l'occasion",
+      "meaning": "promettere di l'occasione",
+      "note": "Impegno",
+      "createdAt": 1767225079000
+    },
+    {
+      "id": "loc_0481",
+      "french": "promettre de le budget",
+      "meaning": "promettere di il budget",
+      "note": "Impegno",
+      "createdAt": 1767225080000
+    },
+    {
+      "id": "loc_0482",
+      "french": "promettre de les délais",
+      "meaning": "promettere di le scadenze",
+      "note": "Impegno",
+      "createdAt": 1767225081000
+    },
+    {
+      "id": "loc_0483",
+      "french": "promettre de l'offre",
+      "meaning": "promettere di l'offerta",
+      "note": "Impegno",
+      "createdAt": 1767225082000
+    },
+    {
+      "id": "loc_0484",
+      "french": "promettre de la demande",
+      "meaning": "promettere di la richiesta",
+      "note": "Impegno",
+      "createdAt": 1767225083000
+    },
+    {
+      "id": "loc_0485",
+      "french": "promettre de le contrat",
+      "meaning": "promettere di il contratto",
+      "note": "Impegno",
+      "createdAt": 1767225084000
+    },
+    {
+      "id": "loc_0486",
+      "french": "promettre de le changement",
+      "meaning": "promettere di il cambiamento",
+      "note": "Impegno",
+      "createdAt": 1767225085000
+    },
+    {
+      "id": "loc_0487",
+      "french": "promettre de la priorité",
+      "meaning": "promettere di la priorità",
+      "note": "Impegno",
+      "createdAt": 1767225086000
+    },
+    {
+      "id": "loc_0488",
+      "french": "promettre de la responsabilité",
+      "meaning": "promettere di la responsabilità",
+      "note": "Impegno",
+      "createdAt": 1767225087000
+    },
+    {
+      "id": "loc_0489",
+      "french": "promettre de le message",
+      "meaning": "promettere di il messaggio",
+      "note": "Impegno",
+      "createdAt": 1767225088000
+    },
+    {
+      "id": "loc_0490",
+      "french": "promettre de la nouvelle",
+      "meaning": "promettere di la notizia",
+      "note": "Impegno",
+      "createdAt": 1767225089000
+    },
+    {
+      "id": "loc_0491",
+      "french": "menacer de ce projet",
+      "meaning": "minacciare di questo progetto",
+      "note": "Minaccia",
+      "createdAt": 1767225090000
+    },
+    {
+      "id": "loc_0492",
+      "french": "menacer de la situation",
+      "meaning": "minacciare di la situazione",
+      "note": "Minaccia",
+      "createdAt": 1767225091000
+    },
+    {
+      "id": "loc_0493",
+      "french": "menacer de une décision importante",
+      "meaning": "minacciare di una decisione importante",
+      "note": "Minaccia",
+      "createdAt": 1767225092000
+    },
+    {
+      "id": "loc_0494",
+      "french": "menacer de les conséquences",
+      "meaning": "minacciare di le conseguenze",
+      "note": "Minaccia",
+      "createdAt": 1767225093000
+    },
+    {
+      "id": "loc_0495",
+      "french": "menacer de ce problème",
+      "meaning": "minacciare di questo problema",
+      "note": "Minaccia",
+      "createdAt": 1767225094000
+    },
+    {
+      "id": "loc_0496",
+      "french": "menacer de la vérité",
+      "meaning": "minacciare di la verità",
+      "note": "Minaccia",
+      "createdAt": 1767225095000
+    },
+    {
+      "id": "loc_0497",
+      "french": "menacer de le risque",
+      "meaning": "minacciare di il rischio",
+      "note": "Minaccia",
+      "createdAt": 1767225096000
+    },
+    {
+      "id": "loc_0498",
+      "french": "menacer de les règles",
+      "meaning": "minacciare di le regole",
+      "note": "Minaccia",
+      "createdAt": 1767225097000
+    },
+    {
+      "id": "loc_0499",
+      "french": "menacer de la proposition",
+      "meaning": "minacciare di la proposta",
+      "note": "Minaccia",
+      "createdAt": 1767225098000
+    },
+    {
+      "id": "loc_0500",
+      "french": "menacer de l'occasion",
+      "meaning": "minacciare di l'occasione",
+      "note": "Minaccia",
+      "createdAt": 1767225099000
+    },
+    {
+      "id": "loc_0501",
+      "french": "menacer de le budget",
+      "meaning": "minacciare di il budget",
+      "note": "Minaccia",
+      "createdAt": 1767225100000
+    },
+    {
+      "id": "loc_0502",
+      "french": "menacer de les délais",
+      "meaning": "minacciare di le scadenze",
+      "note": "Minaccia",
+      "createdAt": 1767225101000
+    },
+    {
+      "id": "loc_0503",
+      "french": "menacer de l'offre",
+      "meaning": "minacciare di l'offerta",
+      "note": "Minaccia",
+      "createdAt": 1767225102000
+    },
+    {
+      "id": "loc_0504",
+      "french": "menacer de la demande",
+      "meaning": "minacciare di la richiesta",
+      "note": "Minaccia",
+      "createdAt": 1767225103000
+    },
+    {
+      "id": "loc_0505",
+      "french": "menacer de le contrat",
+      "meaning": "minacciare di il contratto",
+      "note": "Minaccia",
+      "createdAt": 1767225104000
+    },
+    {
+      "id": "loc_0506",
+      "french": "menacer de le changement",
+      "meaning": "minacciare di il cambiamento",
+      "note": "Minaccia",
+      "createdAt": 1767225105000
+    },
+    {
+      "id": "loc_0507",
+      "french": "menacer de la priorité",
+      "meaning": "minacciare di la priorità",
+      "note": "Minaccia",
+      "createdAt": 1767225106000
+    },
+    {
+      "id": "loc_0508",
+      "french": "menacer de la responsabilité",
+      "meaning": "minacciare di la responsabilità",
+      "note": "Minaccia",
+      "createdAt": 1767225107000
+    },
+    {
+      "id": "loc_0509",
+      "french": "menacer de le message",
+      "meaning": "minacciare di il messaggio",
+      "note": "Minaccia",
+      "createdAt": 1767225108000
+    },
+    {
+      "id": "loc_0510",
+      "french": "menacer de la nouvelle",
+      "meaning": "minacciare di la notizia",
+      "note": "Minaccia",
+      "createdAt": 1767225109000
+    },
+    {
+      "id": "loc_0511",
+      "french": "proposer de ce projet",
+      "meaning": "proporre di questo progetto",
+      "note": "Proposta",
+      "createdAt": 1767225110000
+    },
+    {
+      "id": "loc_0512",
+      "french": "proposer de la situation",
+      "meaning": "proporre di la situazione",
+      "note": "Proposta",
+      "createdAt": 1767225111000
+    },
+    {
+      "id": "loc_0513",
+      "french": "proposer de une décision importante",
+      "meaning": "proporre di una decisione importante",
+      "note": "Proposta",
+      "createdAt": 1767225112000
+    },
+    {
+      "id": "loc_0514",
+      "french": "proposer de les conséquences",
+      "meaning": "proporre di le conseguenze",
+      "note": "Proposta",
+      "createdAt": 1767225113000
+    },
+    {
+      "id": "loc_0515",
+      "french": "proposer de ce problème",
+      "meaning": "proporre di questo problema",
+      "note": "Proposta",
+      "createdAt": 1767225114000
+    },
+    {
+      "id": "loc_0516",
+      "french": "proposer de la vérité",
+      "meaning": "proporre di la verità",
+      "note": "Proposta",
+      "createdAt": 1767225115000
+    },
+    {
+      "id": "loc_0517",
+      "french": "proposer de le risque",
+      "meaning": "proporre di il rischio",
+      "note": "Proposta",
+      "createdAt": 1767225116000
+    },
+    {
+      "id": "loc_0518",
+      "french": "proposer de les règles",
+      "meaning": "proporre di le regole",
+      "note": "Proposta",
+      "createdAt": 1767225117000
+    },
+    {
+      "id": "loc_0519",
+      "french": "proposer de la proposition",
+      "meaning": "proporre di la proposta",
+      "note": "Proposta",
+      "createdAt": 1767225118000
+    },
+    {
+      "id": "loc_0520",
+      "french": "proposer de l'occasion",
+      "meaning": "proporre di l'occasione",
+      "note": "Proposta",
+      "createdAt": 1767225119000
+    },
+    {
+      "id": "loc_0521",
+      "french": "proposer de le budget",
+      "meaning": "proporre di il budget",
+      "note": "Proposta",
+      "createdAt": 1767225120000
+    },
+    {
+      "id": "loc_0522",
+      "french": "proposer de les délais",
+      "meaning": "proporre di le scadenze",
+      "note": "Proposta",
+      "createdAt": 1767225121000
+    },
+    {
+      "id": "loc_0523",
+      "french": "proposer de l'offre",
+      "meaning": "proporre di l'offerta",
+      "note": "Proposta",
+      "createdAt": 1767225122000
+    },
+    {
+      "id": "loc_0524",
+      "french": "proposer de la demande",
+      "meaning": "proporre di la richiesta",
+      "note": "Proposta",
+      "createdAt": 1767225123000
+    },
+    {
+      "id": "loc_0525",
+      "french": "proposer de le contrat",
+      "meaning": "proporre di il contratto",
+      "note": "Proposta",
+      "createdAt": 1767225124000
+    },
+    {
+      "id": "loc_0526",
+      "french": "proposer de le changement",
+      "meaning": "proporre di il cambiamento",
+      "note": "Proposta",
+      "createdAt": 1767225125000
+    },
+    {
+      "id": "loc_0527",
+      "french": "proposer de la priorité",
+      "meaning": "proporre di la priorità",
+      "note": "Proposta",
+      "createdAt": 1767225126000
+    },
+    {
+      "id": "loc_0528",
+      "french": "proposer de la responsabilité",
+      "meaning": "proporre di la responsabilità",
+      "note": "Proposta",
+      "createdAt": 1767225127000
+    },
+    {
+      "id": "loc_0529",
+      "french": "proposer de le message",
+      "meaning": "proporre di il messaggio",
+      "note": "Proposta",
+      "createdAt": 1767225128000
+    },
+    {
+      "id": "loc_0530",
+      "french": "proposer de la nouvelle",
+      "meaning": "proporre di la notizia",
+      "note": "Proposta",
+      "createdAt": 1767225129000
+    },
+    {
+      "id": "loc_0531",
+      "french": "risquer de ce projet",
+      "meaning": "rischiare di questo progetto",
+      "note": "Rischio",
+      "createdAt": 1767225130000
+    },
+    {
+      "id": "loc_0532",
+      "french": "risquer de la situation",
+      "meaning": "rischiare di la situazione",
+      "note": "Rischio",
+      "createdAt": 1767225131000
+    },
+    {
+      "id": "loc_0533",
+      "french": "risquer de une décision importante",
+      "meaning": "rischiare di una decisione importante",
+      "note": "Rischio",
+      "createdAt": 1767225132000
+    },
+    {
+      "id": "loc_0534",
+      "french": "risquer de les conséquences",
+      "meaning": "rischiare di le conseguenze",
+      "note": "Rischio",
+      "createdAt": 1767225133000
+    },
+    {
+      "id": "loc_0535",
+      "french": "risquer de ce problème",
+      "meaning": "rischiare di questo problema",
+      "note": "Rischio",
+      "createdAt": 1767225134000
+    },
+    {
+      "id": "loc_0536",
+      "french": "risquer de la vérité",
+      "meaning": "rischiare di la verità",
+      "note": "Rischio",
+      "createdAt": 1767225135000
+    },
+    {
+      "id": "loc_0537",
+      "french": "risquer de le risque",
+      "meaning": "rischiare di il rischio",
+      "note": "Rischio",
+      "createdAt": 1767225136000
+    },
+    {
+      "id": "loc_0538",
+      "french": "risquer de les règles",
+      "meaning": "rischiare di le regole",
+      "note": "Rischio",
+      "createdAt": 1767225137000
+    },
+    {
+      "id": "loc_0539",
+      "french": "risquer de la proposition",
+      "meaning": "rischiare di la proposta",
+      "note": "Rischio",
+      "createdAt": 1767225138000
+    },
+    {
+      "id": "loc_0540",
+      "french": "risquer de l'occasion",
+      "meaning": "rischiare di l'occasione",
+      "note": "Rischio",
+      "createdAt": 1767225139000
+    },
+    {
+      "id": "loc_0541",
+      "french": "risquer de le budget",
+      "meaning": "rischiare di il budget",
+      "note": "Rischio",
+      "createdAt": 1767225140000
+    },
+    {
+      "id": "loc_0542",
+      "french": "risquer de les délais",
+      "meaning": "rischiare di le scadenze",
+      "note": "Rischio",
+      "createdAt": 1767225141000
+    },
+    {
+      "id": "loc_0543",
+      "french": "risquer de l'offre",
+      "meaning": "rischiare di l'offerta",
+      "note": "Rischio",
+      "createdAt": 1767225142000
+    },
+    {
+      "id": "loc_0544",
+      "french": "risquer de la demande",
+      "meaning": "rischiare di la richiesta",
+      "note": "Rischio",
+      "createdAt": 1767225143000
+    },
+    {
+      "id": "loc_0545",
+      "french": "risquer de le contrat",
+      "meaning": "rischiare di il contratto",
+      "note": "Rischio",
+      "createdAt": 1767225144000
+    },
+    {
+      "id": "loc_0546",
+      "french": "risquer de le changement",
+      "meaning": "rischiare di il cambiamento",
+      "note": "Rischio",
+      "createdAt": 1767225145000
+    },
+    {
+      "id": "loc_0547",
+      "french": "risquer de la priorité",
+      "meaning": "rischiare di la priorità",
+      "note": "Rischio",
+      "createdAt": 1767225146000
+    },
+    {
+      "id": "loc_0548",
+      "french": "risquer de la responsabilité",
+      "meaning": "rischiare di la responsabilità",
+      "note": "Rischio",
+      "createdAt": 1767225147000
+    },
+    {
+      "id": "loc_0549",
+      "french": "risquer de le message",
+      "meaning": "rischiare di il messaggio",
+      "note": "Rischio",
+      "createdAt": 1767225148000
+    },
+    {
+      "id": "loc_0550",
+      "french": "risquer de la nouvelle",
+      "meaning": "rischiare di la notizia",
+      "note": "Rischio",
+      "createdAt": 1767225149000
+    },
+    {
+      "id": "loc_0551",
+      "french": "tenter de ce projet",
+      "meaning": "tentare di questo progetto",
+      "note": "Tentativo",
+      "createdAt": 1767225150000
+    },
+    {
+      "id": "loc_0552",
+      "french": "tenter de la situation",
+      "meaning": "tentare di la situazione",
+      "note": "Tentativo",
+      "createdAt": 1767225151000
+    },
+    {
+      "id": "loc_0553",
+      "french": "tenter de une décision importante",
+      "meaning": "tentare di una decisione importante",
+      "note": "Tentativo",
+      "createdAt": 1767225152000
+    },
+    {
+      "id": "loc_0554",
+      "french": "tenter de les conséquences",
+      "meaning": "tentare di le conseguenze",
+      "note": "Tentativo",
+      "createdAt": 1767225153000
+    },
+    {
+      "id": "loc_0555",
+      "french": "tenter de ce problème",
+      "meaning": "tentare di questo problema",
+      "note": "Tentativo",
+      "createdAt": 1767225154000
+    },
+    {
+      "id": "loc_0556",
+      "french": "tenter de la vérité",
+      "meaning": "tentare di la verità",
+      "note": "Tentativo",
+      "createdAt": 1767225155000
+    },
+    {
+      "id": "loc_0557",
+      "french": "tenter de le risque",
+      "meaning": "tentare di il rischio",
+      "note": "Tentativo",
+      "createdAt": 1767225156000
+    },
+    {
+      "id": "loc_0558",
+      "french": "tenter de les règles",
+      "meaning": "tentare di le regole",
+      "note": "Tentativo",
+      "createdAt": 1767225157000
+    },
+    {
+      "id": "loc_0559",
+      "french": "tenter de la proposition",
+      "meaning": "tentare di la proposta",
+      "note": "Tentativo",
+      "createdAt": 1767225158000
+    },
+    {
+      "id": "loc_0560",
+      "french": "tenter de l'occasion",
+      "meaning": "tentare di l'occasione",
+      "note": "Tentativo",
+      "createdAt": 1767225159000
+    },
+    {
+      "id": "loc_0561",
+      "french": "tenter de le budget",
+      "meaning": "tentare di il budget",
+      "note": "Tentativo",
+      "createdAt": 1767225160000
+    },
+    {
+      "id": "loc_0562",
+      "french": "tenter de les délais",
+      "meaning": "tentare di le scadenze",
+      "note": "Tentativo",
+      "createdAt": 1767225161000
+    },
+    {
+      "id": "loc_0563",
+      "french": "tenter de l'offre",
+      "meaning": "tentare di l'offerta",
+      "note": "Tentativo",
+      "createdAt": 1767225162000
+    },
+    {
+      "id": "loc_0564",
+      "french": "tenter de la demande",
+      "meaning": "tentare di la richiesta",
+      "note": "Tentativo",
+      "createdAt": 1767225163000
+    },
+    {
+      "id": "loc_0565",
+      "french": "tenter de le contrat",
+      "meaning": "tentare di il contratto",
+      "note": "Tentativo",
+      "createdAt": 1767225164000
+    },
+    {
+      "id": "loc_0566",
+      "french": "tenter de le changement",
+      "meaning": "tentare di il cambiamento",
+      "note": "Tentativo",
+      "createdAt": 1767225165000
+    },
+    {
+      "id": "loc_0567",
+      "french": "tenter de la priorité",
+      "meaning": "tentare di la priorità",
+      "note": "Tentativo",
+      "createdAt": 1767225166000
+    },
+    {
+      "id": "loc_0568",
+      "french": "tenter de la responsabilité",
+      "meaning": "tentare di la responsabilità",
+      "note": "Tentativo",
+      "createdAt": 1767225167000
+    },
+    {
+      "id": "loc_0569",
+      "french": "tenter de le message",
+      "meaning": "tentare di il messaggio",
+      "note": "Tentativo",
+      "createdAt": 1767225168000
+    },
+    {
+      "id": "loc_0570",
+      "french": "tenter de la nouvelle",
+      "meaning": "tentare di la notizia",
+      "note": "Tentativo",
+      "createdAt": 1767225169000
+    },
+    {
+      "id": "loc_0571",
+      "french": "oublier de ce projet",
+      "meaning": "dimenticare di questo progetto",
+      "note": "Dimenticanza",
+      "createdAt": 1767225170000
+    },
+    {
+      "id": "loc_0572",
+      "french": "oublier de la situation",
+      "meaning": "dimenticare di la situazione",
+      "note": "Dimenticanza",
+      "createdAt": 1767225171000
+    },
+    {
+      "id": "loc_0573",
+      "french": "oublier de une décision importante",
+      "meaning": "dimenticare di una decisione importante",
+      "note": "Dimenticanza",
+      "createdAt": 1767225172000
+    },
+    {
+      "id": "loc_0574",
+      "french": "oublier de les conséquences",
+      "meaning": "dimenticare di le conseguenze",
+      "note": "Dimenticanza",
+      "createdAt": 1767225173000
+    },
+    {
+      "id": "loc_0575",
+      "french": "oublier de ce problème",
+      "meaning": "dimenticare di questo problema",
+      "note": "Dimenticanza",
+      "createdAt": 1767225174000
+    },
+    {
+      "id": "loc_0576",
+      "french": "oublier de la vérité",
+      "meaning": "dimenticare di la verità",
+      "note": "Dimenticanza",
+      "createdAt": 1767225175000
+    },
+    {
+      "id": "loc_0577",
+      "french": "oublier de le risque",
+      "meaning": "dimenticare di il rischio",
+      "note": "Dimenticanza",
+      "createdAt": 1767225176000
+    },
+    {
+      "id": "loc_0578",
+      "french": "oublier de les règles",
+      "meaning": "dimenticare di le regole",
+      "note": "Dimenticanza",
+      "createdAt": 1767225177000
+    },
+    {
+      "id": "loc_0579",
+      "french": "oublier de la proposition",
+      "meaning": "dimenticare di la proposta",
+      "note": "Dimenticanza",
+      "createdAt": 1767225178000
+    },
+    {
+      "id": "loc_0580",
+      "french": "oublier de l'occasion",
+      "meaning": "dimenticare di l'occasione",
+      "note": "Dimenticanza",
+      "createdAt": 1767225179000
+    },
+    {
+      "id": "loc_0581",
+      "french": "oublier de le budget",
+      "meaning": "dimenticare di il budget",
+      "note": "Dimenticanza",
+      "createdAt": 1767225180000
+    },
+    {
+      "id": "loc_0582",
+      "french": "oublier de les délais",
+      "meaning": "dimenticare di le scadenze",
+      "note": "Dimenticanza",
+      "createdAt": 1767225181000
+    },
+    {
+      "id": "loc_0583",
+      "french": "oublier de l'offre",
+      "meaning": "dimenticare di l'offerta",
+      "note": "Dimenticanza",
+      "createdAt": 1767225182000
+    },
+    {
+      "id": "loc_0584",
+      "french": "oublier de la demande",
+      "meaning": "dimenticare di la richiesta",
+      "note": "Dimenticanza",
+      "createdAt": 1767225183000
+    },
+    {
+      "id": "loc_0585",
+      "french": "oublier de le contrat",
+      "meaning": "dimenticare di il contratto",
+      "note": "Dimenticanza",
+      "createdAt": 1767225184000
+    },
+    {
+      "id": "loc_0586",
+      "french": "oublier de le changement",
+      "meaning": "dimenticare di il cambiamento",
+      "note": "Dimenticanza",
+      "createdAt": 1767225185000
+    },
+    {
+      "id": "loc_0587",
+      "french": "oublier de la priorité",
+      "meaning": "dimenticare di la priorità",
+      "note": "Dimenticanza",
+      "createdAt": 1767225186000
+    },
+    {
+      "id": "loc_0588",
+      "french": "oublier de la responsabilité",
+      "meaning": "dimenticare di la responsabilità",
+      "note": "Dimenticanza",
+      "createdAt": 1767225187000
+    },
+    {
+      "id": "loc_0589",
+      "french": "oublier de le message",
+      "meaning": "dimenticare di il messaggio",
+      "note": "Dimenticanza",
+      "createdAt": 1767225188000
+    },
+    {
+      "id": "loc_0590",
+      "french": "oublier de la nouvelle",
+      "meaning": "dimenticare di la notizia",
+      "note": "Dimenticanza",
+      "createdAt": 1767225189000
+    },
+    {
+      "id": "loc_0591",
+      "french": "regretter de ce projet",
+      "meaning": "rammaricarsi di questo progetto",
+      "note": "Rimorso / dispiacere",
+      "createdAt": 1767225190000
+    },
+    {
+      "id": "loc_0592",
+      "french": "regretter de la situation",
+      "meaning": "rammaricarsi di la situazione",
+      "note": "Rimorso / dispiacere",
+      "createdAt": 1767225191000
+    },
+    {
+      "id": "loc_0593",
+      "french": "regretter de une décision importante",
+      "meaning": "rammaricarsi di una decisione importante",
+      "note": "Rimorso / dispiacere",
+      "createdAt": 1767225192000
+    },
+    {
+      "id": "loc_0594",
+      "french": "regretter de les conséquences",
+      "meaning": "rammaricarsi di le conseguenze",
+      "note": "Rimorso / dispiacere",
+      "createdAt": 1767225193000
+    },
+    {
+      "id": "loc_0595",
+      "french": "regretter de ce problème",
+      "meaning": "rammaricarsi di questo problema",
+      "note": "Rimorso / dispiacere",
+      "createdAt": 1767225194000
+    },
+    {
+      "id": "loc_0596",
+      "french": "regretter de la vérité",
+      "meaning": "rammaricarsi di la verità",
+      "note": "Rimorso / dispiacere",
+      "createdAt": 1767225195000
+    },
+    {
+      "id": "loc_0597",
+      "french": "regretter de le risque",
+      "meaning": "rammaricarsi di il rischio",
+      "note": "Rimorso / dispiacere",
+      "createdAt": 1767225196000
+    },
+    {
+      "id": "loc_0598",
+      "french": "regretter de les règles",
+      "meaning": "rammaricarsi di le regole",
+      "note": "Rimorso / dispiacere",
+      "createdAt": 1767225197000
+    },
+    {
+      "id": "loc_0599",
+      "french": "regretter de la proposition",
+      "meaning": "rammaricarsi di la proposta",
+      "note": "Rimorso / dispiacere",
+      "createdAt": 1767225198000
+    },
+    {
+      "id": "loc_0600",
+      "french": "regretter de l'occasion",
+      "meaning": "rammaricarsi di l'occasione",
+      "note": "Rimorso / dispiacere",
+      "createdAt": 1767225199000
+    },
+    {
+      "id": "loc_0601",
+      "french": "regretter de le budget",
+      "meaning": "rammaricarsi di il budget",
+      "note": "Rimorso / dispiacere",
+      "createdAt": 1767225200000
+    },
+    {
+      "id": "loc_0602",
+      "french": "regretter de les délais",
+      "meaning": "rammaricarsi di le scadenze",
+      "note": "Rimorso / dispiacere",
+      "createdAt": 1767225201000
+    },
+    {
+      "id": "loc_0603",
+      "french": "regretter de l'offre",
+      "meaning": "rammaricarsi di l'offerta",
+      "note": "Rimorso / dispiacere",
+      "createdAt": 1767225202000
+    },
+    {
+      "id": "loc_0604",
+      "french": "regretter de la demande",
+      "meaning": "rammaricarsi di la richiesta",
+      "note": "Rimorso / dispiacere",
+      "createdAt": 1767225203000
+    },
+    {
+      "id": "loc_0605",
+      "french": "regretter de le contrat",
+      "meaning": "rammaricarsi di il contratto",
+      "note": "Rimorso / dispiacere",
+      "createdAt": 1767225204000
+    },
+    {
+      "id": "loc_0606",
+      "french": "regretter de le changement",
+      "meaning": "rammaricarsi di il cambiamento",
+      "note": "Rimorso / dispiacere",
+      "createdAt": 1767225205000
+    },
+    {
+      "id": "loc_0607",
+      "french": "regretter de la priorité",
+      "meaning": "rammaricarsi di la priorità",
+      "note": "Rimorso / dispiacere",
+      "createdAt": 1767225206000
+    },
+    {
+      "id": "loc_0608",
+      "french": "regretter de la responsabilité",
+      "meaning": "rammaricarsi di la responsabilità",
+      "note": "Rimorso / dispiacere",
+      "createdAt": 1767225207000
+    },
+    {
+      "id": "loc_0609",
+      "french": "regretter de le message",
+      "meaning": "rammaricarsi di il messaggio",
+      "note": "Rimorso / dispiacere",
+      "createdAt": 1767225208000
+    },
+    {
+      "id": "loc_0610",
+      "french": "regretter de la nouvelle",
+      "meaning": "rammaricarsi di la notizia",
+      "note": "Rimorso / dispiacere",
+      "createdAt": 1767225209000
+    },
+    {
+      "id": "loc_0611",
+      "french": "craindre de ce projet",
+      "meaning": "temere di questo progetto",
+      "note": "Timore",
+      "createdAt": 1767225210000
+    },
+    {
+      "id": "loc_0612",
+      "french": "craindre de la situation",
+      "meaning": "temere di la situazione",
+      "note": "Timore",
+      "createdAt": 1767225211000
+    },
+    {
+      "id": "loc_0613",
+      "french": "craindre de une décision importante",
+      "meaning": "temere di una decisione importante",
+      "note": "Timore",
+      "createdAt": 1767225212000
+    },
+    {
+      "id": "loc_0614",
+      "french": "craindre de les conséquences",
+      "meaning": "temere di le conseguenze",
+      "note": "Timore",
+      "createdAt": 1767225213000
+    },
+    {
+      "id": "loc_0615",
+      "french": "craindre de ce problème",
+      "meaning": "temere di questo problema",
+      "note": "Timore",
+      "createdAt": 1767225214000
+    },
+    {
+      "id": "loc_0616",
+      "french": "craindre de la vérité",
+      "meaning": "temere di la verità",
+      "note": "Timore",
+      "createdAt": 1767225215000
+    },
+    {
+      "id": "loc_0617",
+      "french": "craindre de le risque",
+      "meaning": "temere di il rischio",
+      "note": "Timore",
+      "createdAt": 1767225216000
+    },
+    {
+      "id": "loc_0618",
+      "french": "craindre de les règles",
+      "meaning": "temere di le regole",
+      "note": "Timore",
+      "createdAt": 1767225217000
+    },
+    {
+      "id": "loc_0619",
+      "french": "craindre de la proposition",
+      "meaning": "temere di la proposta",
+      "note": "Timore",
+      "createdAt": 1767225218000
+    },
+    {
+      "id": "loc_0620",
+      "french": "craindre de l'occasion",
+      "meaning": "temere di l'occasione",
+      "note": "Timore",
+      "createdAt": 1767225219000
+    },
+    {
+      "id": "loc_0621",
+      "french": "craindre de le budget",
+      "meaning": "temere di il budget",
+      "note": "Timore",
+      "createdAt": 1767225220000
+    },
+    {
+      "id": "loc_0622",
+      "french": "craindre de les délais",
+      "meaning": "temere di le scadenze",
+      "note": "Timore",
+      "createdAt": 1767225221000
+    },
+    {
+      "id": "loc_0623",
+      "french": "craindre de l'offre",
+      "meaning": "temere di l'offerta",
+      "note": "Timore",
+      "createdAt": 1767225222000
+    },
+    {
+      "id": "loc_0624",
+      "french": "craindre de la demande",
+      "meaning": "temere di la richiesta",
+      "note": "Timore",
+      "createdAt": 1767225223000
+    },
+    {
+      "id": "loc_0625",
+      "french": "craindre de le contrat",
+      "meaning": "temere di il contratto",
+      "note": "Timore",
+      "createdAt": 1767225224000
+    },
+    {
+      "id": "loc_0626",
+      "french": "craindre de le changement",
+      "meaning": "temere di il cambiamento",
+      "note": "Timore",
+      "createdAt": 1767225225000
+    },
+    {
+      "id": "loc_0627",
+      "french": "craindre de la priorité",
+      "meaning": "temere di la priorità",
+      "note": "Timore",
+      "createdAt": 1767225226000
+    },
+    {
+      "id": "loc_0628",
+      "french": "craindre de la responsabilité",
+      "meaning": "temere di la responsabilità",
+      "note": "Timore",
+      "createdAt": 1767225227000
+    },
+    {
+      "id": "loc_0629",
+      "french": "craindre de le message",
+      "meaning": "temere di il messaggio",
+      "note": "Timore",
+      "createdAt": 1767225228000
+    },
+    {
+      "id": "loc_0630",
+      "french": "craindre de la nouvelle",
+      "meaning": "temere di la notizia",
+      "note": "Timore",
+      "createdAt": 1767225229000
+    },
+    {
+      "id": "loc_0631",
+      "french": "s'apprêter à ce projet",
+      "meaning": "accingersi a questo progetto",
+      "note": "Preparazione",
+      "createdAt": 1767225230000
+    },
+    {
+      "id": "loc_0632",
+      "french": "s'apprêter à la situation",
+      "meaning": "accingersi a la situazione",
+      "note": "Preparazione",
+      "createdAt": 1767225231000
+    },
+    {
+      "id": "loc_0633",
+      "french": "s'apprêter à une décision importante",
+      "meaning": "accingersi a una decisione importante",
+      "note": "Preparazione",
+      "createdAt": 1767225232000
+    },
+    {
+      "id": "loc_0634",
+      "french": "s'apprêter à les conséquences",
+      "meaning": "accingersi a le conseguenze",
+      "note": "Preparazione",
+      "createdAt": 1767225233000
+    },
+    {
+      "id": "loc_0635",
+      "french": "s'apprêter à ce problème",
+      "meaning": "accingersi a questo problema",
+      "note": "Preparazione",
+      "createdAt": 1767225234000
+    },
+    {
+      "id": "loc_0636",
+      "french": "s'apprêter à la vérité",
+      "meaning": "accingersi a la verità",
+      "note": "Preparazione",
+      "createdAt": 1767225235000
+    },
+    {
+      "id": "loc_0637",
+      "french": "s'apprêter à le risque",
+      "meaning": "accingersi a il rischio",
+      "note": "Preparazione",
+      "createdAt": 1767225236000
+    },
+    {
+      "id": "loc_0638",
+      "french": "s'apprêter à les règles",
+      "meaning": "accingersi a le regole",
+      "note": "Preparazione",
+      "createdAt": 1767225237000
+    },
+    {
+      "id": "loc_0639",
+      "french": "s'apprêter à la proposition",
+      "meaning": "accingersi a la proposta",
+      "note": "Preparazione",
+      "createdAt": 1767225238000
+    },
+    {
+      "id": "loc_0640",
+      "french": "s'apprêter à l'occasion",
+      "meaning": "accingersi a l'occasione",
+      "note": "Preparazione",
+      "createdAt": 1767225239000
+    },
+    {
+      "id": "loc_0641",
+      "french": "s'apprêter à le budget",
+      "meaning": "accingersi a il budget",
+      "note": "Preparazione",
+      "createdAt": 1767225240000
+    },
+    {
+      "id": "loc_0642",
+      "french": "s'apprêter à les délais",
+      "meaning": "accingersi a le scadenze",
+      "note": "Preparazione",
+      "createdAt": 1767225241000
+    },
+    {
+      "id": "loc_0643",
+      "french": "s'apprêter à l'offre",
+      "meaning": "accingersi a l'offerta",
+      "note": "Preparazione",
+      "createdAt": 1767225242000
+    },
+    {
+      "id": "loc_0644",
+      "french": "s'apprêter à la demande",
+      "meaning": "accingersi a la richiesta",
+      "note": "Preparazione",
+      "createdAt": 1767225243000
+    },
+    {
+      "id": "loc_0645",
+      "french": "s'apprêter à le contrat",
+      "meaning": "accingersi a il contratto",
+      "note": "Preparazione",
+      "createdAt": 1767225244000
+    },
+    {
+      "id": "loc_0646",
+      "french": "s'apprêter à le changement",
+      "meaning": "accingersi a il cambiamento",
+      "note": "Preparazione",
+      "createdAt": 1767225245000
+    },
+    {
+      "id": "loc_0647",
+      "french": "s'apprêter à la priorité",
+      "meaning": "accingersi a la priorità",
+      "note": "Preparazione",
+      "createdAt": 1767225246000
+    },
+    {
+      "id": "loc_0648",
+      "french": "s'apprêter à la responsabilité",
+      "meaning": "accingersi a la responsabilità",
+      "note": "Preparazione",
+      "createdAt": 1767225247000
+    },
+    {
+      "id": "loc_0649",
+      "french": "s'apprêter à le message",
+      "meaning": "accingersi a il messaggio",
+      "note": "Preparazione",
+      "createdAt": 1767225248000
+    },
+    {
+      "id": "loc_0650",
+      "french": "s'apprêter à la nouvelle",
+      "meaning": "accingersi a la notizia",
+      "note": "Preparazione",
+      "createdAt": 1767225249000
+    },
+    {
+      "id": "loc_0651",
+      "french": "se résigner à ce projet",
+      "meaning": "rassegnarsi a questo progetto",
+      "note": "Rassegnazione",
+      "createdAt": 1767225250000
+    },
+    {
+      "id": "loc_0652",
+      "french": "se résigner à la situation",
+      "meaning": "rassegnarsi a la situazione",
+      "note": "Rassegnazione",
+      "createdAt": 1767225251000
+    },
+    {
+      "id": "loc_0653",
+      "french": "se résigner à une décision importante",
+      "meaning": "rassegnarsi a una decisione importante",
+      "note": "Rassegnazione",
+      "createdAt": 1767225252000
+    },
+    {
+      "id": "loc_0654",
+      "french": "se résigner à les conséquences",
+      "meaning": "rassegnarsi a le conseguenze",
+      "note": "Rassegnazione",
+      "createdAt": 1767225253000
+    },
+    {
+      "id": "loc_0655",
+      "french": "se résigner à ce problème",
+      "meaning": "rassegnarsi a questo problema",
+      "note": "Rassegnazione",
+      "createdAt": 1767225254000
+    },
+    {
+      "id": "loc_0656",
+      "french": "se résigner à la vérité",
+      "meaning": "rassegnarsi a la verità",
+      "note": "Rassegnazione",
+      "createdAt": 1767225255000
+    },
+    {
+      "id": "loc_0657",
+      "french": "se résigner à le risque",
+      "meaning": "rassegnarsi a il rischio",
+      "note": "Rassegnazione",
+      "createdAt": 1767225256000
+    },
+    {
+      "id": "loc_0658",
+      "french": "se résigner à les règles",
+      "meaning": "rassegnarsi a le regole",
+      "note": "Rassegnazione",
+      "createdAt": 1767225257000
+    },
+    {
+      "id": "loc_0659",
+      "french": "se résigner à la proposition",
+      "meaning": "rassegnarsi a la proposta",
+      "note": "Rassegnazione",
+      "createdAt": 1767225258000
+    },
+    {
+      "id": "loc_0660",
+      "french": "se résigner à l'occasion",
+      "meaning": "rassegnarsi a l'occasione",
+      "note": "Rassegnazione",
+      "createdAt": 1767225259000
+    },
+    {
+      "id": "loc_0661",
+      "french": "se résigner à le budget",
+      "meaning": "rassegnarsi a il budget",
+      "note": "Rassegnazione",
+      "createdAt": 1767225260000
+    },
+    {
+      "id": "loc_0662",
+      "french": "se résigner à les délais",
+      "meaning": "rassegnarsi a le scadenze",
+      "note": "Rassegnazione",
+      "createdAt": 1767225261000
+    },
+    {
+      "id": "loc_0663",
+      "french": "se résigner à l'offre",
+      "meaning": "rassegnarsi a l'offerta",
+      "note": "Rassegnazione",
+      "createdAt": 1767225262000
+    },
+    {
+      "id": "loc_0664",
+      "french": "se résigner à la demande",
+      "meaning": "rassegnarsi a la richiesta",
+      "note": "Rassegnazione",
+      "createdAt": 1767225263000
+    },
+    {
+      "id": "loc_0665",
+      "french": "se résigner à le contrat",
+      "meaning": "rassegnarsi a il contratto",
+      "note": "Rassegnazione",
+      "createdAt": 1767225264000
+    },
+    {
+      "id": "loc_0666",
+      "french": "se résigner à le changement",
+      "meaning": "rassegnarsi a il cambiamento",
+      "note": "Rassegnazione",
+      "createdAt": 1767225265000
+    },
+    {
+      "id": "loc_0667",
+      "french": "se résigner à la priorité",
+      "meaning": "rassegnarsi a la priorità",
+      "note": "Rassegnazione",
+      "createdAt": 1767225266000
+    },
+    {
+      "id": "loc_0668",
+      "french": "se résigner à la responsabilité",
+      "meaning": "rassegnarsi a la responsabilità",
+      "note": "Rassegnazione",
+      "createdAt": 1767225267000
+    },
+    {
+      "id": "loc_0669",
+      "french": "se résigner à le message",
+      "meaning": "rassegnarsi a il messaggio",
+      "note": "Rassegnazione",
+      "createdAt": 1767225268000
+    },
+    {
+      "id": "loc_0670",
+      "french": "se résigner à la nouvelle",
+      "meaning": "rassegnarsi a la notizia",
+      "note": "Rassegnazione",
+      "createdAt": 1767225269000
+    },
+    {
+      "id": "loc_0671",
+      "french": "se décider à ce projet",
+      "meaning": "decidersi a questo progetto",
+      "note": "Risoluzione",
+      "createdAt": 1767225270000
+    },
+    {
+      "id": "loc_0672",
+      "french": "se décider à la situation",
+      "meaning": "decidersi a la situazione",
+      "note": "Risoluzione",
+      "createdAt": 1767225271000
+    },
+    {
+      "id": "loc_0673",
+      "french": "se décider à une décision importante",
+      "meaning": "decidersi a una decisione importante",
+      "note": "Risoluzione",
+      "createdAt": 1767225272000
+    },
+    {
+      "id": "loc_0674",
+      "french": "se décider à les conséquences",
+      "meaning": "decidersi a le conseguenze",
+      "note": "Risoluzione",
+      "createdAt": 1767225273000
+    },
+    {
+      "id": "loc_0675",
+      "french": "se décider à ce problème",
+      "meaning": "decidersi a questo problema",
+      "note": "Risoluzione",
+      "createdAt": 1767225274000
+    },
+    {
+      "id": "loc_0676",
+      "french": "se décider à la vérité",
+      "meaning": "decidersi a la verità",
+      "note": "Risoluzione",
+      "createdAt": 1767225275000
+    },
+    {
+      "id": "loc_0677",
+      "french": "se décider à le risque",
+      "meaning": "decidersi a il rischio",
+      "note": "Risoluzione",
+      "createdAt": 1767225276000
+    },
+    {
+      "id": "loc_0678",
+      "french": "se décider à les règles",
+      "meaning": "decidersi a le regole",
+      "note": "Risoluzione",
+      "createdAt": 1767225277000
+    },
+    {
+      "id": "loc_0679",
+      "french": "se décider à la proposition",
+      "meaning": "decidersi a la proposta",
+      "note": "Risoluzione",
+      "createdAt": 1767225278000
+    },
+    {
+      "id": "loc_0680",
+      "french": "se décider à l'occasion",
+      "meaning": "decidersi a l'occasione",
+      "note": "Risoluzione",
+      "createdAt": 1767225279000
+    },
+    {
+      "id": "loc_0681",
+      "french": "se décider à le budget",
+      "meaning": "decidersi a il budget",
+      "note": "Risoluzione",
+      "createdAt": 1767225280000
+    },
+    {
+      "id": "loc_0682",
+      "french": "se décider à les délais",
+      "meaning": "decidersi a le scadenze",
+      "note": "Risoluzione",
+      "createdAt": 1767225281000
+    },
+    {
+      "id": "loc_0683",
+      "french": "se décider à l'offre",
+      "meaning": "decidersi a l'offerta",
+      "note": "Risoluzione",
+      "createdAt": 1767225282000
+    },
+    {
+      "id": "loc_0684",
+      "french": "se décider à la demande",
+      "meaning": "decidersi a la richiesta",
+      "note": "Risoluzione",
+      "createdAt": 1767225283000
+    },
+    {
+      "id": "loc_0685",
+      "french": "se décider à le contrat",
+      "meaning": "decidersi a il contratto",
+      "note": "Risoluzione",
+      "createdAt": 1767225284000
+    },
+    {
+      "id": "loc_0686",
+      "french": "se décider à le changement",
+      "meaning": "decidersi a il cambiamento",
+      "note": "Risoluzione",
+      "createdAt": 1767225285000
+    },
+    {
+      "id": "loc_0687",
+      "french": "se décider à la priorité",
+      "meaning": "decidersi a la priorità",
+      "note": "Risoluzione",
+      "createdAt": 1767225286000
+    },
+    {
+      "id": "loc_0688",
+      "french": "se décider à la responsabilité",
+      "meaning": "decidersi a la responsabilità",
+      "note": "Risoluzione",
+      "createdAt": 1767225287000
+    },
+    {
+      "id": "loc_0689",
+      "french": "se décider à le message",
+      "meaning": "decidersi a il messaggio",
+      "note": "Risoluzione",
+      "createdAt": 1767225288000
+    },
+    {
+      "id": "loc_0690",
+      "french": "se décider à la nouvelle",
+      "meaning": "decidersi a la notizia",
+      "note": "Risoluzione",
+      "createdAt": 1767225289000
+    },
+    {
+      "id": "loc_0691",
+      "french": "faire réagir",
+      "meaning": "far reagire",
+      "note": "Costruzione causativa (faire + infinito)",
+      "createdAt": 1767225290000
+    },
+    {
+      "id": "loc_0692",
+      "french": "faire avancer",
+      "meaning": "far avanzare",
+      "note": "Costruzione causativa (faire + infinito)",
+      "createdAt": 1767225291000
+    },
+    {
+      "id": "loc_0693",
+      "french": "faire changer",
+      "meaning": "far cambiare",
+      "note": "Costruzione causativa (faire + infinito)",
+      "createdAt": 1767225292000
+    },
+    {
+      "id": "loc_0694",
+      "french": "faire bouger",
+      "meaning": "far muovere",
+      "note": "Costruzione causativa (faire + infinito)",
+      "createdAt": 1767225293000
+    },
+    {
+      "id": "loc_0695",
+      "french": "faire rire",
+      "meaning": "far ridere",
+      "note": "Costruzione causativa (faire + infinito)",
+      "createdAt": 1767225294000
+    },
+    {
+      "id": "loc_0696",
+      "french": "faire pleurer",
+      "meaning": "far piangere",
+      "note": "Costruzione causativa (faire + infinito)",
+      "createdAt": 1767225295000
+    },
+    {
+      "id": "loc_0697",
+      "french": "faire attendre",
+      "meaning": "far aspettare",
+      "note": "Costruzione causativa (faire + infinito)",
+      "createdAt": 1767225296000
+    },
+    {
+      "id": "loc_0698",
+      "french": "faire comprendre",
+      "meaning": "far capire",
+      "note": "Costruzione causativa (faire + infinito)",
+      "createdAt": 1767225297000
+    },
+    {
+      "id": "loc_0699",
+      "french": "faire connaître",
+      "meaning": "far conoscere",
+      "note": "Costruzione causativa (faire + infinito)",
+      "createdAt": 1767225298000
+    },
+    {
+      "id": "loc_0700",
+      "french": "faire découvrir",
+      "meaning": "far scoprire",
+      "note": "Costruzione causativa (faire + infinito)",
+      "createdAt": 1767225299000
+    },
+    {
+      "id": "loc_0701",
+      "french": "faire parler",
+      "meaning": "far parlare",
+      "note": "Costruzione causativa (faire + infinito)",
+      "createdAt": 1767225300000
+    },
+    {
+      "id": "loc_0702",
+      "french": "faire travailler",
+      "meaning": "far lavorare",
+      "note": "Costruzione causativa (faire + infinito)",
+      "createdAt": 1767225301000
+    },
+    {
+      "id": "loc_0703",
+      "french": "faire fonctionner",
+      "meaning": "far funzionare",
+      "note": "Costruzione causativa (faire + infinito)",
+      "createdAt": 1767225302000
+    },
+    {
+      "id": "loc_0704",
+      "french": "faire tomber",
+      "meaning": "far cadere",
+      "note": "Costruzione causativa (faire + infinito)",
+      "createdAt": 1767225303000
+    },
+    {
+      "id": "loc_0705",
+      "french": "faire sortir",
+      "meaning": "far uscire",
+      "note": "Costruzione causativa (faire + infinito)",
+      "createdAt": 1767225304000
+    },
+    {
+      "id": "loc_0706",
+      "french": "faire entrer",
+      "meaning": "far entrare",
+      "note": "Costruzione causativa (faire + infinito)",
+      "createdAt": 1767225305000
+    },
+    {
+      "id": "loc_0707",
+      "french": "faire monter",
+      "meaning": "far salire",
+      "note": "Costruzione causativa (faire + infinito)",
+      "createdAt": 1767225306000
+    },
+    {
+      "id": "loc_0708",
+      "french": "faire descendre",
+      "meaning": "far scendere",
+      "note": "Costruzione causativa (faire + infinito)",
+      "createdAt": 1767225307000
+    },
+    {
+      "id": "loc_0709",
+      "french": "faire partir",
+      "meaning": "far partire",
+      "note": "Costruzione causativa (faire + infinito)",
+      "createdAt": 1767225308000
+    },
+    {
+      "id": "loc_0710",
+      "french": "faire venir",
+      "meaning": "far venire",
+      "note": "Costruzione causativa (faire + infinito)",
+      "createdAt": 1767225309000
+    },
+    {
+      "id": "loc_0711",
+      "french": "faire voir",
+      "meaning": "far vedere",
+      "note": "Costruzione causativa (faire + infinito)",
+      "createdAt": 1767225310000
+    },
+    {
+      "id": "loc_0712",
+      "french": "faire entendre",
+      "meaning": "far sentire",
+      "note": "Costruzione causativa (faire + infinito)",
+      "createdAt": 1767225311000
+    },
+    {
+      "id": "loc_0713",
+      "french": "faire croire",
+      "meaning": "far credere",
+      "note": "Costruzione causativa (faire + infinito)",
+      "createdAt": 1767225312000
+    },
+    {
+      "id": "loc_0714",
+      "french": "faire penser",
+      "meaning": "far pensare",
+      "note": "Costruzione causativa (faire + infinito)",
+      "createdAt": 1767225313000
+    },
+    {
+      "id": "loc_0715",
+      "french": "faire douter",
+      "meaning": "far dubitare",
+      "note": "Costruzione causativa (faire + infinito)",
+      "createdAt": 1767225314000
+    },
+    {
+      "id": "loc_0716",
+      "french": "faire hésiter",
+      "meaning": "far esitare",
+      "note": "Costruzione causativa (faire + infinito)",
+      "createdAt": 1767225315000
+    },
+    {
+      "id": "loc_0717",
+      "french": "faire souffrir",
+      "meaning": "far soffrire",
+      "note": "Costruzione causativa (faire + infinito)",
+      "createdAt": 1767225316000
+    },
+    {
+      "id": "loc_0718",
+      "french": "faire profiter",
+      "meaning": "far approfittare",
+      "note": "Costruzione causativa (faire + infinito)",
+      "createdAt": 1767225317000
+    },
+    {
+      "id": "loc_0719",
+      "french": "faire accepter",
+      "meaning": "far accettare",
+      "note": "Costruzione causativa (faire + infinito)",
+      "createdAt": 1767225318000
+    },
+    {
+      "id": "loc_0720",
+      "french": "faire refuser",
+      "meaning": "far rifiutare",
+      "note": "Costruzione causativa (faire + infinito)",
+      "createdAt": 1767225319000
+    },
+    {
+      "id": "loc_0721",
+      "french": "laisser réagir",
+      "meaning": "lasciare reagire",
+      "note": "Costruzione permissiva (laisser + infinito)",
+      "createdAt": 1767225320000
+    },
+    {
+      "id": "loc_0722",
+      "french": "laisser avancer",
+      "meaning": "lasciare avanzare",
+      "note": "Costruzione permissiva (laisser + infinito)",
+      "createdAt": 1767225321000
+    },
+    {
+      "id": "loc_0723",
+      "french": "laisser changer",
+      "meaning": "lasciare cambiare",
+      "note": "Costruzione permissiva (laisser + infinito)",
+      "createdAt": 1767225322000
+    },
+    {
+      "id": "loc_0724",
+      "french": "laisser bouger",
+      "meaning": "lasciare muoversi",
+      "note": "Costruzione permissiva (laisser + infinito)",
+      "createdAt": 1767225323000
+    },
+    {
+      "id": "loc_0725",
+      "french": "laisser rire",
+      "meaning": "lasciare ridere",
+      "note": "Costruzione permissiva (laisser + infinito)",
+      "createdAt": 1767225324000
+    },
+    {
+      "id": "loc_0726",
+      "french": "laisser pleurer",
+      "meaning": "lasciare piangere",
+      "note": "Costruzione permissiva (laisser + infinito)",
+      "createdAt": 1767225325000
+    },
+    {
+      "id": "loc_0727",
+      "french": "laisser attendre",
+      "meaning": "lasciare aspettare",
+      "note": "Costruzione permissiva (laisser + infinito)",
+      "createdAt": 1767225326000
+    },
+    {
+      "id": "loc_0728",
+      "french": "laisser comprendre",
+      "meaning": "lasciare capire",
+      "note": "Costruzione permissiva (laisser + infinito)",
+      "createdAt": 1767225327000
+    },
+    {
+      "id": "loc_0729",
+      "french": "laisser connaître",
+      "meaning": "lasciare conoscere",
+      "note": "Costruzione permissiva (laisser + infinito)",
+      "createdAt": 1767225328000
+    },
+    {
+      "id": "loc_0730",
+      "french": "laisser découvrir",
+      "meaning": "lasciare scoprire",
+      "note": "Costruzione permissiva (laisser + infinito)",
+      "createdAt": 1767225329000
+    },
+    {
+      "id": "loc_0731",
+      "french": "laisser parler",
+      "meaning": "lasciare parlare",
+      "note": "Costruzione permissiva (laisser + infinito)",
+      "createdAt": 1767225330000
+    },
+    {
+      "id": "loc_0732",
+      "french": "laisser travailler",
+      "meaning": "lasciare lavorare",
+      "note": "Costruzione permissiva (laisser + infinito)",
+      "createdAt": 1767225331000
+    },
+    {
+      "id": "loc_0733",
+      "french": "laisser fonctionner",
+      "meaning": "lasciare funzionare",
+      "note": "Costruzione permissiva (laisser + infinito)",
+      "createdAt": 1767225332000
+    },
+    {
+      "id": "loc_0734",
+      "french": "laisser tomber",
+      "meaning": "lasciare cadere",
+      "note": "Costruzione permissiva (laisser + infinito)",
+      "createdAt": 1767225333000
+    },
+    {
+      "id": "loc_0735",
+      "french": "laisser sortir",
+      "meaning": "lasciare uscire",
+      "note": "Costruzione permissiva (laisser + infinito)",
+      "createdAt": 1767225334000
+    },
+    {
+      "id": "loc_0736",
+      "french": "laisser entrer",
+      "meaning": "lasciare entrare",
+      "note": "Costruzione permissiva (laisser + infinito)",
+      "createdAt": 1767225335000
+    },
+    {
+      "id": "loc_0737",
+      "french": "laisser monter",
+      "meaning": "lasciare salire",
+      "note": "Costruzione permissiva (laisser + infinito)",
+      "createdAt": 1767225336000
+    },
+    {
+      "id": "loc_0738",
+      "french": "laisser descendre",
+      "meaning": "lasciare scendere",
+      "note": "Costruzione permissiva (laisser + infinito)",
+      "createdAt": 1767225337000
+    },
+    {
+      "id": "loc_0739",
+      "french": "laisser partir",
+      "meaning": "lasciare partire",
+      "note": "Costruzione permissiva (laisser + infinito)",
+      "createdAt": 1767225338000
+    },
+    {
+      "id": "loc_0740",
+      "french": "laisser venir",
+      "meaning": "lasciare venire",
+      "note": "Costruzione permissiva (laisser + infinito)",
+      "createdAt": 1767225339000
+    },
+    {
+      "id": "loc_0741",
+      "french": "laisser voir",
+      "meaning": "lasciare vedere",
+      "note": "Costruzione permissiva (laisser + infinito)",
+      "createdAt": 1767225340000
+    },
+    {
+      "id": "loc_0742",
+      "french": "laisser entendre",
+      "meaning": "lasciare sentire",
+      "note": "Costruzione permissiva (laisser + infinito)",
+      "createdAt": 1767225341000
+    },
+    {
+      "id": "loc_0743",
+      "french": "laisser croire",
+      "meaning": "lasciare credere",
+      "note": "Costruzione permissiva (laisser + infinito)",
+      "createdAt": 1767225342000
+    },
+    {
+      "id": "loc_0744",
+      "french": "laisser penser",
+      "meaning": "lasciare pensare",
+      "note": "Costruzione permissiva (laisser + infinito)",
+      "createdAt": 1767225343000
+    },
+    {
+      "id": "loc_0745",
+      "french": "laisser douter",
+      "meaning": "lasciare dubitare",
+      "note": "Costruzione permissiva (laisser + infinito)",
+      "createdAt": 1767225344000
+    },
+    {
+      "id": "loc_0746",
+      "french": "laisser hésiter",
+      "meaning": "lasciare esitare",
+      "note": "Costruzione permissiva (laisser + infinito)",
+      "createdAt": 1767225345000
+    },
+    {
+      "id": "loc_0747",
+      "french": "laisser souffrir",
+      "meaning": "lasciare soffrire",
+      "note": "Costruzione permissiva (laisser + infinito)",
+      "createdAt": 1767225346000
+    },
+    {
+      "id": "loc_0748",
+      "french": "laisser profiter",
+      "meaning": "lasciare approfittare",
+      "note": "Costruzione permissiva (laisser + infinito)",
+      "createdAt": 1767225347000
+    },
+    {
+      "id": "loc_0749",
+      "french": "laisser accepter",
+      "meaning": "lasciare accettare",
+      "note": "Costruzione permissiva (laisser + infinito)",
+      "createdAt": 1767225348000
+    },
+    {
+      "id": "loc_0750",
+      "french": "laisser refuser",
+      "meaning": "lasciare rifiutare",
+      "note": "Costruzione permissiva (laisser + infinito)",
+      "createdAt": 1767225349000
+    },
+    {
+      "id": "loc_0751",
+      "french": "pouvoir réagir",
+      "meaning": "potere reagire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225350000
+    },
+    {
+      "id": "loc_0752",
+      "french": "pouvoir avancer",
+      "meaning": "potere avanzare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225351000
+    },
+    {
+      "id": "loc_0753",
+      "french": "pouvoir changer",
+      "meaning": "potere cambiare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225352000
+    },
+    {
+      "id": "loc_0754",
+      "french": "pouvoir bouger",
+      "meaning": "potere muoversi",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225353000
+    },
+    {
+      "id": "loc_0755",
+      "french": "pouvoir rire",
+      "meaning": "potere ridere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225354000
+    },
+    {
+      "id": "loc_0756",
+      "french": "pouvoir pleurer",
+      "meaning": "potere piangere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225355000
+    },
+    {
+      "id": "loc_0757",
+      "french": "pouvoir attendre",
+      "meaning": "potere aspettare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225356000
+    },
+    {
+      "id": "loc_0758",
+      "french": "pouvoir comprendre",
+      "meaning": "potere capire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225357000
+    },
+    {
+      "id": "loc_0759",
+      "french": "pouvoir connaître",
+      "meaning": "potere conoscere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225358000
+    },
+    {
+      "id": "loc_0760",
+      "french": "pouvoir découvrir",
+      "meaning": "potere scoprire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225359000
+    },
+    {
+      "id": "loc_0761",
+      "french": "pouvoir parler",
+      "meaning": "potere parlare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225360000
+    },
+    {
+      "id": "loc_0762",
+      "french": "pouvoir travailler",
+      "meaning": "potere lavorare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225361000
+    },
+    {
+      "id": "loc_0763",
+      "french": "pouvoir fonctionner",
+      "meaning": "potere funzionare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225362000
+    },
+    {
+      "id": "loc_0764",
+      "french": "pouvoir tomber",
+      "meaning": "potere cadere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225363000
+    },
+    {
+      "id": "loc_0765",
+      "french": "pouvoir sortir",
+      "meaning": "potere uscire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225364000
+    },
+    {
+      "id": "loc_0766",
+      "french": "pouvoir entrer",
+      "meaning": "potere entrare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225365000
+    },
+    {
+      "id": "loc_0767",
+      "french": "pouvoir monter",
+      "meaning": "potere salire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225366000
+    },
+    {
+      "id": "loc_0768",
+      "french": "pouvoir descendre",
+      "meaning": "potere scendere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225367000
+    },
+    {
+      "id": "loc_0769",
+      "french": "pouvoir partir",
+      "meaning": "potere partire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225368000
+    },
+    {
+      "id": "loc_0770",
+      "french": "pouvoir venir",
+      "meaning": "potere venire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225369000
+    },
+    {
+      "id": "loc_0771",
+      "french": "pouvoir voir",
+      "meaning": "potere vedere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225370000
+    },
+    {
+      "id": "loc_0772",
+      "french": "pouvoir entendre",
+      "meaning": "potere sentire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225371000
+    },
+    {
+      "id": "loc_0773",
+      "french": "pouvoir croire",
+      "meaning": "potere credere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225372000
+    },
+    {
+      "id": "loc_0774",
+      "french": "pouvoir penser",
+      "meaning": "potere pensare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225373000
+    },
+    {
+      "id": "loc_0775",
+      "french": "pouvoir douter",
+      "meaning": "potere dubitare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225374000
+    },
+    {
+      "id": "loc_0776",
+      "french": "pouvoir hésiter",
+      "meaning": "potere esitare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225375000
+    },
+    {
+      "id": "loc_0777",
+      "french": "pouvoir souffrir",
+      "meaning": "potere soffrire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225376000
+    },
+    {
+      "id": "loc_0778",
+      "french": "pouvoir profiter",
+      "meaning": "potere approfittare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225377000
+    },
+    {
+      "id": "loc_0779",
+      "french": "pouvoir accepter",
+      "meaning": "potere accettare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225378000
+    },
+    {
+      "id": "loc_0780",
+      "french": "pouvoir refuser",
+      "meaning": "potere rifiutare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225379000
+    },
+    {
+      "id": "loc_0781",
+      "french": "devoir réagir",
+      "meaning": "dovere reagire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225380000
+    },
+    {
+      "id": "loc_0782",
+      "french": "devoir avancer",
+      "meaning": "dovere avanzare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225381000
+    },
+    {
+      "id": "loc_0783",
+      "french": "devoir changer",
+      "meaning": "dovere cambiare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225382000
+    },
+    {
+      "id": "loc_0784",
+      "french": "devoir bouger",
+      "meaning": "dovere muoversi",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225383000
+    },
+    {
+      "id": "loc_0785",
+      "french": "devoir rire",
+      "meaning": "dovere ridere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225384000
+    },
+    {
+      "id": "loc_0786",
+      "french": "devoir pleurer",
+      "meaning": "dovere piangere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225385000
+    },
+    {
+      "id": "loc_0787",
+      "french": "devoir attendre",
+      "meaning": "dovere aspettare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225386000
+    },
+    {
+      "id": "loc_0788",
+      "french": "devoir comprendre",
+      "meaning": "dovere capire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225387000
+    },
+    {
+      "id": "loc_0789",
+      "french": "devoir connaître",
+      "meaning": "dovere conoscere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225388000
+    },
+    {
+      "id": "loc_0790",
+      "french": "devoir découvrir",
+      "meaning": "dovere scoprire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225389000
+    },
+    {
+      "id": "loc_0791",
+      "french": "devoir parler",
+      "meaning": "dovere parlare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225390000
+    },
+    {
+      "id": "loc_0792",
+      "french": "devoir travailler",
+      "meaning": "dovere lavorare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225391000
+    },
+    {
+      "id": "loc_0793",
+      "french": "devoir fonctionner",
+      "meaning": "dovere funzionare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225392000
+    },
+    {
+      "id": "loc_0794",
+      "french": "devoir tomber",
+      "meaning": "dovere cadere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225393000
+    },
+    {
+      "id": "loc_0795",
+      "french": "devoir sortir",
+      "meaning": "dovere uscire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225394000
+    },
+    {
+      "id": "loc_0796",
+      "french": "devoir entrer",
+      "meaning": "dovere entrare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225395000
+    },
+    {
+      "id": "loc_0797",
+      "french": "devoir monter",
+      "meaning": "dovere salire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225396000
+    },
+    {
+      "id": "loc_0798",
+      "french": "devoir descendre",
+      "meaning": "dovere scendere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225397000
+    },
+    {
+      "id": "loc_0799",
+      "french": "devoir partir",
+      "meaning": "dovere partire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225398000
+    },
+    {
+      "id": "loc_0800",
+      "french": "devoir venir",
+      "meaning": "dovere venire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225399000
+    },
+    {
+      "id": "loc_0801",
+      "french": "devoir voir",
+      "meaning": "dovere vedere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225400000
+    },
+    {
+      "id": "loc_0802",
+      "french": "devoir entendre",
+      "meaning": "dovere sentire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225401000
+    },
+    {
+      "id": "loc_0803",
+      "french": "devoir croire",
+      "meaning": "dovere credere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225402000
+    },
+    {
+      "id": "loc_0804",
+      "french": "devoir penser",
+      "meaning": "dovere pensare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225403000
+    },
+    {
+      "id": "loc_0805",
+      "french": "devoir douter",
+      "meaning": "dovere dubitare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225404000
+    },
+    {
+      "id": "loc_0806",
+      "french": "devoir hésiter",
+      "meaning": "dovere esitare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225405000
+    },
+    {
+      "id": "loc_0807",
+      "french": "devoir souffrir",
+      "meaning": "dovere soffrire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225406000
+    },
+    {
+      "id": "loc_0808",
+      "french": "devoir profiter",
+      "meaning": "dovere approfittare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225407000
+    },
+    {
+      "id": "loc_0809",
+      "french": "devoir accepter",
+      "meaning": "dovere accettare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225408000
+    },
+    {
+      "id": "loc_0810",
+      "french": "devoir refuser",
+      "meaning": "dovere rifiutare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225409000
+    },
+    {
+      "id": "loc_0811",
+      "french": "vouloir réagir (var. 4)",
+      "meaning": "volere reagire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225410000
+    },
+    {
+      "id": "loc_0812",
+      "french": "vouloir avancer (var. 4)",
+      "meaning": "volere avanzare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225411000
+    },
+    {
+      "id": "loc_0813",
+      "french": "vouloir changer (var. 4)",
+      "meaning": "volere cambiare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225412000
+    },
+    {
+      "id": "loc_0814",
+      "french": "vouloir bouger (var. 4)",
+      "meaning": "volere muoversi",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225413000
+    },
+    {
+      "id": "loc_0815",
+      "french": "vouloir rire (var. 4)",
+      "meaning": "volere ridere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225414000
+    },
+    {
+      "id": "loc_0816",
+      "french": "vouloir pleurer (var. 4)",
+      "meaning": "volere piangere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225415000
+    },
+    {
+      "id": "loc_0817",
+      "french": "vouloir attendre (var. 4)",
+      "meaning": "volere aspettare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225416000
+    },
+    {
+      "id": "loc_0818",
+      "french": "vouloir comprendre (var. 4)",
+      "meaning": "volere capire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225417000
+    },
+    {
+      "id": "loc_0819",
+      "french": "vouloir connaître (var. 4)",
+      "meaning": "volere conoscere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225418000
+    },
+    {
+      "id": "loc_0820",
+      "french": "vouloir découvrir (var. 4)",
+      "meaning": "volere scoprire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225419000
+    },
+    {
+      "id": "loc_0821",
+      "french": "vouloir parler (var. 4)",
+      "meaning": "volere parlare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225420000
+    },
+    {
+      "id": "loc_0822",
+      "french": "vouloir travailler (var. 4)",
+      "meaning": "volere lavorare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225421000
+    },
+    {
+      "id": "loc_0823",
+      "french": "vouloir fonctionner (var. 4)",
+      "meaning": "volere funzionare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225422000
+    },
+    {
+      "id": "loc_0824",
+      "french": "vouloir tomber (var. 4)",
+      "meaning": "volere cadere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225423000
+    },
+    {
+      "id": "loc_0825",
+      "french": "vouloir sortir (var. 4)",
+      "meaning": "volere uscire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225424000
+    },
+    {
+      "id": "loc_0826",
+      "french": "vouloir entrer (var. 4)",
+      "meaning": "volere entrare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225425000
+    },
+    {
+      "id": "loc_0827",
+      "french": "vouloir monter (var. 4)",
+      "meaning": "volere salire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225426000
+    },
+    {
+      "id": "loc_0828",
+      "french": "vouloir descendre (var. 4)",
+      "meaning": "volere scendere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225427000
+    },
+    {
+      "id": "loc_0829",
+      "french": "vouloir partir (var. 4)",
+      "meaning": "volere partire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225428000
+    },
+    {
+      "id": "loc_0830",
+      "french": "vouloir venir (var. 4)",
+      "meaning": "volere venire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225429000
+    },
+    {
+      "id": "loc_0831",
+      "french": "vouloir voir (var. 4)",
+      "meaning": "volere vedere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225430000
+    },
+    {
+      "id": "loc_0832",
+      "french": "vouloir entendre (var. 4)",
+      "meaning": "volere sentire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225431000
+    },
+    {
+      "id": "loc_0833",
+      "french": "vouloir croire (var. 4)",
+      "meaning": "volere credere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225432000
+    },
+    {
+      "id": "loc_0834",
+      "french": "vouloir penser (var. 4)",
+      "meaning": "volere pensare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225433000
+    },
+    {
+      "id": "loc_0835",
+      "french": "vouloir douter (var. 4)",
+      "meaning": "volere dubitare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225434000
+    },
+    {
+      "id": "loc_0836",
+      "french": "vouloir hésiter (var. 4)",
+      "meaning": "volere esitare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225435000
+    },
+    {
+      "id": "loc_0837",
+      "french": "vouloir souffrir (var. 4)",
+      "meaning": "volere soffrire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225436000
+    },
+    {
+      "id": "loc_0838",
+      "french": "vouloir profiter (var. 4)",
+      "meaning": "volere approfittare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225437000
+    },
+    {
+      "id": "loc_0839",
+      "french": "vouloir accepter (var. 4)",
+      "meaning": "volere accettare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225438000
+    },
+    {
+      "id": "loc_0840",
+      "french": "vouloir refuser (var. 4)",
+      "meaning": "volere rifiutare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225439000
+    },
+    {
+      "id": "loc_0841",
+      "french": "vouloir réagir (var. 5)",
+      "meaning": "volere reagire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225440000
+    },
+    {
+      "id": "loc_0842",
+      "french": "vouloir avancer (var. 5)",
+      "meaning": "volere avanzare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225441000
+    },
+    {
+      "id": "loc_0843",
+      "french": "vouloir changer (var. 5)",
+      "meaning": "volere cambiare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225442000
+    },
+    {
+      "id": "loc_0844",
+      "french": "vouloir bouger (var. 5)",
+      "meaning": "volere muoversi",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225443000
+    },
+    {
+      "id": "loc_0845",
+      "french": "vouloir rire (var. 5)",
+      "meaning": "volere ridere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225444000
+    },
+    {
+      "id": "loc_0846",
+      "french": "vouloir pleurer (var. 5)",
+      "meaning": "volere piangere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225445000
+    },
+    {
+      "id": "loc_0847",
+      "french": "vouloir attendre (var. 5)",
+      "meaning": "volere aspettare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225446000
+    },
+    {
+      "id": "loc_0848",
+      "french": "vouloir comprendre (var. 5)",
+      "meaning": "volere capire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225447000
+    },
+    {
+      "id": "loc_0849",
+      "french": "vouloir connaître (var. 5)",
+      "meaning": "volere conoscere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225448000
+    },
+    {
+      "id": "loc_0850",
+      "french": "vouloir découvrir (var. 5)",
+      "meaning": "volere scoprire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225449000
+    },
+    {
+      "id": "loc_0851",
+      "french": "vouloir parler (var. 5)",
+      "meaning": "volere parlare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225450000
+    },
+    {
+      "id": "loc_0852",
+      "french": "vouloir travailler (var. 5)",
+      "meaning": "volere lavorare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225451000
+    },
+    {
+      "id": "loc_0853",
+      "french": "vouloir fonctionner (var. 5)",
+      "meaning": "volere funzionare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225452000
+    },
+    {
+      "id": "loc_0854",
+      "french": "vouloir tomber (var. 5)",
+      "meaning": "volere cadere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225453000
+    },
+    {
+      "id": "loc_0855",
+      "french": "vouloir sortir (var. 5)",
+      "meaning": "volere uscire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225454000
+    },
+    {
+      "id": "loc_0856",
+      "french": "vouloir entrer (var. 5)",
+      "meaning": "volere entrare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225455000
+    },
+    {
+      "id": "loc_0857",
+      "french": "vouloir monter (var. 5)",
+      "meaning": "volere salire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225456000
+    },
+    {
+      "id": "loc_0858",
+      "french": "vouloir descendre (var. 5)",
+      "meaning": "volere scendere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225457000
+    },
+    {
+      "id": "loc_0859",
+      "french": "vouloir partir (var. 5)",
+      "meaning": "volere partire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225458000
+    },
+    {
+      "id": "loc_0860",
+      "french": "vouloir venir (var. 5)",
+      "meaning": "volere venire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225459000
+    },
+    {
+      "id": "loc_0861",
+      "french": "vouloir voir (var. 5)",
+      "meaning": "volere vedere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225460000
+    },
+    {
+      "id": "loc_0862",
+      "french": "vouloir entendre (var. 5)",
+      "meaning": "volere sentire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225461000
+    },
+    {
+      "id": "loc_0863",
+      "french": "vouloir croire (var. 5)",
+      "meaning": "volere credere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225462000
+    },
+    {
+      "id": "loc_0864",
+      "french": "vouloir penser (var. 5)",
+      "meaning": "volere pensare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225463000
+    },
+    {
+      "id": "loc_0865",
+      "french": "vouloir douter (var. 5)",
+      "meaning": "volere dubitare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225464000
+    },
+    {
+      "id": "loc_0866",
+      "french": "vouloir hésiter (var. 5)",
+      "meaning": "volere esitare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225465000
+    },
+    {
+      "id": "loc_0867",
+      "french": "vouloir souffrir (var. 5)",
+      "meaning": "volere soffrire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225466000
+    },
+    {
+      "id": "loc_0868",
+      "french": "vouloir profiter (var. 5)",
+      "meaning": "volere approfittare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225467000
+    },
+    {
+      "id": "loc_0869",
+      "french": "vouloir accepter (var. 5)",
+      "meaning": "volere accettare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225468000
+    },
+    {
+      "id": "loc_0870",
+      "french": "vouloir refuser (var. 5)",
+      "meaning": "volere rifiutare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225469000
+    },
+    {
+      "id": "loc_0871",
+      "french": "vouloir réagir (var. 6)",
+      "meaning": "volere reagire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225470000
+    },
+    {
+      "id": "loc_0872",
+      "french": "vouloir avancer (var. 6)",
+      "meaning": "volere avanzare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225471000
+    },
+    {
+      "id": "loc_0873",
+      "french": "vouloir changer (var. 6)",
+      "meaning": "volere cambiare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225472000
+    },
+    {
+      "id": "loc_0874",
+      "french": "vouloir bouger (var. 6)",
+      "meaning": "volere muoversi",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225473000
+    },
+    {
+      "id": "loc_0875",
+      "french": "vouloir rire (var. 6)",
+      "meaning": "volere ridere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225474000
+    },
+    {
+      "id": "loc_0876",
+      "french": "vouloir pleurer (var. 6)",
+      "meaning": "volere piangere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225475000
+    },
+    {
+      "id": "loc_0877",
+      "french": "vouloir attendre (var. 6)",
+      "meaning": "volere aspettare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225476000
+    },
+    {
+      "id": "loc_0878",
+      "french": "vouloir comprendre (var. 6)",
+      "meaning": "volere capire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225477000
+    },
+    {
+      "id": "loc_0879",
+      "french": "vouloir connaître (var. 6)",
+      "meaning": "volere conoscere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225478000
+    },
+    {
+      "id": "loc_0880",
+      "french": "vouloir découvrir (var. 6)",
+      "meaning": "volere scoprire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225479000
+    },
+    {
+      "id": "loc_0881",
+      "french": "vouloir parler (var. 6)",
+      "meaning": "volere parlare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225480000
+    },
+    {
+      "id": "loc_0882",
+      "french": "vouloir travailler (var. 6)",
+      "meaning": "volere lavorare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225481000
+    },
+    {
+      "id": "loc_0883",
+      "french": "vouloir fonctionner (var. 6)",
+      "meaning": "volere funzionare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225482000
+    },
+    {
+      "id": "loc_0884",
+      "french": "vouloir tomber (var. 6)",
+      "meaning": "volere cadere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225483000
+    },
+    {
+      "id": "loc_0885",
+      "french": "vouloir sortir (var. 6)",
+      "meaning": "volere uscire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225484000
+    },
+    {
+      "id": "loc_0886",
+      "french": "vouloir entrer (var. 6)",
+      "meaning": "volere entrare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225485000
+    },
+    {
+      "id": "loc_0887",
+      "french": "vouloir monter (var. 6)",
+      "meaning": "volere salire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225486000
+    },
+    {
+      "id": "loc_0888",
+      "french": "vouloir descendre (var. 6)",
+      "meaning": "volere scendere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225487000
+    },
+    {
+      "id": "loc_0889",
+      "french": "vouloir partir (var. 6)",
+      "meaning": "volere partire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225488000
+    },
+    {
+      "id": "loc_0890",
+      "french": "vouloir venir (var. 6)",
+      "meaning": "volere venire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225489000
+    },
+    {
+      "id": "loc_0891",
+      "french": "vouloir voir (var. 6)",
+      "meaning": "volere vedere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225490000
+    },
+    {
+      "id": "loc_0892",
+      "french": "vouloir entendre (var. 6)",
+      "meaning": "volere sentire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225491000
+    },
+    {
+      "id": "loc_0893",
+      "french": "vouloir croire (var. 6)",
+      "meaning": "volere credere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225492000
+    },
+    {
+      "id": "loc_0894",
+      "french": "vouloir penser (var. 6)",
+      "meaning": "volere pensare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225493000
+    },
+    {
+      "id": "loc_0895",
+      "french": "vouloir douter (var. 6)",
+      "meaning": "volere dubitare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225494000
+    },
+    {
+      "id": "loc_0896",
+      "french": "vouloir hésiter (var. 6)",
+      "meaning": "volere esitare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225495000
+    },
+    {
+      "id": "loc_0897",
+      "french": "vouloir souffrir (var. 6)",
+      "meaning": "volere soffrire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225496000
+    },
+    {
+      "id": "loc_0898",
+      "french": "vouloir profiter (var. 6)",
+      "meaning": "volere approfittare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225497000
+    },
+    {
+      "id": "loc_0899",
+      "french": "vouloir accepter (var. 6)",
+      "meaning": "volere accettare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225498000
+    },
+    {
+      "id": "loc_0900",
+      "french": "vouloir refuser (var. 6)",
+      "meaning": "volere rifiutare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225499000
+    },
+    {
+      "id": "loc_0901",
+      "french": "vouloir réagir (var. 7)",
+      "meaning": "volere reagire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225500000
+    },
+    {
+      "id": "loc_0902",
+      "french": "vouloir avancer (var. 7)",
+      "meaning": "volere avanzare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225501000
+    },
+    {
+      "id": "loc_0903",
+      "french": "vouloir changer (var. 7)",
+      "meaning": "volere cambiare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225502000
+    },
+    {
+      "id": "loc_0904",
+      "french": "vouloir bouger (var. 7)",
+      "meaning": "volere muoversi",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225503000
+    },
+    {
+      "id": "loc_0905",
+      "french": "vouloir rire (var. 7)",
+      "meaning": "volere ridere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225504000
+    },
+    {
+      "id": "loc_0906",
+      "french": "vouloir pleurer (var. 7)",
+      "meaning": "volere piangere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225505000
+    },
+    {
+      "id": "loc_0907",
+      "french": "vouloir attendre (var. 7)",
+      "meaning": "volere aspettare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225506000
+    },
+    {
+      "id": "loc_0908",
+      "french": "vouloir comprendre (var. 7)",
+      "meaning": "volere capire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225507000
+    },
+    {
+      "id": "loc_0909",
+      "french": "vouloir connaître (var. 7)",
+      "meaning": "volere conoscere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225508000
+    },
+    {
+      "id": "loc_0910",
+      "french": "vouloir découvrir (var. 7)",
+      "meaning": "volere scoprire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225509000
+    },
+    {
+      "id": "loc_0911",
+      "french": "vouloir parler (var. 7)",
+      "meaning": "volere parlare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225510000
+    },
+    {
+      "id": "loc_0912",
+      "french": "vouloir travailler (var. 7)",
+      "meaning": "volere lavorare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225511000
+    },
+    {
+      "id": "loc_0913",
+      "french": "vouloir fonctionner (var. 7)",
+      "meaning": "volere funzionare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225512000
+    },
+    {
+      "id": "loc_0914",
+      "french": "vouloir tomber (var. 7)",
+      "meaning": "volere cadere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225513000
+    },
+    {
+      "id": "loc_0915",
+      "french": "vouloir sortir (var. 7)",
+      "meaning": "volere uscire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225514000
+    },
+    {
+      "id": "loc_0916",
+      "french": "vouloir entrer (var. 7)",
+      "meaning": "volere entrare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225515000
+    },
+    {
+      "id": "loc_0917",
+      "french": "vouloir monter (var. 7)",
+      "meaning": "volere salire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225516000
+    },
+    {
+      "id": "loc_0918",
+      "french": "vouloir descendre (var. 7)",
+      "meaning": "volere scendere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225517000
+    },
+    {
+      "id": "loc_0919",
+      "french": "vouloir partir (var. 7)",
+      "meaning": "volere partire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225518000
+    },
+    {
+      "id": "loc_0920",
+      "french": "vouloir venir (var. 7)",
+      "meaning": "volere venire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225519000
+    },
+    {
+      "id": "loc_0921",
+      "french": "vouloir voir (var. 7)",
+      "meaning": "volere vedere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225520000
+    },
+    {
+      "id": "loc_0922",
+      "french": "vouloir entendre (var. 7)",
+      "meaning": "volere sentire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225521000
+    },
+    {
+      "id": "loc_0923",
+      "french": "vouloir croire (var. 7)",
+      "meaning": "volere credere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225522000
+    },
+    {
+      "id": "loc_0924",
+      "french": "vouloir penser (var. 7)",
+      "meaning": "volere pensare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225523000
+    },
+    {
+      "id": "loc_0925",
+      "french": "vouloir douter (var. 7)",
+      "meaning": "volere dubitare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225524000
+    },
+    {
+      "id": "loc_0926",
+      "french": "vouloir hésiter (var. 7)",
+      "meaning": "volere esitare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225525000
+    },
+    {
+      "id": "loc_0927",
+      "french": "vouloir souffrir (var. 7)",
+      "meaning": "volere soffrire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225526000
+    },
+    {
+      "id": "loc_0928",
+      "french": "vouloir profiter (var. 7)",
+      "meaning": "volere approfittare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225527000
+    },
+    {
+      "id": "loc_0929",
+      "french": "vouloir accepter (var. 7)",
+      "meaning": "volere accettare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225528000
+    },
+    {
+      "id": "loc_0930",
+      "french": "vouloir refuser (var. 7)",
+      "meaning": "volere rifiutare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225529000
+    },
+    {
+      "id": "loc_0931",
+      "french": "vouloir réagir (var. 8)",
+      "meaning": "volere reagire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225530000
+    },
+    {
+      "id": "loc_0932",
+      "french": "vouloir avancer (var. 8)",
+      "meaning": "volere avanzare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225531000
+    },
+    {
+      "id": "loc_0933",
+      "french": "vouloir changer (var. 8)",
+      "meaning": "volere cambiare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225532000
+    },
+    {
+      "id": "loc_0934",
+      "french": "vouloir bouger (var. 8)",
+      "meaning": "volere muoversi",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225533000
+    },
+    {
+      "id": "loc_0935",
+      "french": "vouloir rire (var. 8)",
+      "meaning": "volere ridere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225534000
+    },
+    {
+      "id": "loc_0936",
+      "french": "vouloir pleurer (var. 8)",
+      "meaning": "volere piangere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225535000
+    },
+    {
+      "id": "loc_0937",
+      "french": "vouloir attendre (var. 8)",
+      "meaning": "volere aspettare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225536000
+    },
+    {
+      "id": "loc_0938",
+      "french": "vouloir comprendre (var. 8)",
+      "meaning": "volere capire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225537000
+    },
+    {
+      "id": "loc_0939",
+      "french": "vouloir connaître (var. 8)",
+      "meaning": "volere conoscere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225538000
+    },
+    {
+      "id": "loc_0940",
+      "french": "vouloir découvrir (var. 8)",
+      "meaning": "volere scoprire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225539000
+    },
+    {
+      "id": "loc_0941",
+      "french": "vouloir parler (var. 8)",
+      "meaning": "volere parlare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225540000
+    },
+    {
+      "id": "loc_0942",
+      "french": "vouloir travailler (var. 8)",
+      "meaning": "volere lavorare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225541000
+    },
+    {
+      "id": "loc_0943",
+      "french": "vouloir fonctionner (var. 8)",
+      "meaning": "volere funzionare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225542000
+    },
+    {
+      "id": "loc_0944",
+      "french": "vouloir tomber (var. 8)",
+      "meaning": "volere cadere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225543000
+    },
+    {
+      "id": "loc_0945",
+      "french": "vouloir sortir (var. 8)",
+      "meaning": "volere uscire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225544000
+    },
+    {
+      "id": "loc_0946",
+      "french": "vouloir entrer (var. 8)",
+      "meaning": "volere entrare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225545000
+    },
+    {
+      "id": "loc_0947",
+      "french": "vouloir monter (var. 8)",
+      "meaning": "volere salire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225546000
+    },
+    {
+      "id": "loc_0948",
+      "french": "vouloir descendre (var. 8)",
+      "meaning": "volere scendere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225547000
+    },
+    {
+      "id": "loc_0949",
+      "french": "vouloir partir (var. 8)",
+      "meaning": "volere partire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225548000
+    },
+    {
+      "id": "loc_0950",
+      "french": "vouloir venir (var. 8)",
+      "meaning": "volere venire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225549000
+    },
+    {
+      "id": "loc_0951",
+      "french": "vouloir voir (var. 8)",
+      "meaning": "volere vedere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225550000
+    },
+    {
+      "id": "loc_0952",
+      "french": "vouloir entendre (var. 8)",
+      "meaning": "volere sentire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225551000
+    },
+    {
+      "id": "loc_0953",
+      "french": "vouloir croire (var. 8)",
+      "meaning": "volere credere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225552000
+    },
+    {
+      "id": "loc_0954",
+      "french": "vouloir penser (var. 8)",
+      "meaning": "volere pensare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225553000
+    },
+    {
+      "id": "loc_0955",
+      "french": "vouloir douter (var. 8)",
+      "meaning": "volere dubitare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225554000
+    },
+    {
+      "id": "loc_0956",
+      "french": "vouloir hésiter (var. 8)",
+      "meaning": "volere esitare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225555000
+    },
+    {
+      "id": "loc_0957",
+      "french": "vouloir souffrir (var. 8)",
+      "meaning": "volere soffrire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225556000
+    },
+    {
+      "id": "loc_0958",
+      "french": "vouloir profiter (var. 8)",
+      "meaning": "volere approfittare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225557000
+    },
+    {
+      "id": "loc_0959",
+      "french": "vouloir accepter (var. 8)",
+      "meaning": "volere accettare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225558000
+    },
+    {
+      "id": "loc_0960",
+      "french": "vouloir refuser (var. 8)",
+      "meaning": "volere rifiutare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225559000
+    },
+    {
+      "id": "loc_0961",
+      "french": "vouloir réagir (var. 9)",
+      "meaning": "volere reagire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225560000
+    },
+    {
+      "id": "loc_0962",
+      "french": "vouloir avancer (var. 9)",
+      "meaning": "volere avanzare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225561000
+    },
+    {
+      "id": "loc_0963",
+      "french": "vouloir changer (var. 9)",
+      "meaning": "volere cambiare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225562000
+    },
+    {
+      "id": "loc_0964",
+      "french": "vouloir bouger (var. 9)",
+      "meaning": "volere muoversi",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225563000
+    },
+    {
+      "id": "loc_0965",
+      "french": "vouloir rire (var. 9)",
+      "meaning": "volere ridere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225564000
+    },
+    {
+      "id": "loc_0966",
+      "french": "vouloir pleurer (var. 9)",
+      "meaning": "volere piangere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225565000
+    },
+    {
+      "id": "loc_0967",
+      "french": "vouloir attendre (var. 9)",
+      "meaning": "volere aspettare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225566000
+    },
+    {
+      "id": "loc_0968",
+      "french": "vouloir comprendre (var. 9)",
+      "meaning": "volere capire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225567000
+    },
+    {
+      "id": "loc_0969",
+      "french": "vouloir connaître (var. 9)",
+      "meaning": "volere conoscere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225568000
+    },
+    {
+      "id": "loc_0970",
+      "french": "vouloir découvrir (var. 9)",
+      "meaning": "volere scoprire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225569000
+    },
+    {
+      "id": "loc_0971",
+      "french": "vouloir parler (var. 9)",
+      "meaning": "volere parlare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225570000
+    },
+    {
+      "id": "loc_0972",
+      "french": "vouloir travailler (var. 9)",
+      "meaning": "volere lavorare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225571000
+    },
+    {
+      "id": "loc_0973",
+      "french": "vouloir fonctionner (var. 9)",
+      "meaning": "volere funzionare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225572000
+    },
+    {
+      "id": "loc_0974",
+      "french": "vouloir tomber (var. 9)",
+      "meaning": "volere cadere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225573000
+    },
+    {
+      "id": "loc_0975",
+      "french": "vouloir sortir (var. 9)",
+      "meaning": "volere uscire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225574000
+    },
+    {
+      "id": "loc_0976",
+      "french": "vouloir entrer (var. 9)",
+      "meaning": "volere entrare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225575000
+    },
+    {
+      "id": "loc_0977",
+      "french": "vouloir monter (var. 9)",
+      "meaning": "volere salire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225576000
+    },
+    {
+      "id": "loc_0978",
+      "french": "vouloir descendre (var. 9)",
+      "meaning": "volere scendere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225577000
+    },
+    {
+      "id": "loc_0979",
+      "french": "vouloir partir (var. 9)",
+      "meaning": "volere partire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225578000
+    },
+    {
+      "id": "loc_0980",
+      "french": "vouloir venir (var. 9)",
+      "meaning": "volere venire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225579000
+    },
+    {
+      "id": "loc_0981",
+      "french": "vouloir voir (var. 9)",
+      "meaning": "volere vedere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225580000
+    },
+    {
+      "id": "loc_0982",
+      "french": "vouloir entendre (var. 9)",
+      "meaning": "volere sentire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225581000
+    },
+    {
+      "id": "loc_0983",
+      "french": "vouloir croire (var. 9)",
+      "meaning": "volere credere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225582000
+    },
+    {
+      "id": "loc_0984",
+      "french": "vouloir penser (var. 9)",
+      "meaning": "volere pensare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225583000
+    },
+    {
+      "id": "loc_0985",
+      "french": "vouloir douter (var. 9)",
+      "meaning": "volere dubitare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225584000
+    },
+    {
+      "id": "loc_0986",
+      "french": "vouloir hésiter (var. 9)",
+      "meaning": "volere esitare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225585000
+    },
+    {
+      "id": "loc_0987",
+      "french": "vouloir souffrir (var. 9)",
+      "meaning": "volere soffrire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225586000
+    },
+    {
+      "id": "loc_0988",
+      "french": "vouloir profiter (var. 9)",
+      "meaning": "volere approfittare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225587000
+    },
+    {
+      "id": "loc_0989",
+      "french": "vouloir accepter (var. 9)",
+      "meaning": "volere accettare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225588000
+    },
+    {
+      "id": "loc_0990",
+      "french": "vouloir refuser (var. 9)",
+      "meaning": "volere rifiutare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225589000
+    },
+    {
+      "id": "loc_0991",
+      "french": "vouloir réagir (var. 10)",
+      "meaning": "volere reagire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225590000
+    },
+    {
+      "id": "loc_0992",
+      "french": "vouloir avancer (var. 10)",
+      "meaning": "volere avanzare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225591000
+    },
+    {
+      "id": "loc_0993",
+      "french": "vouloir changer (var. 10)",
+      "meaning": "volere cambiare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225592000
+    },
+    {
+      "id": "loc_0994",
+      "french": "vouloir bouger (var. 10)",
+      "meaning": "volere muoversi",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225593000
+    },
+    {
+      "id": "loc_0995",
+      "french": "vouloir rire (var. 10)",
+      "meaning": "volere ridere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225594000
+    },
+    {
+      "id": "loc_0996",
+      "french": "vouloir pleurer (var. 10)",
+      "meaning": "volere piangere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225595000
+    },
+    {
+      "id": "loc_0997",
+      "french": "vouloir attendre (var. 10)",
+      "meaning": "volere aspettare",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225596000
+    },
+    {
+      "id": "loc_0998",
+      "french": "vouloir comprendre (var. 10)",
+      "meaning": "volere capire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225597000
+    },
+    {
+      "id": "loc_0999",
+      "french": "vouloir connaître (var. 10)",
+      "meaning": "volere conoscere",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225598000
+    },
+    {
+      "id": "loc_1000",
+      "french": "vouloir découvrir (var. 10)",
+      "meaning": "volere scoprire",
+      "note": "Verbo modale + infinito",
+      "createdAt": 1767225599000
+    }
+  ]
+}
