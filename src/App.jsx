@@ -19,31 +19,47 @@ import {
   Eye,
   RefreshCw,
   Pencil,
-  X
+  X,
+  Landmark,
+  Sparkles,
+  Flag
 } from 'lucide-react';
 
 const STORAGE_KEY_SPEECH_VOCAB = 'atelier_fr_speech_vocab_v6';
+const STORAGE_KEY_PALACES = 'atelier_fr_mind_palaces_v1';
 
 const INITIAL_ITEMS = [
   {
     id: 'sp_1',
     french: 'avoir beau',
     meaning: 'avere un bel da fare, per quanto si faccia',
-    note: 'Avoir beau + infinito'
+    note: 'Avoir beau + infinito',
+    sceneChange: false
   },
   {
     id: 'sp_2',
     french: 'quand même',
     meaning: 'comunque, lo stesso, ugualmente',
-    note: 'Molto frequente nel parlato'
+    note: 'Molto frequente nel parlato',
+    sceneChange: true
   },
   {
     id: 'sp_3',
     french: 'se rendre compte',
     meaning: 'rendersi conto',
-    note: 'Verbo pronominale'
+    note: 'Verbo pronominale',
+    sceneChange: false
   }
 ];
+
+function createDefaultPalace(items = INITIAL_ITEMS, name = 'Palazzo Principale') {
+  return {
+    id: `palace_${Date.now()}_${Math.random().toString(36).slice(2, 6)}`,
+    name,
+    items,
+    createdAt: Date.now()
+  };
+}
 
 function normalizeSpeech(str = '') {
   return String(str)
@@ -127,29 +143,140 @@ function formatFailedAttemptsLabel(count) {
   return `${safeCount} ${safeCount === 1 ? 'tentativo fallito' : 'tentativi falliti'}`;
 }
 
+function AutoResizeTextarea({
+  value,
+  onChange,
+  placeholder,
+  className = '',
+  minRows = 2,
+  onKeyDown
+}) {
+  const textareaRef = useRef(null);
+
+  useEffect(() => {
+    const el = textareaRef.current;
+    if (!el) return;
+    el.style.height = 'auto';
+    el.style.height = `${el.scrollHeight}px`;
+  }, [value]);
+
+  return (
+    <textarea
+      ref={textareaRef}
+      rows={minRows}
+      value={value}
+      onChange={onChange}
+      onKeyDown={onKeyDown}
+      placeholder={placeholder}
+      className={`resize-none overflow-hidden break-words whitespace-pre-wrap leading-relaxed ${className}`}
+    />
+  );
+}
+
 export default function App() {
   const [activeTab, setActiveTab] = useState('test'); // 'test' | 'list'
 
-  const [items, setItems] = useState(() => {
+  const [palaces, setPalaces] = useState(() => {
     try {
-      const saved = localStorage.getItem(STORAGE_KEY_SPEECH_VOCAB);
-      if (saved) {
-        const parsed = JSON.parse(saved);
-        if (Array.isArray(parsed) && parsed.length > 0) return parsed;
+      const savedPalaces = localStorage.getItem(STORAGE_KEY_PALACES);
+      if (savedPalaces) {
+        const parsed = JSON.parse(savedPalaces);
+        if (Array.isArray(parsed) && parsed.length > 0) {
+          return parsed.map((p, idx) => ({
+            id: p.id || `palace_${idx}_${Date.now()}`,
+            name: String(p.name || `Mind Palace #${idx + 1}`),
+            items: Array.isArray(p.items)
+              ? p.items.map((it) => ({
+                  ...it,
+                  sceneChange: Boolean(it.sceneChange)
+                }))
+              : [],
+            createdAt: p.createdAt || Date.now()
+          }));
+        }
+      }
+
+      // Migrazione automatica dal vecchio storage a singolo elenco
+      const legacySaved = localStorage.getItem(STORAGE_KEY_SPEECH_VOCAB);
+      if (legacySaved) {
+        const parsedLegacy = JSON.parse(legacySaved);
+        if (Array.isArray(parsedLegacy) && parsedLegacy.length > 0) {
+          return [
+            createDefaultPalace(
+              parsedLegacy.map((it) => ({
+                ...it,
+                sceneChange: Boolean(it.sceneChange)
+              })),
+              'Mind Palace #1'
+            )
+          ];
+        }
       }
     } catch {
       // Fallback ai dati iniziali
     }
-    return INITIAL_ITEMS;
+    return [createDefaultPalace(INITIAL_ITEMS, 'Mind Palace #1')];
   });
 
+  const [activePalaceId, setActivePalaceId] = useState(() => {
+    try {
+      const savedPalaces = localStorage.getItem(STORAGE_KEY_PALACES);
+      if (savedPalaces) {
+        const parsed = JSON.parse(savedPalaces);
+        if (Array.isArray(parsed) && parsed.length > 0 && parsed[0]?.id) {
+          return parsed[0].id;
+        }
+      }
+    } catch {
+      // Ignore
+    }
+    return null;
+  });
+
+  // Assicura che activePalaceId punti sempre a un palazzo valido
+  const currentPalace = useMemo(() => {
+    if (palaces.length === 0) return null;
+    return palaces.find((p) => p.id === activePalaceId) || palaces[0];
+  }, [palaces, activePalaceId]);
+
+  useEffect(() => {
+    if (currentPalace && currentPalace.id !== activePalaceId) {
+      setActivePalaceId(currentPalace.id);
+    }
+  }, [currentPalace, activePalaceId]);
+
+  const items = currentPalace?.items || [];
+
+  const updateCurrentPalaceItems = (updater) => {
+    if (!currentPalace) return;
+    setPalaces((prev) =>
+      prev.map((p) => {
+        if (p.id !== currentPalace.id) return p;
+        const nextItems =
+          typeof updater === 'function' ? updater(p.items) : updater;
+        return { ...p, items: nextItems };
+      })
+    );
+  };
+
+  // Stati per creazione / rinomina / eliminazione Mind Palace
+  const [isCreatingPalace, setIsCreatingPalace] = useState(false);
+  const [newPalaceName, setNewPalaceName] = useState('');
+  const [isRenamingPalace, setIsRenamingPalace] = useState(false);
+  const [renamePalaceValue, setRenamePalaceValue] = useState('');
+
+  // Stati aggiunta e modifica parole
   const [frenchInput, setFrenchInput] = useState('');
   const [meaningInput, setMeaningInput] = useState('');
   const [noteInput, setNoteInput] = useState('');
+  const [sceneChangeInput, setSceneChangeInput] = useState(false);
+
   const [editingId, setEditingId] = useState(null);
   const [editFrench, setEditFrench] = useState('');
   const [editMeaning, setEditMeaning] = useState('');
   const [editNote, setEditNote] = useState('');
+  const [editSceneChange, setEditSceneChange] = useState(false);
+
   const [searchQuery, setSearchQuery] = useState('');
   const [importMode, setImportMode] = useState('append'); // 'append' | 'replace'
   const [toast, setToast] = useState(null);
@@ -158,11 +285,11 @@ export default function App() {
 
   useEffect(() => {
     try {
-      localStorage.setItem(STORAGE_KEY_SPEECH_VOCAB, JSON.stringify(items));
+      localStorage.setItem(STORAGE_KEY_PALACES, JSON.stringify(palaces));
     } catch {
       // Ignora errori storage
     }
-  }, [items]);
+  }, [palaces]);
 
   useEffect(() => {
     if (!toast) return;
@@ -172,6 +299,77 @@ export default function App() {
 
   const showToast = (message, type = 'info') => {
     setToast({ message, type });
+  };
+
+  // Gestione Mind Palaces
+  const handleCreatePalace = (e) => {
+    e.preventDefault();
+    const cleanName = newPalaceName.trim() || `Mind Palace #${palaces.length + 1}`;
+    const created = createDefaultPalace([], cleanName);
+    setPalaces((prev) => [...prev, created]);
+    setActivePalaceId(created.id);
+    setNewPalaceName('');
+    setIsCreatingPalace(false);
+    cancelEditingWord();
+    setStartFromNumber(1);
+    setQueue([]);
+    setCurrentIndex(0);
+    setResultsLog([]);
+    setTurnState(null);
+    showToast(`Creato nuovo Mind Palace: "${cleanName}"`, 'success');
+  };
+
+  const handleSelectPalace = (palaceId) => {
+    if (palaceId === currentPalace?.id) return;
+    stopListening();
+    stopSpeaking();
+    cancelEditingWord();
+    setActivePalaceId(palaceId);
+    setStartFromNumber(1);
+    setQueue([]);
+    setCurrentIndex(0);
+    setResultsLog([]);
+    setTurnState(null);
+    setSearchQuery('');
+  };
+
+  const startRenamingPalace = () => {
+    if (!currentPalace) return;
+    setRenamePalaceValue(currentPalace.name);
+    setIsRenamingPalace(true);
+  };
+
+  const handleSaveRenamePalace = (e) => {
+    e.preventDefault();
+    if (!currentPalace) return;
+    const clean = renamePalaceValue.trim();
+    if (!clean) {
+      showToast('Il nome del Mind Palace non può essere vuoto.', 'error');
+      return;
+    }
+    setPalaces((prev) =>
+      prev.map((p) => (p.id === currentPalace.id ? { ...p, name: clean } : p))
+    );
+    setIsRenamingPalace(false);
+    showToast(`Mind Palace rinominato in "${clean}"`, 'success');
+  };
+
+  const handleDeleteCurrentPalace = () => {
+    if (!currentPalace) return;
+    if (palaces.length <= 1) {
+      showToast('Devi mantenere almeno un Mind Palace.', 'error');
+      return;
+    }
+    const deletedName = currentPalace.name;
+    const remaining = palaces.filter((p) => p.id !== currentPalace.id);
+    setPalaces(remaining);
+    setActivePalaceId(remaining[0].id);
+    setStartFromNumber(1);
+    setQueue([]);
+    setCurrentIndex(0);
+    setResultsLog([]);
+    setTurnState(null);
+    showToast(`Eliminato "${deletedName}".`, 'info');
   };
 
   const numberedItems = useMemo(
@@ -190,7 +388,7 @@ export default function App() {
     const nt = noteInput.trim();
 
     if (!fr || !it) {
-      showToast('Inserisci sia la parola in francese sia il significato.', 'error');
+      showToast('Inserisci sia la parola/concetto in francese sia il significato.', 'error');
       return;
     }
 
@@ -200,14 +398,19 @@ export default function App() {
       french: fr,
       meaning: it,
       note: nt,
+      sceneChange: Boolean(sceneChangeInput),
       createdAt: Date.now()
     };
 
-    setItems((prev) => [...prev, newItem]);
+    updateCurrentPalaceItems((prev) => [...prev, newItem]);
     setFrenchInput('');
     setMeaningInput('');
     setNoteInput('');
-    showToast(`Aggiunta parola #${nextNumber}: "${fr}"`, 'success');
+    setSceneChangeInput(false);
+    showToast(
+      `Aggiunta parola #${nextNumber} in "${currentPalace?.name}": "${fr}"`,
+      'success'
+    );
   };
 
   const startEditingWord = (item) => {
@@ -215,6 +418,7 @@ export default function App() {
     setEditFrench(item.french);
     setEditMeaning(item.meaning);
     setEditNote(item.note || '');
+    setEditSceneChange(Boolean(item.sceneChange));
   };
 
   const cancelEditingWord = () => {
@@ -222,6 +426,7 @@ export default function App() {
     setEditFrench('');
     setEditMeaning('');
     setEditNote('');
+    setEditSceneChange(false);
   };
 
   const handleSaveEditedWord = (e, id, number) => {
@@ -235,9 +440,17 @@ export default function App() {
       return;
     }
 
-    setItems((prev) =>
+    updateCurrentPalaceItems((prev) =>
       prev.map((row) =>
-        row.id === id ? { ...row, french: fr, meaning: it, note: nt } : row
+        row.id === id
+          ? {
+              ...row,
+              french: fr,
+              meaning: it,
+              note: nt,
+              sceneChange: Boolean(editSceneChange)
+            }
+          : row
       )
     );
     cancelEditingWord();
@@ -246,14 +459,14 @@ export default function App() {
 
   const handleDeleteWord = (id) => {
     if (editingId === id) cancelEditingWord();
-    setItems((prev) => prev.filter((item) => item.id !== id));
+    updateCurrentPalaceItems((prev) => prev.filter((item) => item.id !== id));
     showToast('Parola eliminata e numerazione aggiornata.', 'info');
   };
 
   const handleReverseList = () => {
     if (items.length <= 1) return;
     cancelEditingWord();
-    setItems((prev) => [...prev].reverse());
+    updateCurrentPalaceItems((prev) => [...prev].reverse());
     setQueue([]);
     setCurrentIndex(0);
     setResultsLog([]);
@@ -263,12 +476,12 @@ export default function App() {
 
   const handleClearList = () => {
     cancelEditingWord();
-    setItems([]);
+    updateCurrentPalaceItems([]);
     setQueue([]);
     setCurrentIndex(0);
     setResultsLog([]);
     setTurnState(null);
-    showToast('Lista svuotata.', 'info');
+    showToast('Lista del Mind Palace svuotata.', 'info');
   };
 
   const triggerImport = (mode) => {
@@ -305,6 +518,7 @@ export default function App() {
             french: String(row?.french || row?.word || '').trim(),
             meaning: String(row?.meaning || '').trim(),
             note: String(row?.note || '').trim(),
+            sceneChange: Boolean(row?.sceneChange),
             createdAt: typeof row?.createdAt === 'number' ? row.createdAt : Date.now() + idx
           }))
           .filter((row) => row.french && row.meaning);
@@ -316,16 +530,19 @@ export default function App() {
 
         if (importMode === 'replace') {
           cancelEditingWord();
-          setItems(sanitized);
+          updateCurrentPalaceItems(sanitized);
           setQueue([]);
           setCurrentIndex(0);
           setResultsLog([]);
           setTurnState(null);
-          showToast(`Lista sostituita con ${sanitized.length} parole dal JSON!`, 'success');
+          showToast(
+            `Lista di "${currentPalace?.name}" sostituita con ${sanitized.length} parole!`,
+            'success'
+          );
           return;
         }
 
-        setItems((prev) => {
+        updateCurrentPalaceItems((prev) => {
           const existingKeys = new Set(
             prev.map((x) => `${normalizeSpeech(x.french)}||${normalizeSpeech(x.meaning)}`)
           );
@@ -354,13 +571,15 @@ export default function App() {
     try {
       const payload = {
         exportedAt: new Date().toISOString(),
-        app: 'Atelier Français - Lista Numerata & Test Vocale/Scritto',
+        app: 'Atelier Français - Mind Palace & Memoria Numerata',
+        palaceName: currentPalace?.name || 'Mind Palace',
         items: numberedItems.map((it) => ({
           id: it.id,
           number: it.number,
           french: it.french,
           meaning: it.meaning,
-          note: it.note || ''
+          note: it.note || '',
+          sceneChange: Boolean(it.sceneChange)
         }))
       };
       const blob = new Blob([JSON.stringify(payload, null, 2)], {
@@ -369,7 +588,8 @@ export default function App() {
       const url = URL.createObjectURL(blob);
       const link = document.createElement('a');
       link.href = url;
-      link.download = 'vocabolario-francese.json';
+      const slug = normalizeSpeech(currentPalace?.name || 'mind-palace').replace(/\s+/g, '-');
+      link.download = `vocabolario-${slug || 'francese'}.json`;
       document.body.appendChild(link);
       link.click();
       document.body.removeChild(link);
@@ -525,7 +745,7 @@ export default function App() {
       stopListening();
       stopSpeaking();
     };
-  }, [activeTab, numberedItems.length]);
+  }, [activeTab, currentPalace?.id, numberedItems.length]);
 
   const currentItem =
     queue.length > 0 && currentIndex < queue.length ? queue[currentIndex] : null;
@@ -548,6 +768,7 @@ export default function App() {
           : '(nessun audio rilevato)'),
       expected: currentItem.french,
       meaning: currentItem.meaning,
+      sceneChange: Boolean(currentItem.sceneChange),
       failedAttempts: safeFailed,
       passed,
       revealed
@@ -747,12 +968,16 @@ export default function App() {
   const isResolved = turnState?.status === 'resolved';
   const isRetry = turnState?.status === 'retry';
   const isRetryPending = turnState?.status === 'retry_pending';
+  const hasSceneChangeFlag = Boolean(currentItem?.sceneChange);
 
+  // Colore speciale (ambra/viola brillante) quando la parola viene presa e ha il flag di cambio scena
   const numberCardStyle =
     !turnState || isRetryPending
       ? 'bg-indigo-50/80 border-indigo-200 text-slate-900'
       : isRetry
       ? 'bg-rose-50 border-rose-300 text-rose-950'
+      : turnState.passed && hasSceneChangeFlag
+      ? 'bg-gradient-to-br from-amber-100 via-orange-100 to-purple-100 border-amber-500 text-amber-950 shadow-md ring-2 ring-amber-300/70'
       : turnState.passed
       ? 'bg-emerald-100 border-emerald-400 text-emerald-950'
       : 'bg-rose-100 border-rose-400 text-rose-950';
@@ -784,57 +1009,194 @@ export default function App() {
       )}
 
       <header className="bg-white border-b border-slate-200 sticky top-0 z-30">
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 py-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
-          <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-2xl bg-indigo-600 text-white flex items-center justify-center shadow-xs">
-              <ListOrdered size={20} />
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 py-4 space-y-3">
+          <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+            <div className="flex items-center gap-3">
+              <div className="w-10 h-10 rounded-2xl bg-indigo-600 text-white flex items-center justify-center shadow-xs">
+                <Landmark size={20} />
+              </div>
+              <div>
+                <h1 className="text-lg font-extrabold tracking-tight text-slate-900">
+                  Atelier Français — Mind Palace
+                </h1>
+                <p className="text-xs text-slate-500">
+                  {currentPalace?.name} · Lista ordinata (1 → {items.length})
+                </p>
+              </div>
             </div>
-            <div>
-              <h1 className="text-lg font-extrabold tracking-tight text-slate-900">
-                Atelier Français — Memoria Numerata
-              </h1>
-              <p className="text-xs text-slate-500">
-                Lista ordinata (1 → {items.length}) · Tentativi non riusciti &amp; modifica lista
-              </p>
-            </div>
+
+            <nav className="flex items-center gap-1.5 bg-slate-100 p-1 rounded-xl self-start sm:self-auto">
+              <button
+                type="button"
+                onClick={() => {
+                  setActiveTab('test');
+                  if (numberedItems.length > 0 && queue.length === 0) {
+                    startOrderedSession(startFromNumber);
+                  }
+                }}
+                className={`px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold flex items-center gap-1.5 transition-all ${
+                  activeTab === 'test'
+                    ? 'bg-white text-indigo-700 shadow-xs'
+                    : 'text-slate-600 hover:text-slate-900'
+                }`}
+              >
+                <Mic size={16} />
+                <span>Test Ordinato</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => {
+                  stopListening();
+                  stopSpeaking();
+                  setActiveTab('list');
+                }}
+                className={`px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold flex items-center gap-1.5 transition-all ${
+                  activeTab === 'list'
+                    ? 'bg-white text-indigo-700 shadow-xs'
+                    : 'text-slate-600 hover:text-slate-900'
+                }`}
+              >
+                <BookOpen size={16} />
+                <span>Lista Numerata ({items.length})</span>
+              </button>
+            </nav>
           </div>
 
-          <nav className="flex items-center gap-1.5 bg-slate-100 p-1 rounded-xl self-start sm:self-auto">
-            <button
-              type="button"
-              onClick={() => {
-                setActiveTab('test');
-                if (numberedItems.length > 0 && queue.length === 0) {
-                  startOrderedSession(startFromNumber);
-                }
-              }}
-              className={`px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold flex items-center gap-1.5 transition-all ${
-                activeTab === 'test'
-                  ? 'bg-white text-indigo-700 shadow-xs'
-                  : 'text-slate-600 hover:text-slate-900'
-              }`}
-            >
-              <Mic size={16} />
-              <span>Test Ordinato</span>
-            </button>
+          {/* BARRA SELETTORE MIND PALACES */}
+          <div className="pt-2.5 border-t border-slate-100 flex flex-wrap items-center justify-between gap-2">
+            <div className="flex flex-wrap items-center gap-1.5">
+              <span className="text-[11px] font-extrabold uppercase tracking-wider text-slate-400 mr-1 flex items-center gap-1">
+                <Landmark size={13} className="text-indigo-500" />
+                <span>Mind Palaces:</span>
+              </span>
 
-            <button
-              type="button"
-              onClick={() => {
-                stopListening();
-                stopSpeaking();
-                setActiveTab('list');
-              }}
-              className={`px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold flex items-center gap-1.5 transition-all ${
-                activeTab === 'list'
-                  ? 'bg-white text-indigo-700 shadow-xs'
-                  : 'text-slate-600 hover:text-slate-900'
-              }`}
-            >
-              <BookOpen size={16} />
-              <span>Lista Numerata ({items.length})</span>
-            </button>
-          </nav>
+              {palaces.map((palace) => {
+                const isSelected = palace.id === currentPalace?.id;
+                return (
+                  <button
+                    key={palace.id}
+                    type="button"
+                    onClick={() => handleSelectPalace(palace.id)}
+                    className={`px-3 py-1.5 rounded-xl text-xs font-bold flex items-center gap-1.5 border transition-all ${
+                      isSelected
+                        ? 'bg-indigo-600 text-white border-indigo-600 shadow-xs'
+                        : 'bg-slate-50 hover:bg-slate-100 text-slate-700 border-slate-200'
+                    }`}
+                  >
+                    <span>{palace.name}</span>
+                    <span
+                      className={`px-1.5 py-0.2 rounded-md text-[10px] font-extrabold ${
+                        isSelected
+                          ? 'bg-indigo-500 text-white'
+                          : 'bg-slate-200/80 text-slate-600'
+                      }`}
+                    >
+                      {palace.items.length}
+                    </span>
+                  </button>
+                );
+              })}
+
+              {!isCreatingPalace ? (
+                <button
+                  type="button"
+                  onClick={() => {
+                    setNewPalaceName('');
+                    setIsCreatingPalace(true);
+                  }}
+                  className="px-3 py-1.5 rounded-xl text-xs font-bold flex items-center gap-1 border border-dashed border-indigo-300 bg-indigo-50/60 hover:bg-indigo-100 text-indigo-700 transition-colors"
+                >
+                  <Plus size={14} />
+                  <span>Nuovo Mind Palace</span>
+                </button>
+              ) : (
+                <form
+                  onSubmit={handleCreatePalace}
+                  className="flex items-center gap-1.5 bg-indigo-50 p-1 rounded-xl border border-indigo-200"
+                >
+                  <input
+                    type="text"
+                    autoFocus
+                    value={newPalaceName}
+                    onChange={(e) => setNewPalaceName(e.target.value)}
+                    placeholder={`Es. Villa al mare, Palazzo #${palaces.length + 1}...`}
+                    className="px-2.5 py-1 rounded-lg bg-white border border-indigo-200 text-xs font-semibold text-slate-900 focus:outline-none focus:border-indigo-500 w-44 sm:w-52"
+                  />
+                  <button
+                    type="submit"
+                    className="px-2.5 py-1 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold"
+                  >
+                    Crea
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => setIsCreatingPalace(false)}
+                    className="p-1 rounded-lg text-slate-500 hover:bg-slate-200"
+                    title="Annulla"
+                  >
+                    <X size={14} />
+                  </button>
+                </form>
+              )}
+            </div>
+
+            {/* Azioni rapide sul Mind Palace attivo */}
+            {currentPalace && (
+              <div className="flex items-center gap-1.5">
+                {!isRenamingPalace ? (
+                  <>
+                    <button
+                      type="button"
+                      onClick={startRenamingPalace}
+                      className="px-2.5 py-1 rounded-lg text-[11px] font-bold text-slate-500 hover:text-indigo-700 hover:bg-slate-100 inline-flex items-center gap-1"
+                      title="Rinomina Mind Palace"
+                    >
+                      <Pencil size={12} />
+                      <span>Rinomina</span>
+                    </button>
+                    {palaces.length > 1 && (
+                      <button
+                        type="button"
+                        onClick={handleDeleteCurrentPalace}
+                        className="px-2.5 py-1 rounded-lg text-[11px] font-bold text-slate-400 hover:text-rose-600 hover:bg-rose-50 inline-flex items-center gap-1"
+                        title="Elimina questo Mind Palace"
+                      >
+                        <Trash2 size={12} />
+                        <span>Elimina palazzo</span>
+                      </button>
+                    )}
+                  </>
+                ) : (
+                  <form
+                    onSubmit={handleSaveRenamePalace}
+                    className="flex items-center gap-1 bg-slate-100 p-1 rounded-lg"
+                  >
+                    <input
+                      type="text"
+                      autoFocus
+                      value={renamePalaceValue}
+                      onChange={(e) => setRenamePalaceValue(e.target.value)}
+                      className="px-2 py-0.5 rounded bg-white border border-slate-300 text-xs font-bold text-slate-900 w-36"
+                    />
+                    <button
+                      type="submit"
+                      className="px-2 py-0.5 rounded bg-emerald-600 text-white text-[11px] font-bold"
+                    >
+                      OK
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => setIsRenamingPalace(false)}
+                      className="p-0.5 text-slate-500 hover:text-slate-800"
+                    >
+                      <X size={13} />
+                    </button>
+                  </form>
+                )}
+              </div>
+            )}
+          </div>
         </div>
       </header>
 
@@ -845,7 +1207,8 @@ export default function App() {
             {numberedItems.length === 0 ? (
               <div className="bg-white rounded-2xl border border-slate-200 p-8 text-center space-y-4">
                 <p className="text-slate-600 font-medium">
-                  La lista è vuota. Aggiungi parole o importa il tuo JSON per iniziare.
+                  Il Mind Palace <strong>&quot;{currentPalace?.name}&quot;</strong> è vuoto.
+                  Aggiungi parole o importa un JSON per iniziare.
                 </p>
                 <div className="flex flex-wrap items-center justify-center gap-3">
                   <button
@@ -870,7 +1233,7 @@ export default function App() {
                 <div className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-slate-100">
                   <div>
                     <span className="inline-block text-[11px] font-extrabold uppercase tracking-widest text-indigo-600">
-                      Test in ordine · Voce o Scritto
+                      {currentPalace?.name} · Voce o Scritto
                     </span>
                     <h2 className="text-xl font-black text-slate-900">
                       Indovina la parola del numero
@@ -924,15 +1287,17 @@ export default function App() {
 
                     {/* RIQUADRO CON SOLO IL NUMERO */}
                     <div
-                      className={`text-center py-7 px-5 rounded-2xl border-2 transition-colors space-y-2 ${numberCardStyle}`}
+                      className={`text-center py-7 px-5 rounded-2xl border-2 transition-all space-y-2 ${numberCardStyle}`}
                     >
-                      <span className="inline-block text-[11px] font-extrabold uppercase tracking-widest opacity-75">
+                      <span className="inline-block text-[11px] font-extrabold uppercase tracking-widest opacity-80">
                         {isRetry
                           ? `${formatFailedAttemptsLabel(turnState.failedAttempts)} · Riprova o rivela`
                           : isRetryPending
                           ? `Già ${formatFailedAttemptsLabel(turnState.failedAttempts)} · Riprova`
                           : !isResolved
                           ? 'Dì a voce oppure scrivi la parola numero'
+                          : turnState.passed && hasSceneChangeFlag
+                          ? `Presa (${formatFailedAttemptsLabel(turnState.failedAttempts)}) · Cambio Scena`
                           : turnState.passed
                           ? `Presa (${formatFailedAttemptsLabel(turnState.failedAttempts)}) · Verde`
                           : `Non presa (${formatFailedAttemptsLabel(turnState.failedAttempts)}) · Rosso`}
@@ -949,13 +1314,24 @@ export default function App() {
                             : 'La parola è nascosta: pronunciala al microfono o scrivila qui sotto!'}
                         </p>
                       ) : (
-                        <div className="pt-3 mt-3 border-t border-black/10 space-y-1">
-                          <div className="text-xl sm:text-2xl font-black">
+                        <div className="pt-3 mt-3 border-t border-black/10 space-y-2">
+                          {hasSceneChangeFlag && (
+                            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500 text-white text-xs font-black uppercase tracking-wide shadow-xs">
+                              <Sparkles size={14} />
+                              <span>Attenzione: la prossima cambia scena mentale!</span>
+                            </div>
+                          )}
+                          <div className="text-xl sm:text-2xl font-black break-words whitespace-pre-wrap">
                             {currentItem.french}
                           </div>
-                          <div className="text-xs sm:text-sm font-semibold opacity-85">
+                          <div className="text-xs sm:text-sm font-semibold opacity-85 break-words whitespace-pre-wrap">
                             {currentItem.meaning}
                           </div>
+                          {currentItem.note && (
+                            <div className="text-xs italic opacity-75">
+                              Nota: {currentItem.note}
+                            </div>
+                          )}
                         </div>
                       )}
                     </div>
@@ -1104,7 +1480,9 @@ export default function App() {
                       <div className="space-y-4">
                         <div
                           className={`p-4 rounded-xl border ${
-                            turnState.passed
+                            turnState.passed && hasSceneChangeFlag
+                              ? 'bg-amber-50 border-amber-400 text-amber-950'
+                              : turnState.passed
                               ? 'bg-emerald-50 border-emerald-300 text-emerald-950'
                               : 'bg-rose-50 border-rose-300 text-rose-950'
                           }`}
@@ -1113,7 +1491,11 @@ export default function App() {
                             <div className="flex items-center gap-2 font-extrabold text-sm">
                               {turnState.passed ? (
                                 <>
-                                  <CheckCircle2 className="text-emerald-600" size={18} />
+                                  {hasSceneChangeFlag ? (
+                                    <Sparkles className="text-amber-600" size={18} />
+                                  ) : (
+                                    <CheckCircle2 className="text-emerald-600" size={18} />
+                                  )}
                                   <span>
                                     Presa! (#{currentItem.number} ·{' '}
                                     {formatFailedAttemptsLabel(turnState.failedAttempts)})
@@ -1168,7 +1550,9 @@ export default function App() {
                           onClick={handleNextWord}
                           autoFocus
                           className={`w-full py-3.5 px-4 rounded-xl text-white font-bold text-sm flex items-center justify-center gap-2 transition-colors ${
-                            turnState.passed
+                            turnState.passed && hasSceneChangeFlag
+                              ? 'bg-amber-600 hover:bg-amber-700'
+                              : turnState.passed
                               ? 'bg-emerald-600 hover:bg-emerald-700'
                               : 'bg-rose-600 hover:bg-rose-700'
                           }`}
@@ -1176,6 +1560,8 @@ export default function App() {
                           <span>
                             {currentIndex + 1 >= queue.length
                               ? 'Vedi riepilogo finale'
+                              : hasSceneChangeFlag
+                              ? `Cambia scena → Avanti al #${queue[currentIndex + 1].number}`
                               : `Avanti al numero #${queue[currentIndex + 1].number}`}
                           </span>
                           <ChevronRight size={18} />
@@ -1189,13 +1575,13 @@ export default function App() {
                   <div className="space-y-6">
                     <div className="text-center py-5 px-4 rounded-2xl bg-indigo-50/70 border border-indigo-100 space-y-2">
                       <span className="inline-block text-xs font-extrabold uppercase tracking-widest text-indigo-600">
-                        Test Ordinato Completato
+                        Test Ordinato Completato · {currentPalace?.name}
                       </span>
                       <h3 className="text-2xl font-black text-slate-900">
                         Hai preso {takenItems.length} su {resultsLog.length} numeri
                       </h3>
                       <p className="text-xs text-slate-600">
-                        Verdi (prese): <strong>{takenItems.length}</strong> · Rossi (non prese):{' '}
+                        Prese: <strong>{takenItems.length}</strong> · Non prese:{' '}
                         <strong>{missedItems.length}</strong> · Tentativi non riusciti totali:{' '}
                         <strong>{totalFailedAttemptsInSession}</strong>
                       </p>
@@ -1213,11 +1599,22 @@ export default function App() {
                             {takenItems.map((row) => (
                               <li
                                 key={row.id}
-                                className="p-2.5 rounded-lg bg-white border border-emerald-200 flex items-center justify-between gap-2"
+                                className={`p-2.5 rounded-lg border flex items-center justify-between gap-2 ${
+                                  row.sceneChange
+                                    ? 'bg-amber-50 border-amber-300'
+                                    : 'bg-white border-emerald-200'
+                                }`}
                               >
                                 <div className="space-y-0.5">
-                                  <div className="font-extrabold text-slate-900">
-                                    #{row.number} — {row.expected}
+                                  <div className="font-extrabold text-slate-900 flex flex-wrap items-center gap-1.5">
+                                    <span>
+                                      #{row.number} — {row.expected}
+                                    </span>
+                                    {row.sceneChange && (
+                                      <span className="px-1.5 py-0.5 rounded bg-amber-500 text-white text-[10px] font-black">
+                                        Cambio scena
+                                      </span>
+                                    )}
                                   </div>
                                   <div className="text-emerald-700 font-semibold">
                                     {formatFailedAttemptsLabel(row.failedAttempts)} ·{' '}
@@ -1335,13 +1732,13 @@ export default function App() {
               <form onSubmit={handleAddWord} className="space-y-4">
                 <div>
                   <label className="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
-                    Parola o espressione in francese *
+                    Parola o concetto in francese *
                   </label>
-                  <input
-                    type="text"
+                  <AutoResizeTextarea
+                    minRows={2}
                     value={frenchInput}
                     onChange={(e) => setFrenchInput(e.target.value)}
-                    placeholder="Es. avoir beau, coup de foudre..."
+                    placeholder="Es. avoir beau, coup de foudre oppure una frase o concetto lungo..."
                     className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-slate-50/60 text-slate-900 text-sm font-medium focus:outline-none focus:bg-white focus:border-indigo-500"
                   />
                 </div>
@@ -1350,8 +1747,8 @@ export default function App() {
                   <label className="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
                     Significato *
                   </label>
-                  <input
-                    type="text"
+                  <AutoResizeTextarea
+                    minRows={2}
                     value={meaningInput}
                     onChange={(e) => setMeaningInput(e.target.value)}
                     placeholder="Es. avere un bel da fare..."
@@ -1359,17 +1756,47 @@ export default function App() {
                   />
                 </div>
 
-                <div>
-                  <label className="block text-xs font-bold uppercase tracking-wider text-slate-600 mb-1.5">
-                    Nota opzionale
+                <div className="space-y-2.5">
+                  <label className="block text-xs font-bold uppercase tracking-wider text-slate-600">
+                    Nota opzionale / Cambio scena mentale
                   </label>
-                  <input
-                    type="text"
+                  <AutoResizeTextarea
+                    minRows={1}
                     value={noteInput}
                     onChange={(e) => setNoteInput(e.target.value)}
-                    placeholder="Es. + infinito..."
+                    placeholder="Es. + infinito, oppure un appunto per la scena..."
                     className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-slate-50/60 text-slate-900 text-sm focus:outline-none focus:bg-white focus:border-indigo-500"
                   />
+
+                  <label
+                    className={`flex items-start gap-2.5 p-3 rounded-xl border cursor-pointer transition-all select-none ${
+                      sceneChangeInput
+                        ? 'bg-amber-50 border-amber-400 text-amber-950'
+                        : 'bg-slate-50/70 border-slate-200 text-slate-700 hover:bg-slate-100/70'
+                    }`}
+                  >
+                    <input
+                      type="checkbox"
+                      checked={sceneChangeInput}
+                      onChange={(e) => setSceneChangeInput(e.target.checked)}
+                      className="mt-0.5 rounded border-slate-300 text-amber-600 focus:ring-amber-500"
+                    />
+                    <div className="space-y-0.5">
+                      <div className="text-xs font-extrabold flex items-center gap-1.5">
+                        <Flag
+                          size={13}
+                          className={
+                            sceneChangeInput ? 'text-amber-600' : 'text-slate-400'
+                          }
+                        />
+                        <span>Flag cambio scena mentale</span>
+                      </div>
+                      <p className="text-[11px] opacity-80">
+                        Nel test, quando indovini questa parola si colorerà in ambra/oro per
+                        segnalarti che la prossima cambia stanza o scena.
+                      </p>
+                    </div>
+                  </label>
                 </div>
 
                 <button
@@ -1387,10 +1814,10 @@ export default function App() {
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <div>
                     <h2 className="text-base font-extrabold text-slate-900">
-                      Lista numerata ({filteredItems.length} / {items.length})
+                      {currentPalace?.name} ({filteredItems.length} / {items.length})
                     </h2>
                     <p className="text-xs text-slate-500">
-                      Clicca l&apos;icona matita per modificare una parola in qualsiasi momento
+                      Clicca l&apos;icona matita per modificare parola, nota o flag cambio scena
                     </p>
                   </div>
 
@@ -1464,13 +1891,17 @@ export default function App() {
                   Nessuna parola trovata.
                 </div>
               ) : (
-                <div className="space-y-2.5 max-h-[520px] overflow-y-auto pr-1">
+                <div className="space-y-2.5 max-h-[560px] overflow-y-auto pr-1">
                   {filteredItems.map((item) => {
                     const isEditing = editingId === item.id;
                     return (
                       <div
                         key={item.id}
-                        className="p-3.5 rounded-xl border border-slate-200/90 bg-slate-50/50 hover:bg-white transition-colors"
+                        className={`p-3.5 rounded-xl border transition-colors ${
+                          item.sceneChange
+                            ? 'border-amber-300 bg-amber-50/40 hover:bg-amber-50/70'
+                            : 'border-slate-200/90 bg-slate-50/50 hover:bg-white'
+                        }`}
                       >
                         {isEditing ? (
                           <form
@@ -1503,15 +1934,15 @@ export default function App() {
                             </div>
 
                             <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                              <input
-                                type="text"
+                              <AutoResizeTextarea
+                                minRows={2}
                                 value={editFrench}
                                 onChange={(e) => setEditFrench(e.target.value)}
-                                placeholder="Parola francese"
+                                placeholder="Parola o concetto francese"
                                 className="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white text-xs font-bold text-slate-900 focus:outline-none focus:border-indigo-500"
                               />
-                              <input
-                                type="text"
+                              <AutoResizeTextarea
+                                minRows={2}
                                 value={editMeaning}
                                 onChange={(e) => setEditMeaning(e.target.value)}
                                 placeholder="Significato"
@@ -1519,33 +1950,54 @@ export default function App() {
                               />
                             </div>
 
-                            <input
-                              type="text"
+                            <AutoResizeTextarea
+                              minRows={1}
                               value={editNote}
                               onChange={(e) => setEditNote(e.target.value)}
                               placeholder="Nota opzionale"
                               className="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white text-xs text-slate-700 focus:outline-none focus:border-indigo-500"
                             />
+
+                            <label className="inline-flex items-center gap-2 text-xs font-bold text-amber-900 cursor-pointer select-none">
+                              <input
+                                type="checkbox"
+                                checked={editSceneChange}
+                                onChange={(e) => setEditSceneChange(e.target.checked)}
+                                className="rounded border-amber-400 text-amber-600 focus:ring-amber-500"
+                              />
+                              <Flag size={13} className="text-amber-600" />
+                              <span>Cambio scena mentale dopo questa parola</span>
+                            </label>
                           </form>
                         ) : (
                           <div className="flex items-start justify-between gap-3">
-                            <div className="flex items-start gap-3">
+                            <div className="flex items-start gap-3 min-w-0">
                               <span className="px-2.5 py-1 rounded-lg bg-indigo-600 text-white text-xs font-black shrink-0 mt-0.5">
                                 #{item.number}
                               </span>
-                              <div className="space-y-0.5">
+                              <div className="space-y-1 min-w-0">
                                 <div className="flex flex-wrap items-baseline gap-2">
-                                  <span className="text-sm sm:text-base font-extrabold text-indigo-950">
+                                  <span className="text-sm sm:text-base font-extrabold text-indigo-950 break-words whitespace-pre-wrap">
                                     {item.french}
                                   </span>
                                   <span className="text-slate-300">→</span>
-                                  <span className="text-sm font-semibold text-emerald-700">
+                                  <span className="text-sm font-semibold text-emerald-700 break-words whitespace-pre-wrap">
                                     {item.meaning}
                                   </span>
                                 </div>
-                                {item.note && (
-                                  <p className="text-xs text-slate-500">{item.note}</p>
-                                )}
+                                <div className="flex flex-wrap items-center gap-2">
+                                  {item.sceneChange && (
+                                    <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-amber-500 text-white text-[10px] font-black uppercase tracking-wide">
+                                      <Sparkles size={11} />
+                                      <span>Cambio scena mentale</span>
+                                    </span>
+                                  )}
+                                  {item.note && (
+                                    <p className="text-xs text-slate-500 break-words whitespace-pre-wrap">
+                                      {item.note}
+                                    </p>
+                                  )}
+                                </div>
                               </div>
                             </div>
 
