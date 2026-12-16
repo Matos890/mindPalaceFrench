@@ -1,0 +1,1447 @@
+{
+  "exportedAt": "2026-12-16T12:09:45.607Z",
+  "app": "Atelier Français - Mind Palace & Memoria Numerata",
+  "palaceName": "Mind Palace #1",
+  "items": [
+    {
+      "id": "sp_1797334473323_7oyd",
+      "number": 1,
+      "french": "remontrances",
+      "meaning": "rimostranze",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797334502395_peo2",
+      "number": 2,
+      "french": "dès que",
+      "meaning": "non appena",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797334551907_m7hc",
+      "number": 3,
+      "french": "démêler l'écheveau",
+      "meaning": "sbrogliare la matassa",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797334590651_48p5",
+      "number": 4,
+      "french": "chatoyance",
+      "meaning": "cangianza",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797334602515_nyzk",
+      "number": 5,
+      "french": "cachot",
+      "meaning": "cella",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797334645843_f5v8",
+      "number": 6,
+      "french": "éclat",
+      "meaning": "scheggia",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797334672939_kns8",
+      "number": 7,
+      "french": "se souvenir",
+      "meaning": "ricordarsi",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797334689507_mr4e",
+      "number": 8,
+      "french": "de manière à",
+      "meaning": "in modo",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797334702331_w85p",
+      "number": 9,
+      "french": "ahuri",
+      "meaning": "attonito",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797334711835_yyjt",
+      "number": 10,
+      "french": "effarement",
+      "meaning": "sgomento",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797334725363_m5gz",
+      "number": 11,
+      "french": "quoi que",
+      "meaning": "qualunque cosa",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797334737459_ysqd",
+      "number": 12,
+      "french": "jonc",
+      "meaning": "giunco",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797334751619_orjo",
+      "number": 13,
+      "french": "mince",
+      "meaning": "esile",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797334768315_vg6g",
+      "number": 14,
+      "french": "bienséance",
+      "meaning": "convenevoli",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797334794811_l0jf",
+      "number": 15,
+      "french": "éclater en sanglots",
+      "meaning": "scoppiare a piangere",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797334801427_yv4l",
+      "number": 16,
+      "french": "taudis",
+      "meaning": "tugurio",
+      "note": "",
+      "sceneChange": true
+    },
+    {
+      "id": "sp_1797334808227_j2u0",
+      "number": 17,
+      "french": "enfoncer",
+      "meaning": "sfondare",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797334822179_1hgn",
+      "number": 18,
+      "french": "cheveux bouclés",
+      "meaning": "capelli ricci",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797334828723_996u",
+      "number": 19,
+      "french": "au carré",
+      "meaning": "a caschetto",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797334833923_76rl",
+      "number": 20,
+      "french": "sabre",
+      "meaning": "sciabola",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797334839883_harh",
+      "number": 21,
+      "french": "mécanicien",
+      "meaning": "meccanico",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797334847771_0emm",
+      "number": 22,
+      "french": "envoyer valser",
+      "meaning": "mandare all'aria",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797334856747_t0rg",
+      "number": 23,
+      "french": "guichet",
+      "meaning": "sportello",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797334890123_03bb",
+      "number": 24,
+      "french": "Amoncellement",
+      "meaning": "mucchio",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797334917756_k8w1",
+      "number": 25,
+      "french": "avoire affaire à",
+      "meaning": "avere a che fare",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797334924003_8pyu",
+      "number": 26,
+      "french": "murmure",
+      "meaning": "mormorio",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797334934531_y8xh",
+      "number": 27,
+      "french": "mettre au pied du mur",
+      "meaning": "mettere con le spalle al muro",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797334939755_4cji",
+      "number": 28,
+      "french": "entretien",
+      "meaning": "colloquio",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797334960587_dn1l",
+      "number": 29,
+      "french": "oublier quelqu'un",
+      "meaning": "scordarsi di qualcuno",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335003131_n6z7",
+      "number": 30,
+      "french": "péremptoire",
+      "meaning": "perentorio",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335025019_8wps",
+      "number": 31,
+      "french": "désœuvrement",
+      "meaning": "ozio, inoperosità",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335043235_5sbz",
+      "number": 32,
+      "french": "en face",
+      "meaning": "in faccia",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335054987_hbvt",
+      "number": 33,
+      "french": "blême",
+      "meaning": "pallido",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335074051_nrtg",
+      "number": 34,
+      "french": "les yeux écarquillés",
+      "meaning": "gli occhi sbarrati",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335086731_a32m",
+      "number": 35,
+      "french": "crépus",
+      "meaning": "crespi",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335102683_dnaq",
+      "number": 36,
+      "french": "le plus important au monde",
+      "meaning": "il più importante al mondo",
+      "note": "",
+      "sceneChange": true
+    },
+    {
+      "id": "sp_1797335124011_7dwp",
+      "number": 37,
+      "french": "le début",
+      "meaning": "l'inizio",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335131171_cneg",
+      "number": 38,
+      "french": "laisse",
+      "meaning": "guinzaglio",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335144003_jyrn",
+      "number": 39,
+      "french": "fuseau",
+      "meaning": "fuso",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335175883_5mu1",
+      "number": 40,
+      "french": "plein à craquer",
+      "meaning": "pieno zeppo",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335199403_xh8t",
+      "number": 41,
+      "french": "polaire",
+      "meaning": "felpa",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335207931_skq0",
+      "number": 42,
+      "french": "s'arrêter",
+      "meaning": "soffermarsi",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335233731_ep2e",
+      "number": 43,
+      "french": "emmitoufler",
+      "meaning": "imbacuccare",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335254962_dryz",
+      "number": 44,
+      "french": "carrelage",
+      "meaning": "piasterelle",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335264691_jivp",
+      "number": 45,
+      "french": "propre",
+      "meaning": "propio, pulito",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335277794_fb1a",
+      "number": 46,
+      "french": "natte",
+      "meaning": "stuoia",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335295939_c36u",
+      "number": 47,
+      "french": "gicler",
+      "meaning": "spruzzare",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335307699_n7cp",
+      "number": 48,
+      "french": "épouvantail",
+      "meaning": "spaventapasseri",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335314299_mi9a",
+      "number": 49,
+      "french": "cas",
+      "meaning": "caso",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335322139_rrfi",
+      "number": 50,
+      "french": "en réalité",
+      "meaning": "in realtà",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335333323_rj04",
+      "number": 51,
+      "french": "mensonge",
+      "meaning": "bugia",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335343379_iv9e",
+      "number": 52,
+      "french": "le compte",
+      "meaning": "il conto",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335360291_tolz",
+      "number": 53,
+      "french": "déchirant",
+      "meaning": "straziante",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335373619_e52m",
+      "number": 54,
+      "french": "ruse",
+      "meaning": "trucco, astuzio",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335386955_3amt",
+      "number": 55,
+      "french": "faire des histoires",
+      "meaning": "fare storie",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335397355_u2pr",
+      "number": 56,
+      "french": "se débrouiller",
+      "meaning": "caversela",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335443691_2twe",
+      "number": 57,
+      "french": "embrouillamini",
+      "meaning": "imbroglio",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335455771_xle7",
+      "number": 58,
+      "french": "être à côté de la plaque",
+      "meaning": "fuori strada",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335472315_ywz4",
+      "number": 59,
+      "french": "délier",
+      "meaning": "sciogliere",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335501514_ej6j",
+      "number": 60,
+      "french": "hûitre",
+      "meaning": "ostrica",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335507819_wf2y",
+      "number": 61,
+      "french": "claquer",
+      "meaning": "sbattere",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335520339_skp2",
+      "number": 62,
+      "french": "brocanteur",
+      "meaning": "antiquario",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335549487_zn7u",
+      "number": 63,
+      "french": "ne pas se sentir de",
+      "meaning": "non sentirsi di",
+      "note": "",
+      "sceneChange": true
+    },
+    {
+      "id": "sp_1797335588211_pltk",
+      "number": 64,
+      "french": "émissions télé",
+      "meaning": "programmi televisivi",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335613163_36rb",
+      "number": 65,
+      "french": "appréhender",
+      "meaning": "temere, cogliere",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335628323_m2k5",
+      "number": 66,
+      "french": "ronger",
+      "meaning": "corrodere",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335650027_7l0z",
+      "number": 67,
+      "french": "ravisseur",
+      "meaning": "rapitore",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335676835_w0zu",
+      "number": 68,
+      "french": "sembler être",
+      "meaning": "sembrar essere",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335682763_fvzd",
+      "number": 69,
+      "french": "replet",
+      "meaning": "cicciottello",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335692011_7ikr",
+      "number": 70,
+      "french": "gober",
+      "meaning": "ingozzare",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335700563_mkv1",
+      "number": 71,
+      "french": "dans le but de",
+      "meaning": "con lo scopo di",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335711043_jzr9",
+      "number": 72,
+      "french": "vigie",
+      "meaning": "sentinella",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335723083_oltg",
+      "number": 73,
+      "french": "essence",
+      "meaning": "benzina",
+      "note": "",
+      "sceneChange": true
+    },
+    {
+      "id": "sp_1797335739459_pz1m",
+      "number": 74,
+      "french": "coing",
+      "meaning": "mela cotogna",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335752427_bv24",
+      "number": 75,
+      "french": "cannaie",
+      "meaning": "canneto",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335778915_1wk5",
+      "number": 76,
+      "french": "chaînes à niege",
+      "meaning": "catene da neve",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335801307_plz6",
+      "number": 77,
+      "french": "bandoulière",
+      "meaning": "a tracolla",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335812491_0c8t",
+      "number": 78,
+      "french": "être en train de",
+      "meaning": "star facendo",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335826635_3p23",
+      "number": 79,
+      "french": "écrouer",
+      "meaning": "imprigionare",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335850155_pux7",
+      "number": 80,
+      "french": "cheveux ébouriffés",
+      "meaning": "capelli arruffati",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335887923_symr",
+      "number": 81,
+      "french": "escarpé",
+      "meaning": "scarpata",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335893699_pl2t",
+      "number": 82,
+      "french": "imprevu",
+      "meaning": "imprevisto",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335912571_ubq8",
+      "number": 83,
+      "french": "à l'improviste",
+      "meaning": "all'improvviso",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335941643_jr97",
+      "number": 84,
+      "french": "chanceler",
+      "meaning": "barcollare",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335952803_9c4g",
+      "number": 85,
+      "french": "usagé",
+      "meaning": "usato",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335959483_e84i",
+      "number": 86,
+      "french": "hommage",
+      "meaning": "omaggio",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335973635_z41w",
+      "number": 87,
+      "french": "terni",
+      "meaning": "appannaggio",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335981747_n183",
+      "number": 88,
+      "french": "embrun",
+      "meaning": "schizzo",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797335994619_p23i",
+      "number": 89,
+      "french": "japper",
+      "meaning": "guaire",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797336005219_vwn8",
+      "number": 90,
+      "french": "entrailles",
+      "meaning": "viscere",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797336016267_pmlo",
+      "number": 91,
+      "french": "véritablement",
+      "meaning": "per davvero",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797336031473_ewox",
+      "number": 92,
+      "french": "orgueil",
+      "meaning": "orgoglio",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797339767252_zomv",
+      "number": 93,
+      "french": "toucher à",
+      "meaning": "toccare a",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797339773190_8ilo",
+      "number": 94,
+      "french": "broche",
+      "meaning": "spiedo",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797339791268_p6c0",
+      "number": 95,
+      "french": "flamber",
+      "meaning": "bruciare",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797339804756_9vm4",
+      "number": 96,
+      "french": "couvercle",
+      "meaning": "coperchio",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797339810580_74bv",
+      "number": 97,
+      "french": "écoumer",
+      "meaning": "schiumare",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797339820604_stm8",
+      "number": 98,
+      "french": "de telle façon que",
+      "meaning": "in tal modo che",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797339843028_jsye",
+      "number": 99,
+      "french": "épatant",
+      "meaning": "sbalorditivo",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797339849828_m5ky",
+      "number": 100,
+      "french": "à la ronde",
+      "meaning": "nel raggio",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797339858300_oabx",
+      "number": 101,
+      "french": "en l'espace de",
+      "meaning": "nell'arco di",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797339868364_hiqa",
+      "number": 102,
+      "french": "service réclamation",
+      "meaning": "ufficio reclami",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797339876644_673e",
+      "number": 103,
+      "french": "épeler",
+      "meaning": "fare lo spelling",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797413501323_rxtf",
+      "number": 104,
+      "french": "au large",
+      "meaning": "a largo",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797413530427_tlr1",
+      "number": 105,
+      "french": "de la même manière",
+      "meaning": "nello stesso modo",
+      "note": "",
+      "sceneChange": true
+    },
+    {
+      "id": "sp_1797413542555_lb6g",
+      "number": 106,
+      "french": "faner",
+      "meaning": "sbiadire",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797413563915_wlaj",
+      "number": 107,
+      "french": "exsangue",
+      "meaning": "esangue, dissanguato",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797413587234_1cae",
+      "number": 108,
+      "french": "affecté",
+      "meaning": "falso, recitato, finto",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797413599282_nncf",
+      "number": 109,
+      "french": "se donner en spectacle",
+      "meaning": "mettersi in ridicolo",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797413606610_llfb",
+      "number": 110,
+      "french": "ainsi",
+      "meaning": "così",
+      "note": "",
+      "sceneChange": true
+    },
+    {
+      "id": "sp_1797413615316_qpuh",
+      "number": 111,
+      "french": "aux alentours",
+      "meaning": "nei dintorni",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797413625003_y96h",
+      "number": 112,
+      "french": "sursaut",
+      "meaning": "sobbalzo",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797414110483_y4nh",
+      "number": 113,
+      "french": "raides",
+      "meaning": "piatti, lisci",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797414123915_i2bo",
+      "number": 114,
+      "french": "puis-je ?",
+      "meaning": "posso",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797414132197_f5ex",
+      "number": 115,
+      "french": "le long de",
+      "meaning": "lungo la",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797414155348_3eio",
+      "number": 116,
+      "french": "avvertisement",
+      "meaning": "avvertimento",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797414168875_4vg0",
+      "number": 117,
+      "french": "d'épouvante",
+      "meaning": "dallo spavento",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797414185170_ghk6",
+      "number": 118,
+      "french": "muchoir",
+      "meaning": "fazzoletto",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797414193395_c6rw",
+      "number": 119,
+      "french": "bague",
+      "meaning": "anello",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797414212437_2mpu",
+      "number": 120,
+      "french": "repêcher",
+      "meaning": "ripescare",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797414221187_rseg",
+      "number": 121,
+      "french": "siffler",
+      "meaning": "soffiare",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797415377916_drw0",
+      "number": 122,
+      "french": "quignon",
+      "meaning": "tozzo",
+      "note": "",
+      "sceneChange": true
+    },
+    {
+      "id": "sp_1797415405508_pa3r",
+      "number": 123,
+      "french": "être à même",
+      "meaning": "essere in grado",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797415449468_kk5r",
+      "number": 124,
+      "french": "irréel",
+      "meaning": "irreale",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797415459116_iyuu",
+      "number": 125,
+      "french": "chariot",
+      "meaning": "carrello",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797415468324_78mg",
+      "number": 126,
+      "french": "cheveux lisses",
+      "meaning": "capelli lisci",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797415478852_vsdl",
+      "number": 127,
+      "french": "détaché",
+      "meaning": "funzionario distaccato",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797415488078_o26g",
+      "number": 128,
+      "french": "judas",
+      "meaning": "spioncino",
+      "note": "",
+      "sceneChange": true
+    },
+    {
+      "id": "sp_1797415496820_y8et",
+      "number": 129,
+      "french": "aigu",
+      "meaning": "acuto",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797415507229_u23d",
+      "number": 130,
+      "french": "serviette",
+      "meaning": "fazzoletto",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797415519556_5v6l",
+      "number": 131,
+      "french": "c'est à moi",
+      "meaning": "tocca a me, è mio",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797415548116_a8k7",
+      "number": 132,
+      "french": "agrandissement",
+      "meaning": "ingrandimento",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797416859974_q8ip",
+      "number": 133,
+      "french": "garder sous contrôle",
+      "meaning": "tenere sotto controllo",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797416880542_4wwe",
+      "number": 134,
+      "french": "enroulée",
+      "meaning": "arrotolata",
+      "note": "",
+      "sceneChange": true
+    },
+    {
+      "id": "sp_1797416897117_fq48",
+      "number": 135,
+      "french": "étouffant",
+      "meaning": "soffocante",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797416904781_nay3",
+      "number": 136,
+      "french": "qui c'est",
+      "meaning": "chi è",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797416915446_3q6c",
+      "number": 137,
+      "french": "ficeler",
+      "meaning": "legare con un filo",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797416928495_79uj",
+      "number": 138,
+      "french": "hors de question",
+      "meaning": "fuori questione",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797416938461_gkgx",
+      "number": 139,
+      "french": "impulsion",
+      "meaning": "impulso",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797416945502_dldn",
+      "number": 140,
+      "french": "poignant",
+      "meaning": "toccante",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797416956405_9fpp",
+      "number": 141,
+      "french": "cheveux touffus",
+      "meaning": "capelli folti",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797417920399_tx79",
+      "number": 142,
+      "french": "se tirer d'affaire",
+      "meaning": "cavarsela",
+      "note": "",
+      "sceneChange": true
+    },
+    {
+      "id": "sp_1797417933718_hin0",
+      "number": 143,
+      "french": "à mesure que",
+      "meaning": "man mano che",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797417965827_qya3",
+      "number": 144,
+      "french": "ensommeillée",
+      "meaning": "assonnata",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797418187488_hqvj",
+      "number": 145,
+      "french": "du regard",
+      "meaning": "con lo sguardo",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797418200943_x4du",
+      "number": 146,
+      "french": "déplacé",
+      "meaning": "fuori luogo",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797418211623_injv",
+      "number": 147,
+      "french": "ensoleillé",
+      "meaning": "assolato",
+      "note": "",
+      "sceneChange": true
+    },
+    {
+      "id": "sp_1797418217198_9doc",
+      "number": 148,
+      "french": "col",
+      "meaning": "colletto",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797418235959_w2jq",
+      "number": 149,
+      "french": "bien à propos",
+      "meaning": "azzeccato",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797418252831_4wmc",
+      "number": 150,
+      "french": "embonpoint",
+      "meaning": "corpulenza",
+      "note": "",
+      "sceneChange": true
+    },
+    {
+      "id": "sp_1797418285160_x2j8",
+      "number": 151,
+      "french": "faire face à",
+      "meaning": "affrontare",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797418344535_x98k",
+      "number": 152,
+      "french": "exploit",
+      "meaning": "impresa",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797418444105_y7q5",
+      "number": 153,
+      "french": "affublé",
+      "meaning": "conciato",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797418522409_4fjy",
+      "number": 154,
+      "french": "amoché",
+      "meaning": "malconcio",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797418622303_0kem",
+      "number": 155,
+      "french": "réservé",
+      "meaning": "composto",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797418639135_grn0",
+      "number": 156,
+      "french": "à la va-vite",
+      "meaning": "in fretta e in furia",
+      "note": "",
+      "sceneChange": true
+    },
+    {
+      "id": "sp_1797418687575_ghqs",
+      "number": 157,
+      "french": "Incomber",
+      "meaning": "spettare",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797418708463_zue0",
+      "number": 158,
+      "french": "porches",
+      "meaning": "portici",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797418742295_hjtt",
+      "number": 159,
+      "french": "farouchement",
+      "meaning": "ferocemente",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797418812399_3v6z",
+      "number": 160,
+      "french": "déchaîné",
+      "meaning": "scatenato",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797419771985_4e2r",
+      "number": 161,
+      "french": "désinvolte",
+      "meaning": "disinvolto",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797419781263_yohr",
+      "number": 162,
+      "french": "souple",
+      "meaning": "flessibile",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797419837545_hvnk",
+      "number": 163,
+      "french": "piquer au vif",
+      "meaning": "toccare nel vivo",
+      "note": "",
+      "sceneChange": true
+    },
+    {
+      "id": "sp_1797419899184_avfa",
+      "number": 164,
+      "french": "promener le chien",
+      "meaning": "portare fuori il cane",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797419907584_g3x5",
+      "number": 165,
+      "french": "sève",
+      "meaning": "linfa",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797419959793_78ro",
+      "number": 166,
+      "french": "tricot de corps",
+      "meaning": "maglietta",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797420010385_ngxm",
+      "number": 167,
+      "french": "épave",
+      "meaning": "relitto",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797420090105_hbtc",
+      "number": 168,
+      "french": "la paume",
+      "meaning": "il palmo",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797420206720_9zi2",
+      "number": 169,
+      "french": "pareil à",
+      "meaning": "come un",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797420256186_co1f",
+      "number": 170,
+      "french": "par conséquent",
+      "meaning": "di conseguenza",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797421702577_ceoo",
+      "number": 171,
+      "french": "faramineux",
+      "meaning": "esorbitante",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797421781354_wq63",
+      "number": 172,
+      "french": "avoir le souffle coupé",
+      "meaning": "restare senza parole",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797421931618_4dar",
+      "number": 173,
+      "french": "peu de temps après",
+      "meaning": "Un po' di tempo dopo",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797421944346_nwjl",
+      "number": 174,
+      "french": "coincer",
+      "meaning": "incastare",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797421955010_ro14",
+      "number": 175,
+      "french": "cambriolé",
+      "meaning": "svaliagiato",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797421963122_3tq4",
+      "number": 176,
+      "french": "clés",
+      "meaning": "chiavi",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797422017218_q49z",
+      "number": 177,
+      "french": "truelle",
+      "meaning": "cazzuola",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797422089826_tb2l",
+      "number": 178,
+      "french": "coruscant",
+      "meaning": "sfavillante",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797422133482_bly5",
+      "number": 179,
+      "french": "déchiqueté",
+      "meaning": "tagliuzzato",
+      "note": "",
+      "sceneChange": false
+    },
+    {
+      "id": "sp_1797422161211_0c5p",
+      "number": 180,
+      "french": "feuillage",
+      "meaning": "fogliame",
+      "note": "",
+      "sceneChange": false
+    }
+  ]
+}

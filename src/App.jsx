@@ -22,7 +22,10 @@ import {
   X,
   Landmark,
   Sparkles,
-  Flag
+  Flag,
+  Play,
+  Square,
+  Pause
 } from 'lucide-react';
 
 const STORAGE_KEY_SPEECH_VOCAB = 'atelier_fr_speech_vocab_v6';
@@ -174,7 +177,7 @@ function AutoResizeTextarea({
 }
 
 export default function App() {
-  const [activeTab, setActiveTab] = useState('test'); // 'test' | 'list'
+  const [activeTab, setActiveTab] = useState('test'); // 'test' | 'recite' | 'list'
 
   const [palaces, setPalaces] = useState(() => {
     try {
@@ -301,6 +304,292 @@ export default function App() {
     setToast({ message, type });
   };
 
+  const numberedItems = useMemo(
+    () =>
+      items.map((item, idx) => ({
+        ...item,
+        number: idx + 1
+      })),
+    [items]
+  );
+
+  // --- STATO TEST IN ORDINE ---
+  const SpeechRecognitionCtor =
+    typeof window !== 'undefined'
+      ? window.SpeechRecognition || window.webkitSpeechRecognition || null
+      : null;
+
+  const hasSpeechSynthesis =
+    typeof window !== 'undefined' && 'speechSynthesis' in window;
+
+  const [startFromNumber, setStartFromNumber] = useState(1);
+  const [queue, setQueue] = useState([]);
+  const [currentIndex, setCurrentIndex] = useState(0);
+  const [isListening, setIsListening] = useState(false);
+  const [isSpeaking, setIsSpeaking] = useState(false);
+  const [liveTranscript, setLiveTranscript] = useState('');
+  const [interimTranscript, setInterimTranscript] = useState('');
+  const [typedAnswer, setTypedAnswer] = useState('');
+  const [turnState, setTurnState] = useState(null);
+  const [resultsLog, setResultsLog] = useState([]);
+  const [speechError, setSpeechError] = useState('');
+
+  const recognitionRef = useRef(null);
+  const finalTranscriptRef = useRef('');
+  const alternativesRef = useRef([]);
+
+  // --- STATO RECITA A CATENA (RIPASSO) ---
+  const [reciteStartNumber, setReciteStartNumber] = useState(1);
+  const [reciteVoiceLang, setReciteVoiceLang] = useState('both'); // 'fr' | 'it' | 'both'
+  const [reciteChainPalaces, setReciteChainPalaces] = useState(true);
+  const [reciteStatus, setReciteStatus] = useState('idle'); // 'idle' | 'playing' | 'paused' | 'done'
+  const [reciteQueue, setReciteQueue] = useState([]);
+  const [reciteIdx, setReciteIdx] = useState(0);
+  const [reciteSpokenLabel, setReciteSpokenLabel] = useState('');
+
+  const reciteTimerRef = useRef(null);
+  const reciteRunIdRef = useRef(0);
+  const recitePausedRef = useRef(false);
+  const reciteStateRef = useRef({
+    queue: [],
+    idx: 0,
+    voiceLang: 'both'
+  });
+
+  useEffect(() => {
+    reciteStateRef.current = {
+      queue: reciteQueue,
+      idx: reciteIdx,
+      voiceLang: reciteVoiceLang
+    };
+  }, [reciteQueue, reciteIdx, reciteVoiceLang]);
+
+  const clearReciteTimer = () => {
+    if (reciteTimerRef.current) {
+      clearTimeout(reciteTimerRef.current);
+      reciteTimerRef.current = null;
+    }
+  };
+
+  const stopSpeaking = () => {
+    if (hasSpeechSynthesis) {
+      try {
+        window.speechSynthesis.cancel();
+      } catch {
+        // Ignora errori TTS
+      }
+    }
+    setIsSpeaking(false);
+  };
+
+  const speakWithLang = (text, langCode = 'fr-FR', rate = 1) => {
+    return new Promise((resolve) => {
+      const clean = String(text || '').trim();
+      if (!clean || !hasSpeechSynthesis) {
+        resolve(false);
+        return;
+      }
+
+      try {
+        window.speechSynthesis.cancel();
+      } catch {
+        // Ignora
+      }
+
+      const utterance = new SpeechSynthesisUtterance(clean);
+      utterance.lang = langCode;
+      utterance.rate = rate;
+
+      const voices = window.speechSynthesis.getVoices();
+      const prefix = String(langCode || '').toLowerCase().slice(0, 2);
+      const matchedVoice = voices.find((v) =>
+        String(v.lang || '').toLowerCase().startsWith(prefix)
+      );
+      if (matchedVoice) utterance.voice = matchedVoice;
+
+      let settled = false;
+      const done = (ok = true) => {
+        if (settled) return;
+        settled = true;
+        setIsSpeaking(false);
+        resolve(ok);
+      };
+
+      utterance.onstart = () => setIsSpeaking(true);
+      utterance.onend = () => done(true);
+      utterance.onerror = () => done(false);
+
+      // Fallback di sicurezza se onend non viene emesso in alcuni browser
+      const fallbackMs = Math.max(2500, clean.length * 110 + 1500);
+      const safetyTimeout = setTimeout(() => done(true), fallbackMs);
+
+      const originalDone = done;
+      utterance.onend = () => {
+        clearTimeout(safetyTimeout);
+        originalDone(true);
+      };
+      utterance.onerror = () => {
+        clearTimeout(safetyTimeout);
+        originalDone(false);
+      };
+
+      try {
+        window.speechSynthesis.speak(utterance);
+      } catch {
+        clearTimeout(safetyTimeout);
+        originalDone(false);
+      }
+    });
+  };
+
+  const speakFrench = (text, rate = 1) => {
+    const clean = String(text || '').trim();
+    if (!clean || !hasSpeechSynthesis) {
+      setSpeechError('Sintesi vocale non supportata in questo browser.');
+      return;
+    }
+    speakWithLang(clean, 'fr-FR', rate);
+  };
+
+  const stopReciteChain = (nextStatus = 'idle') => {
+    reciteRunIdRef.current += 1;
+    recitePausedRef.current = false;
+    clearReciteTimer();
+    stopSpeaking();
+    setReciteStatus(nextStatus);
+  };
+
+  const buildReciteQueue = (startPalaceId, fromNum, chainNextPalaces) => {
+    if (palaces.length === 0) return [];
+    const startIdx = Math.max(
+      0,
+      palaces.findIndex((p) => p.id === startPalaceId)
+    );
+    const orderedPalaces = chainNextPalaces
+      ? [...palaces.slice(startIdx), ...palaces.slice(0, startIdx)]
+      : [palaces[startIdx]];
+
+    const built = [];
+    orderedPalaces.forEach((palace, pOffset) => {
+      const pItems = Array.isArray(palace.items) ? palace.items : [];
+      const sliceStart =
+        pOffset === 0
+          ? Math.max(
+              0,
+              Math.min((Number(fromNum) || 1) - 1, Math.max(0, pItems.length - 1))
+            )
+          : 0;
+      pItems.slice(sliceStart).forEach((item, idx) => {
+        built.push({
+          ...item,
+          number: sliceStart + idx + 1,
+          palaceId: palace.id,
+          palaceName: palace.name,
+          sceneChange: Boolean(item.sceneChange)
+        });
+      });
+    });
+    return built;
+  };
+
+  const runReciteStep = async (runId, queueList, stepIndex, langMode) => {
+    if (reciteRunIdRef.current !== runId || recitePausedRef.current) return;
+
+    if (!Array.isArray(queueList) || stepIndex >= queueList.length) {
+      setReciteStatus('done');
+      setReciteSpokenLabel('Ripasso a catena completato.');
+      return;
+    }
+
+    const entry = queueList[stepIndex];
+    setReciteIdx(stepIndex);
+
+    // Se cambia Mind Palace rispetto al passo precedente, aggiorna anche il palazzo attivo visibile
+    if (entry.palaceId && entry.palaceId !== activePalaceId) {
+      setActivePalaceId(entry.palaceId);
+    }
+
+    if (langMode === 'fr') {
+      setReciteSpokenLabel(`Francese: ${entry.french}`);
+      await speakWithLang(entry.french, 'fr-FR', 0.96);
+    } else if (langMode === 'it') {
+      const textToReadIt = entry.meaning || entry.french;
+      setReciteSpokenLabel(`Italiano: ${textToReadIt}`);
+      await speakWithLang(textToReadIt, 'it-IT', 1.0);
+    } else {
+      // Entrambe: prima francese, poi italiano
+      setReciteSpokenLabel(`Francese: ${entry.french}`);
+      await speakWithLang(entry.french, 'fr-FR', 0.96);
+      if (reciteRunIdRef.current !== runId || recitePausedRef.current) return;
+
+      await new Promise((res) => {
+        reciteTimerRef.current = setTimeout(res, 450);
+      });
+      if (reciteRunIdRef.current !== runId || recitePausedRef.current) return;
+
+      const textToReadIt = entry.meaning || entry.french;
+      setReciteSpokenLabel(`Italiano: ${textToReadIt}`);
+      await speakWithLang(textToReadIt, 'it-IT', 1.0);
+    }
+
+    if (reciteRunIdRef.current !== runId || recitePausedRef.current) return;
+
+    const pauseMs = entry.sceneChange ? 1300 : 850;
+    reciteTimerRef.current = setTimeout(() => {
+      runReciteStep(runId, queueList, stepIndex + 1, langMode);
+    }, pauseMs);
+  };
+
+  const startReciteChain = (fromNum = reciteStartNumber) => {
+    stopListening();
+    stopReciteChain('idle');
+
+    if (!hasSpeechSynthesis) {
+      setSpeechError('Sintesi vocale non supportata in questo browser.');
+      return;
+    }
+
+    const builtQueue = buildReciteQueue(
+      currentPalace?.id,
+      fromNum,
+      reciteChainPalaces
+    );
+
+    if (builtQueue.length === 0) {
+      showToast('Nessuna parola disponibile per il ripasso a catena.', 'error');
+      return;
+    }
+
+    const runId = reciteRunIdRef.current + 1;
+    reciteRunIdRef.current = runId;
+    recitePausedRef.current = false;
+
+    setReciteQueue(builtQueue);
+    setReciteIdx(0);
+    setReciteStatus('playing');
+    runReciteStep(runId, builtQueue, 0, reciteVoiceLang);
+  };
+
+  const handlePauseOrResumeRecite = () => {
+    if (reciteStatus === 'playing') {
+      recitePausedRef.current = true;
+      clearReciteTimer();
+      stopSpeaking();
+      setReciteStatus('paused');
+    } else if (reciteStatus === 'paused') {
+      const runId = reciteRunIdRef.current + 1;
+      reciteRunIdRef.current = runId;
+      recitePausedRef.current = false;
+      setReciteStatus('playing');
+      runReciteStep(
+        runId,
+        reciteStateRef.current.queue,
+        reciteStateRef.current.idx,
+        reciteStateRef.current.voiceLang
+      );
+    }
+  };
+
   // Gestione Mind Palaces
   const handleCreatePalace = (e) => {
     e.preventDefault();
@@ -311,7 +600,9 @@ export default function App() {
     setNewPalaceName('');
     setIsCreatingPalace(false);
     cancelEditingWord();
+    stopReciteChain('idle');
     setStartFromNumber(1);
+    setReciteStartNumber(1);
     setQueue([]);
     setCurrentIndex(0);
     setResultsLog([]);
@@ -322,10 +613,11 @@ export default function App() {
   const handleSelectPalace = (palaceId) => {
     if (palaceId === currentPalace?.id) return;
     stopListening();
-    stopSpeaking();
+    stopReciteChain('idle');
     cancelEditingWord();
     setActivePalaceId(palaceId);
     setStartFromNumber(1);
+    setReciteStartNumber(1);
     setQueue([]);
     setCurrentIndex(0);
     setResultsLog([]);
@@ -362,24 +654,17 @@ export default function App() {
     }
     const deletedName = currentPalace.name;
     const remaining = palaces.filter((p) => p.id !== currentPalace.id);
+    stopReciteChain('idle');
     setPalaces(remaining);
     setActivePalaceId(remaining[0].id);
     setStartFromNumber(1);
+    setReciteStartNumber(1);
     setQueue([]);
     setCurrentIndex(0);
     setResultsLog([]);
     setTurnState(null);
     showToast(`Eliminato "${deletedName}".`, 'info');
   };
-
-  const numberedItems = useMemo(
-    () =>
-      items.map((item, idx) => ({
-        ...item,
-        number: idx + 1
-      })),
-    [items]
-  );
 
   const handleAddWord = (e) => {
     e.preventDefault();
@@ -613,71 +898,6 @@ export default function App() {
     );
   }, [numberedItems, searchQuery]);
 
-  // --- STATO TEST IN ORDINE ---
-  const SpeechRecognitionCtor =
-    typeof window !== 'undefined'
-      ? window.SpeechRecognition || window.webkitSpeechRecognition || null
-      : null;
-
-  const hasSpeechSynthesis =
-    typeof window !== 'undefined' && 'speechSynthesis' in window;
-
-  const [startFromNumber, setStartFromNumber] = useState(1);
-  const [queue, setQueue] = useState([]);
-  const [currentIndex, setCurrentIndex] = useState(0);
-  const [isListening, setIsListening] = useState(false);
-  const [isSpeaking, setIsSpeaking] = useState(false);
-  const [liveTranscript, setLiveTranscript] = useState('');
-  const [interimTranscript, setInterimTranscript] = useState('');
-  const [typedAnswer, setTypedAnswer] = useState('');
-  const [turnState, setTurnState] = useState(null);
-  const [resultsLog, setResultsLog] = useState([]);
-  const [speechError, setSpeechError] = useState('');
-
-  const recognitionRef = useRef(null);
-  const finalTranscriptRef = useRef('');
-  const alternativesRef = useRef([]);
-
-  const stopSpeaking = () => {
-    if (hasSpeechSynthesis) {
-      try {
-        window.speechSynthesis.cancel();
-      } catch {
-        // Ignora errori TTS
-      }
-    }
-    setIsSpeaking(false);
-  };
-
-  const speakFrench = (text, rate = 1) => {
-    const clean = String(text || '').trim();
-    if (!clean || !hasSpeechSynthesis) {
-      setSpeechError('Sintesi vocale non supportata in questo browser.');
-      return;
-    }
-
-    stopSpeaking();
-    const utterance = new SpeechSynthesisUtterance(clean);
-    utterance.lang = 'fr-FR';
-    utterance.rate = rate;
-
-    const voices = window.speechSynthesis.getVoices();
-    const frVoice = voices.find((v) =>
-      String(v.lang || '').toLowerCase().startsWith('fr')
-    );
-    if (frVoice) utterance.voice = frVoice;
-
-    utterance.onstart = () => setIsSpeaking(true);
-    utterance.onend = () => setIsSpeaking(false);
-    utterance.onerror = () => setIsSpeaking(false);
-
-    try {
-      window.speechSynthesis.speak(utterance);
-    } catch {
-      setIsSpeaking(false);
-    }
-  };
-
   const stopListening = () => {
     if (recognitionRef.current) {
       try {
@@ -696,7 +916,7 @@ export default function App() {
 
   const startOrderedSession = (fromNum = startFromNumber, customPool = null) => {
     stopListening();
-    stopSpeaking();
+    stopReciteChain('idle');
 
     if (Array.isArray(customPool)) {
       const orderedMissed = [...customPool].sort((a, b) => a.number - b.number);
@@ -743,7 +963,7 @@ export default function App() {
     }
     return () => {
       stopListening();
-      stopSpeaking();
+      stopReciteChain('idle');
     };
   }, [activeTab, currentPalace?.id, numberedItems.length]);
 
@@ -864,7 +1084,7 @@ export default function App() {
     }
     if (!currentItem || turnState?.status === 'resolved') return;
 
-    stopSpeaking();
+    stopReciteChain('idle');
     stopListening();
     finalTranscriptRef.current = '';
     alternativesRef.current = [];
@@ -970,7 +1190,6 @@ export default function App() {
   const isRetryPending = turnState?.status === 'retry_pending';
   const hasSceneChangeFlag = Boolean(currentItem?.sceneChange);
 
-  // Colore speciale (ambra/viola brillante) quando la parola viene presa e ha il flag di cambio scena
   const numberCardStyle =
     !turnState || isRetryPending
       ? 'bg-indigo-50/80 border-indigo-200 text-slate-900'
@@ -981,6 +1200,11 @@ export default function App() {
       : turnState.passed
       ? 'bg-emerald-100 border-emerald-400 text-emerald-950'
       : 'bg-rose-100 border-rose-400 text-rose-950';
+
+  const activeReciteEntry =
+    reciteQueue.length > 0 && reciteIdx < reciteQueue.length
+      ? reciteQueue[reciteIdx]
+      : null;
 
   return (
     <div className="min-h-screen bg-slate-50 text-slate-900 flex flex-col">
@@ -1025,10 +1249,11 @@ export default function App() {
               </div>
             </div>
 
-            <nav className="flex items-center gap-1.5 bg-slate-100 p-1 rounded-xl self-start sm:self-auto">
+            <nav className="flex flex-wrap items-center gap-1.5 bg-slate-100 p-1 rounded-xl self-start sm:self-auto">
               <button
                 type="button"
                 onClick={() => {
+                  stopReciteChain('idle');
                   setActiveTab('test');
                   if (numberedItems.length > 0 && queue.length === 0) {
                     startOrderedSession(startFromNumber);
@@ -1048,7 +1273,23 @@ export default function App() {
                 type="button"
                 onClick={() => {
                   stopListening();
-                  stopSpeaking();
+                  setActiveTab('recite');
+                }}
+                className={`px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold flex items-center gap-1.5 transition-all ${
+                  activeTab === 'recite'
+                    ? 'bg-white text-indigo-700 shadow-xs'
+                    : 'text-slate-600 hover:text-slate-900'
+                }`}
+              >
+                <Volume2 size={16} />
+                <span>Ripasso a Catena</span>
+              </button>
+
+              <button
+                type="button"
+                onClick={() => {
+                  stopListening();
+                  stopReciteChain('idle');
                   setActiveTab('list');
                 }}
                 className={`px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold flex items-center gap-1.5 transition-all ${
@@ -1240,7 +1481,7 @@ export default function App() {
                     </h2>
                   </div>
 
-                  <div className="flex items-center gap-2">
+                  <div className="flex flex-wrap items-center gap-2">
                     <label className="text-xs font-bold text-slate-600">
                       Parti dal #
                     </label>
@@ -1265,6 +1506,17 @@ export default function App() {
                     >
                       <RotateCcw size={13} />
                       <span>Avvia</span>
+                    </button>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setReciteStartNumber(startFromNumber);
+                        setActiveTab('recite');
+                      }}
+                      className="px-3 py-1.5 rounded-xl bg-indigo-50 hover:bg-indigo-100 border border-indigo-200 text-indigo-700 text-xs font-bold flex items-center gap-1"
+                    >
+                      <Volume2 size={13} />
+                      <span>Ripasso a catena</span>
                     </button>
                   </div>
                 </div>
@@ -1710,6 +1962,176 @@ export default function App() {
                 )}
               </div>
             )}
+          </div>
+        )}
+
+        {/* ================= SCHEDA 3: RIPASSO A CATENA ================= */}
+        {activeTab === 'recite' && (
+          <div className="max-w-2xl mx-auto space-y-4">
+            <div className="bg-white rounded-2xl border border-slate-200 p-6 sm:p-8 shadow-xs space-y-6">
+              <div className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-slate-100">
+                <div>
+                  <span className="inline-block text-[11px] font-extrabold uppercase tracking-widest text-indigo-600">
+                    Ripasso Automatico a Catena · Voce Francese &amp; Italiana
+                  </span>
+                  <h2 className="text-xl font-black text-slate-900">
+                    Ascolto continuo del Mind Palace
+                  </h2>
+                </div>
+                <span className="px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-xs font-extrabold">
+                  {currentPalace?.name}
+                </span>
+              </div>
+
+              {speechError && (
+                <div className="p-3.5 rounded-xl bg-rose-50 border border-rose-200 text-rose-900 text-xs font-bold">
+                  {speechError}
+                </div>
+              )}
+
+              {/* Controlli avvio e lingua voce */}
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 bg-slate-50/80 p-4 rounded-2xl border border-slate-200/80">
+                <div className="space-y-1.5">
+                  <label className="block text-[11px] font-extrabold uppercase tracking-wider text-slate-600">
+                    Parti dal numero in {currentPalace?.name}
+                  </label>
+                  <input
+                    type="number"
+                    min={1}
+                    max={Math.max(1, numberedItems.length)}
+                    value={reciteStartNumber}
+                    onChange={(e) => {
+                      const maxNum = Math.max(1, numberedItems.length);
+                      const val = Math.max(1, Math.min(Number(e.target.value) || 1, maxNum));
+                      setReciteStartNumber(val);
+                    }}
+                    className="w-full px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm font-extrabold text-slate-900"
+                  />
+                </div>
+
+                <div className="space-y-1.5">
+                  <label className="block text-[11px] font-extrabold uppercase tracking-wider text-slate-600">
+                    Lingua speaker
+                  </label>
+                  <select
+                    value={reciteVoiceLang}
+                    onChange={(e) => setReciteVoiceLang(e.target.value)}
+                    className="w-full px-3 py-2 rounded-xl border border-slate-300 bg-white text-sm font-bold text-slate-900"
+                  >
+                    <option value="both">Francese + Italiano (consigliato)</option>
+                    <option value="fr">Solo Francese (fr-FR)</option>
+                    <option value="it">Solo Italiano (it-IT)</option>
+                  </select>
+                </div>
+
+                <label className="sm:col-span-2 flex items-center gap-2.5 text-xs font-bold text-slate-700 cursor-pointer select-none pt-1">
+                  <input
+                    type="checkbox"
+                    checked={reciteChainPalaces}
+                    onChange={(e) => setReciteChainPalaces(e.target.checked)}
+                    className="rounded border-slate-300 text-indigo-600 focus:ring-indigo-500"
+                  />
+                  <span>
+                    Prosegui automaticamente a catena anche nei prossimi Mind Palaces ({palaces.length} totali)
+                  </span>
+                </label>
+              </div>
+
+              {/* Pulsanti principali Avvia / Pausa / Stop */}
+              <div className="flex flex-wrap items-center gap-3">
+                <button
+                  type="button"
+                  onClick={() => startReciteChain(reciteStartNumber)}
+                  className="flex-1 py-3.5 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm flex items-center justify-center gap-2 transition-colors"
+                >
+                  <Play size={18} />
+                  <span>
+                    {reciteStatus === 'idle' || reciteStatus === 'done'
+                      ? `Avvia da #${reciteStartNumber}`
+                      : `Riavvia da #${reciteStartNumber}`}
+                  </span>
+                </button>
+
+                {(reciteStatus === 'playing' || reciteStatus === 'paused') && (
+                  <>
+                    <button
+                      type="button"
+                      onClick={handlePauseOrResumeRecite}
+                      className="py-3.5 px-4 rounded-xl bg-amber-500 hover:bg-amber-600 text-white font-bold text-sm flex items-center justify-center gap-1.5 transition-colors"
+                    >
+                      {reciteStatus === 'playing' ? (
+                        <>
+                          <Pause size={17} />
+                          <span>Pausa</span>
+                        </>
+                      ) : (
+                        <>
+                          <Play size={17} />
+                          <span>Riprendi</span>
+                        </>
+                      )}
+                    </button>
+
+                    <button
+                      type="button"
+                      onClick={() => stopReciteChain('idle')}
+                      className="py-3.5 px-4 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-bold text-sm flex items-center justify-center gap-1.5 transition-colors"
+                    >
+                      <Square size={16} />
+                      <span>Stop</span>
+                    </button>
+                  </>
+                )}
+              </div>
+
+              {/* Display parola attualmente recitata */}
+              <div
+                className={`text-center py-7 px-5 rounded-2xl border-2 transition-all space-y-2 ${
+                  activeReciteEntry?.sceneChange
+                    ? 'bg-gradient-to-br from-amber-100 via-orange-100 to-purple-100 border-amber-400 text-amber-950'
+                    : 'bg-indigo-50/70 border-indigo-200 text-slate-900'
+                }`}
+              >
+                <div className="text-[11px] font-extrabold uppercase tracking-widest opacity-75">
+                  {reciteStatus === 'playing'
+                    ? `In riproduzione · ${reciteIdx + 1} / ${reciteQueue.length}`
+                    : reciteStatus === 'paused'
+                    ? `In pausa · ${reciteIdx + 1} / ${reciteQueue.length}`
+                    : reciteStatus === 'done'
+                    ? 'Catena completata'
+                    : 'Pronto per il ripasso a catena'}
+                </div>
+
+                {activeReciteEntry ? (
+                  <>
+                    <div className="text-xs font-extrabold uppercase tracking-wider text-indigo-700">
+                      {activeReciteEntry.palaceName} · #{activeReciteEntry.number}
+                    </div>
+                    <div className="text-2xl sm:text-3xl font-black break-words whitespace-pre-wrap">
+                      {activeReciteEntry.french}
+                    </div>
+                    <div className="text-sm font-semibold opacity-85 break-words whitespace-pre-wrap">
+                      {activeReciteEntry.meaning}
+                    </div>
+                    {reciteSpokenLabel && (
+                      <div className="pt-2 text-xs font-bold text-slate-700">
+                        {reciteSpokenLabel} {isSpeaking ? '🔊' : ''}
+                      </div>
+                    )}
+                    {activeReciteEntry.sceneChange && (
+                      <div className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-amber-500 text-white text-[11px] font-black">
+                        <Sparkles size={12} />
+                        <span>Cambio scena mentale dopo questo elemento</span>
+                      </div>
+                    )}
+                  </>
+                ) : (
+                  <p className="text-sm text-slate-600 font-medium py-3">
+                    Scegli il numero di partenza e la lingua (Francese, Italiano o entrambe), poi clicca <strong>Avvia</strong> per ascoltare tutto a catena senza toccare nulla.
+                  </p>
+                )}
+              </div>
+            </div>
           </div>
         )}
 
