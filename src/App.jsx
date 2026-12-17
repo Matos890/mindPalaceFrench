@@ -25,7 +25,8 @@ import {
   Flag,
   Play,
   Square,
-  Pause
+  Pause,
+  Lightbulb
 } from 'lucide-react';
 
 const STORAGE_KEY_SPEECH_VOCAB = 'atelier_fr_speech_vocab_v6';
@@ -144,6 +145,13 @@ function formatFailedAttemptsLabel(count) {
   const safeCount = Math.max(0, Number(count) || 0);
   if (safeCount === 0) return '0 tentativi falliti';
   return `${safeCount} ${safeCount === 1 ? 'tentativo fallito' : 'tentativi falliti'}`;
+}
+
+function getLetterHint(text = '', level = 0) {
+  const clean = String(text || '').trim();
+  if (!clean || level <= 0) return '';
+  const visible = clean.slice(0, Math.min(level, clean.length));
+  return clean.length > level ? `${visible}…` : visible;
 }
 
 function AutoResizeTextarea({
@@ -333,6 +341,7 @@ export default function App() {
   const [turnState, setTurnState] = useState(null);
   const [resultsLog, setResultsLog] = useState([]);
   const [speechError, setSpeechError] = useState('');
+  const [hintLevel, setHintLevel] = useState(0); // 0, 1, 2, 3 lettere
 
   const recognitionRef = useRef(null);
   const finalTranscriptRef = useRef('');
@@ -607,6 +616,7 @@ export default function App() {
     setCurrentIndex(0);
     setResultsLog([]);
     setTurnState(null);
+    setHintLevel(0);
     showToast(`Creato nuovo Mind Palace: "${cleanName}"`, 'success');
   };
 
@@ -622,6 +632,7 @@ export default function App() {
     setCurrentIndex(0);
     setResultsLog([]);
     setTurnState(null);
+    setHintLevel(0);
     setSearchQuery('');
   };
 
@@ -663,6 +674,7 @@ export default function App() {
     setCurrentIndex(0);
     setResultsLog([]);
     setTurnState(null);
+    setHintLevel(0);
     showToast(`Eliminato "${deletedName}".`, 'info');
   };
 
@@ -756,6 +768,7 @@ export default function App() {
     setCurrentIndex(0);
     setResultsLog([]);
     setTurnState(null);
+    setHintLevel(0);
     showToast('Ordine della lista invertito (#1 ↔ ultimo)!', 'success');
   };
 
@@ -766,6 +779,7 @@ export default function App() {
     setCurrentIndex(0);
     setResultsLog([]);
     setTurnState(null);
+    setHintLevel(0);
     showToast('Lista del Mind Palace svuotata.', 'info');
   };
 
@@ -820,6 +834,7 @@ export default function App() {
           setCurrentIndex(0);
           setResultsLog([]);
           setTurnState(null);
+          setHintLevel(0);
           showToast(
             `Lista di "${currentPalace?.name}" sostituita con ${sanitized.length} parole!`,
             'success'
@@ -928,6 +943,7 @@ export default function App() {
       setTurnState(null);
       setResultsLog([]);
       setSpeechError('');
+      setHintLevel(0);
       return;
     }
 
@@ -936,6 +952,7 @@ export default function App() {
       setCurrentIndex(0);
       setResultsLog([]);
       setTurnState(null);
+      setHintLevel(0);
       return;
     }
 
@@ -950,6 +967,7 @@ export default function App() {
     setTurnState(null);
     setResultsLog([]);
     setSpeechError('');
+    setHintLevel(0);
   };
 
   useEffect(() => {
@@ -970,6 +988,14 @@ export default function App() {
   const currentItem =
     queue.length > 0 && currentIndex < queue.length ? queue[currentIndex] : null;
   const isCompleted = queue.length > 0 && currentIndex >= queue.length;
+
+  const maxHintLevel = Math.min(3, String(currentItem?.french || '').trim().length);
+  const currentHintText = getLetterHint(currentItem?.french, hintLevel);
+
+  const handleShowNextHint = () => {
+    if (!currentItem || turnState?.status === 'resolved') return;
+    setHintLevel((prev) => Math.min(prev + 1, maxHintLevel));
+  };
 
   const recordFinalResult = (passed, mode, spoken, failedAttempts, revealed = false) => {
     if (!currentItem) return;
@@ -1175,6 +1201,7 @@ export default function App() {
     setInterimTranscript('');
     setTypedAnswer('');
     setSpeechError('');
+    setHintLevel(0);
     setCurrentIndex((prev) => prev + 1);
   };
 
@@ -1560,11 +1587,23 @@ export default function App() {
                       </div>
 
                       {!isResolved ? (
-                        <p className="text-xs font-semibold opacity-75 pt-1">
-                          {isRetry
-                            ? 'La parola resta nascosta: riprova ora oppure clicca "Rivela parola".'
-                            : 'La parola è nascosta: pronunciala al microfono o scrivila qui sotto!'}
-                        </p>
+                        <div className="pt-1 space-y-2.5">
+                          <p className="text-xs font-semibold opacity-75">
+                            {isRetry
+                              ? 'La parola resta nascosta: riprova ora oppure clicca "Rivela parola".'
+                              : 'La parola è nascosta: pronunciala al microfono o scrivila qui sotto!'}
+                          </p>
+
+                          {hintLevel > 0 && currentHintText && (
+                            <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-xl bg-amber-100 border border-amber-300 text-amber-950 text-sm font-black tracking-wide">
+                              <Lightbulb size={15} className="text-amber-600 shrink-0" />
+                              <span>Suggerimento ({hintLevel}/{maxHintLevel}):</span>
+                              <span className="font-mono text-base tracking-widest">
+                                {currentHintText}
+                              </span>
+                            </div>
+                          )}
+                        </div>
                       ) : (
                         <div className="pt-3 mt-3 border-t border-black/10 space-y-2">
                           {hasSceneChangeFlag && (
@@ -1679,6 +1718,22 @@ export default function App() {
 
                           <button
                             type="button"
+                            onClick={handleShowNextHint}
+                            disabled={hintLevel >= maxHintLevel}
+                            className="py-3.5 px-4 rounded-xl bg-amber-100 hover:bg-amber-200 disabled:opacity-50 text-amber-900 border border-amber-300 font-bold text-sm inline-flex items-center gap-1.5 transition-colors"
+                          >
+                            <Lightbulb size={16} />
+                            <span>
+                              {hintLevel === 0
+                                ? 'Suggerisci'
+                                : hintLevel >= maxHintLevel
+                                ? `Suggerito (${maxHintLevel}/${maxHintLevel})`
+                                : `Suggerisci (${hintLevel}/${maxHintLevel})`}
+                            </span>
+                          </button>
+
+                          <button
+                            type="button"
                             onClick={handleRevealWord}
                             className="py-3.5 px-4 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm inline-flex items-center gap-1.5"
                           >
@@ -1689,7 +1744,7 @@ export default function App() {
                       </div>
                     )}
 
-                    {/* STATO 2: TENTATIVO NON RIUSCITO -> "RIPROVA" E "RIVELA PAROLA" */}
+                    {/* STATO 2: TENTATIVO NON RIUSCITO -> "RIPROVA", "SUGGERISCI" E "RIVELA PAROLA" */}
                     {isRetry && (
                       <div className="space-y-4">
                         <div className="p-4 rounded-xl border border-rose-300 bg-rose-50 text-rose-950 space-y-1.5">
@@ -1713,6 +1768,22 @@ export default function App() {
                           >
                             <RefreshCw size={17} />
                             <span>Riprova</span>
+                          </button>
+
+                          <button
+                            type="button"
+                            onClick={handleShowNextHint}
+                            disabled={hintLevel >= maxHintLevel}
+                            className="py-3.5 px-4 rounded-xl bg-amber-100 hover:bg-amber-200 disabled:opacity-50 text-amber-900 border border-amber-300 font-bold text-sm inline-flex items-center justify-center gap-1.5 transition-colors"
+                          >
+                            <Lightbulb size={17} />
+                            <span>
+                              {hintLevel === 0
+                                ? 'Suggerisci'
+                                : hintLevel >= maxHintLevel
+                                ? `Suggerito (${maxHintLevel}/${maxHintLevel})`
+                                : `Suggerisci (${hintLevel}/${maxHintLevel})`}
+                            </span>
                           </button>
 
                           <button
