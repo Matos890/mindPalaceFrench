@@ -26,7 +26,9 @@ import {
   Play,
   Square,
   Pause,
-  Lightbulb
+  Lightbulb,
+  StickyNote,
+  AlertTriangle
 } from 'lucide-react';
 
 const STORAGE_KEY_SPEECH_VOCAB = 'atelier_fr_speech_vocab_v6';
@@ -321,6 +323,27 @@ export default function App() {
     [items]
   );
 
+  // Controllo duplicati in tempo reale (aggiunta nuova parola)
+  const duplicateMatch = useMemo(() => {
+    const key = stripAccentsSpeech(frenchInput);
+    if (!key) return null;
+    return (
+      numberedItems.find((it) => stripAccentsSpeech(it.french) === key) || null
+    );
+  }, [frenchInput, numberedItems]);
+
+  // Controllo duplicati in tempo reale (modifica parola esistente)
+  const editDuplicateMatch = useMemo(() => {
+    if (!editingId) return null;
+    const key = stripAccentsSpeech(editFrench);
+    if (!key) return null;
+    return (
+      numberedItems.find(
+        (it) => it.id !== editingId && stripAccentsSpeech(it.french) === key
+      ) || null
+    );
+  }, [editingId, editFrench, numberedItems]);
+
   // --- STATO TEST IN ORDINE ---
   const SpeechRecognitionCtor =
     typeof window !== 'undefined'
@@ -342,6 +365,7 @@ export default function App() {
   const [resultsLog, setResultsLog] = useState([]);
   const [speechError, setSpeechError] = useState('');
   const [hintLevel, setHintLevel] = useState(0); // 0, 1, 2, 3 lettere
+  const [showNoteHint, setShowNoteHint] = useState(false); // NUOVO: rivela nota
 
   const recognitionRef = useRef(null);
   const finalTranscriptRef = useRef('');
@@ -617,6 +641,7 @@ export default function App() {
     setResultsLog([]);
     setTurnState(null);
     setHintLevel(0);
+    setShowNoteHint(false);
     showToast(`Creato nuovo Mind Palace: "${cleanName}"`, 'success');
   };
 
@@ -633,6 +658,7 @@ export default function App() {
     setResultsLog([]);
     setTurnState(null);
     setHintLevel(0);
+    setShowNoteHint(false);
     setSearchQuery('');
   };
 
@@ -675,6 +701,7 @@ export default function App() {
     setResultsLog([]);
     setTurnState(null);
     setHintLevel(0);
+    setShowNoteHint(false);
     showToast(`Eliminato "${deletedName}".`, 'info');
   };
 
@@ -686,6 +713,19 @@ export default function App() {
 
     if (!fr || !it) {
       showToast('Inserisci sia la parola/concetto in francese sia il significato.', 'error');
+      return;
+    }
+
+    // BLOCCO ANTI-DUPLICATI
+    const frKey = stripAccentsSpeech(fr);
+    const existing = numberedItems.find(
+      (item) => stripAccentsSpeech(item.french) === frKey
+    );
+    if (existing) {
+      showToast(
+        `Impossibile inserire: "${fr}" è già presente nella lista come #${existing.number}!`,
+        'error'
+      );
       return;
     }
 
@@ -737,6 +777,19 @@ export default function App() {
       return;
     }
 
+    // BLOCCO ANTI-DUPLICATI IN MODIFICA
+    const frKey = stripAccentsSpeech(fr);
+    const existing = numberedItems.find(
+      (item) => item.id !== id && stripAccentsSpeech(item.french) === frKey
+    );
+    if (existing) {
+      showToast(
+        `Impossibile salvare: "${fr}" è già presente nella lista come #${existing.number}!`,
+        'error'
+      );
+      return;
+    }
+
     updateCurrentPalaceItems((prev) =>
       prev.map((row) =>
         row.id === id
@@ -769,6 +822,7 @@ export default function App() {
     setResultsLog([]);
     setTurnState(null);
     setHintLevel(0);
+    setShowNoteHint(false);
     showToast('Ordine della lista invertito (#1 ↔ ultimo)!', 'success');
   };
 
@@ -780,6 +834,7 @@ export default function App() {
     setResultsLog([]);
     setTurnState(null);
     setHintLevel(0);
+    setShowNoteHint(false);
     showToast('Lista del Mind Palace svuotata.', 'info');
   };
 
@@ -835,6 +890,7 @@ export default function App() {
           setResultsLog([]);
           setTurnState(null);
           setHintLevel(0);
+          setShowNoteHint(false);
           showToast(
             `Lista di "${currentPalace?.name}" sostituita con ${sanitized.length} parole!`,
             'success'
@@ -844,12 +900,14 @@ export default function App() {
 
         updateCurrentPalaceItems((prev) => {
           const existingKeys = new Set(
-            prev.map((x) => `${normalizeSpeech(x.french)}||${normalizeSpeech(x.meaning)}`)
+            prev.map((x) => stripAccentsSpeech(x.french))
           );
-          const uniqueNew = sanitized.filter(
-            (x) =>
-              !existingKeys.has(`${normalizeSpeech(x.french)}||${normalizeSpeech(x.meaning)}`)
-          );
+          const uniqueNew = sanitized.filter((x) => {
+            const key = stripAccentsSpeech(x.french);
+            if (!key || existingKeys.has(key)) return false;
+            existingKeys.add(key);
+            return true;
+          });
 
           showToast(
             uniqueNew.length > 0
@@ -944,6 +1002,7 @@ export default function App() {
       setResultsLog([]);
       setSpeechError('');
       setHintLevel(0);
+      setShowNoteHint(false);
       return;
     }
 
@@ -953,6 +1012,7 @@ export default function App() {
       setResultsLog([]);
       setTurnState(null);
       setHintLevel(0);
+      setShowNoteHint(false);
       return;
     }
 
@@ -968,6 +1028,7 @@ export default function App() {
     setResultsLog([]);
     setSpeechError('');
     setHintLevel(0);
+    setShowNoteHint(false);
   };
 
   useEffect(() => {
@@ -991,10 +1052,16 @@ export default function App() {
 
   const maxHintLevel = Math.min(3, String(currentItem?.french || '').trim().length);
   const currentHintText = getLetterHint(currentItem?.french, hintLevel);
+  const hasCurrentNote = Boolean(String(currentItem?.note || '').trim());
 
   const handleShowNextHint = () => {
     if (!currentItem || turnState?.status === 'resolved') return;
     setHintLevel((prev) => Math.min(prev + 1, maxHintLevel));
+  };
+
+  const handleToggleNoteHint = () => {
+    if (!currentItem || turnState?.status === 'resolved' || !hasCurrentNote) return;
+    setShowNoteHint(true);
   };
 
   const recordFinalResult = (passed, mode, spoken, failedAttempts, revealed = false) => {
@@ -1202,6 +1269,7 @@ export default function App() {
     setTypedAnswer('');
     setSpeechError('');
     setHintLevel(0);
+    setShowNoteHint(false);
     setCurrentIndex((prev) => prev + 1);
   };
 
@@ -1587,7 +1655,7 @@ export default function App() {
                       </div>
 
                       {!isResolved ? (
-                        <div className="pt-1 space-y-2.5">
+                        <div className="pt-1 space-y-2.5 flex flex-col items-center">
                           <p className="text-xs font-semibold opacity-75">
                             {isRetry
                               ? 'La parola resta nascosta: riprova ora oppure clicca "Rivela parola".'
@@ -1600,6 +1668,15 @@ export default function App() {
                               <span>Suggerimento ({hintLevel}/{maxHintLevel}):</span>
                               <span className="font-mono text-base tracking-widest">
                                 {currentHintText}
+                              </span>
+                            </div>
+                          )}
+
+                          {showNoteHint && hasCurrentNote && (
+                            <div className="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-sky-100 border border-sky-300 text-sky-950 text-xs sm:text-sm font-bold max-w-full">
+                              <StickyNote size={15} className="text-sky-600 shrink-0" />
+                              <span className="break-words whitespace-pre-wrap text-left">
+                                Nota: {currentItem.note}
                               </span>
                             </div>
                           )}
@@ -1689,12 +1766,12 @@ export default function App() {
                           </div>
                         </div>
 
-                        <div className="flex flex-wrap items-center gap-3">
+                        <div className="flex flex-wrap items-center gap-2.5">
                           {!isListening ? (
                             <button
                               type="button"
                               onClick={startListening}
-                              className="flex-1 py-3.5 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm flex items-center justify-center gap-2"
+                              className="flex-1 min-w-[180px] py-3.5 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm flex items-center justify-center gap-2"
                             >
                               <Mic size={18} />
                               <span>Parla al microfono</span>
@@ -1709,7 +1786,7 @@ export default function App() {
                                 stopListening();
                                 evaluateAnswer(captured, 'voice', alternativesRef.current);
                               }}
-                              className="flex-1 py-3.5 px-4 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-bold text-sm flex items-center justify-center gap-2"
+                              className="flex-1 min-w-[180px] py-3.5 px-4 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-bold text-sm flex items-center justify-center gap-2"
                             >
                               <MicOff size={18} />
                               <span>Ferma e verifica</span>
@@ -1720,7 +1797,7 @@ export default function App() {
                             type="button"
                             onClick={handleShowNextHint}
                             disabled={hintLevel >= maxHintLevel}
-                            className="py-3.5 px-4 rounded-xl bg-amber-100 hover:bg-amber-200 disabled:opacity-50 text-amber-900 border border-amber-300 font-bold text-sm inline-flex items-center gap-1.5 transition-colors"
+                            className="py-3.5 px-3.5 rounded-xl bg-amber-100 hover:bg-amber-200 disabled:opacity-50 text-amber-900 border border-amber-300 font-bold text-sm inline-flex items-center gap-1.5 transition-colors"
                           >
                             <Lightbulb size={16} />
                             <span>
@@ -1734,8 +1811,29 @@ export default function App() {
 
                           <button
                             type="button"
+                            onClick={handleToggleNoteHint}
+                            disabled={!hasCurrentNote || showNoteHint}
+                            title={
+                              !hasCurrentNote
+                                ? 'Nessuna nota salvata per questa parola'
+                                : 'Mostra la nota come indizio'
+                            }
+                            className="py-3.5 px-3.5 rounded-xl bg-sky-100 hover:bg-sky-200 disabled:opacity-50 text-sky-900 border border-sky-300 font-bold text-sm inline-flex items-center gap-1.5 transition-colors"
+                          >
+                            <StickyNote size={16} />
+                            <span>
+                              {!hasCurrentNote
+                                ? 'Nessuna nota'
+                                : showNoteHint
+                                ? 'Nota rivelata'
+                                : 'Rivela nota'}
+                            </span>
+                          </button>
+
+                          <button
+                            type="button"
                             onClick={handleRevealWord}
-                            className="py-3.5 px-4 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm inline-flex items-center gap-1.5"
+                            className="py-3.5 px-3.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm inline-flex items-center gap-1.5"
                           >
                             <Eye size={16} />
                             <span>Rivela parola</span>
@@ -1744,7 +1842,7 @@ export default function App() {
                       </div>
                     )}
 
-                    {/* STATO 2: TENTATIVO NON RIUSCITO -> "RIPROVA", "SUGGERISCI" E "RIVELA PAROLA" */}
+                    {/* STATO 2: TENTATIVO NON RIUSCITO -> "RIPROVA", "SUGGERISCI", "RIVELA NOTA" E "RIVELA PAROLA" */}
                     {isRetry && (
                       <div className="space-y-4">
                         <div className="p-4 rounded-xl border border-rose-300 bg-rose-50 text-rose-950 space-y-1.5">
@@ -1760,11 +1858,11 @@ export default function App() {
                           </p>
                         </div>
 
-                        <div className="flex flex-wrap items-center gap-3">
+                        <div className="flex flex-wrap items-center gap-2.5">
                           <button
                             type="button"
                             onClick={handleRetryAttempt}
-                            className="flex-1 py-3.5 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm flex items-center justify-center gap-2"
+                            className="flex-1 min-w-[140px] py-3.5 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm flex items-center justify-center gap-2"
                           >
                             <RefreshCw size={17} />
                             <span>Riprova</span>
@@ -1774,7 +1872,7 @@ export default function App() {
                             type="button"
                             onClick={handleShowNextHint}
                             disabled={hintLevel >= maxHintLevel}
-                            className="py-3.5 px-4 rounded-xl bg-amber-100 hover:bg-amber-200 disabled:opacity-50 text-amber-900 border border-amber-300 font-bold text-sm inline-flex items-center justify-center gap-1.5 transition-colors"
+                            className="py-3.5 px-3.5 rounded-xl bg-amber-100 hover:bg-amber-200 disabled:opacity-50 text-amber-900 border border-amber-300 font-bold text-sm inline-flex items-center justify-center gap-1.5 transition-colors"
                           >
                             <Lightbulb size={17} />
                             <span>
@@ -1788,8 +1886,29 @@ export default function App() {
 
                           <button
                             type="button"
+                            onClick={handleToggleNoteHint}
+                            disabled={!hasCurrentNote || showNoteHint}
+                            title={
+                              !hasCurrentNote
+                                ? 'Nessuna nota salvata per questa parola'
+                                : 'Mostra la nota come indizio'
+                            }
+                            className="py-3.5 px-3.5 rounded-xl bg-sky-100 hover:bg-sky-200 disabled:opacity-50 text-sky-900 border border-sky-300 font-bold text-sm inline-flex items-center justify-center gap-1.5 transition-colors"
+                          >
+                            <StickyNote size={17} />
+                            <span>
+                              {!hasCurrentNote
+                                ? 'Nessuna nota'
+                                : showNoteHint
+                                ? 'Nota rivelata'
+                                : 'Rivela nota'}
+                            </span>
+                          </button>
+
+                          <button
+                            type="button"
                             onClick={handleRevealWord}
-                            className="flex-1 py-3.5 px-4 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-bold text-sm flex items-center justify-center gap-2"
+                            className="flex-1 min-w-[140px] py-3.5 px-4 rounded-xl bg-rose-600 hover:bg-rose-700 text-white font-bold text-sm flex items-center justify-center gap-2"
                           >
                             <Eye size={17} />
                             <span>Rivela parola</span>
@@ -2232,8 +2351,22 @@ export default function App() {
                     value={frenchInput}
                     onChange={(e) => setFrenchInput(e.target.value)}
                     placeholder="Es. avoir beau, coup de foudre oppure una frase o concetto lungo..."
-                    className="w-full px-3.5 py-2.5 rounded-xl border border-slate-300 bg-slate-50/60 text-slate-900 text-sm font-medium focus:outline-none focus:bg-white focus:border-indigo-500"
+                    className={`w-full px-3.5 py-2.5 rounded-xl border text-slate-900 text-sm font-medium focus:outline-none focus:bg-white ${
+                      duplicateMatch
+                        ? 'border-rose-400 bg-rose-50/70 focus:border-rose-600'
+                        : 'border-slate-300 bg-slate-50/60 focus:border-indigo-500'
+                    }`}
                   />
+                  {duplicateMatch && (
+                    <div className="mt-2 p-2.5 rounded-xl bg-rose-50 border border-rose-300 text-rose-800 text-xs font-bold flex items-start gap-2">
+                      <AlertTriangle size={15} className="shrink-0 mt-0.5 text-rose-600" />
+                      <span>
+                        Questa parola è già presente nella lista al numero{' '}
+                        <strong>#{duplicateMatch.number}</strong> ({duplicateMatch.french} →{' '}
+                        {duplicateMatch.meaning}).
+                      </span>
+                    </div>
+                  )}
                 </div>
 
                 <div>
@@ -2294,10 +2427,15 @@ export default function App() {
 
                 <button
                   type="submit"
-                  className="w-full py-3 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm flex items-center justify-center gap-2 transition-colors"
+                  disabled={Boolean(duplicateMatch)}
+                  className="w-full py-3 px-4 rounded-xl bg-indigo-600 hover:bg-indigo-700 disabled:opacity-45 disabled:cursor-not-allowed text-white font-bold text-sm flex items-center justify-center gap-2 transition-colors"
                 >
                   <Plus size={18} />
-                  <span>Salva come parola #{items.length + 1}</span>
+                  <span>
+                    {duplicateMatch
+                      ? `Già presente (#${duplicateMatch.number})`
+                      : `Salva come parola #${items.length + 1}`}
+                  </span>
                 </button>
               </form>
             </section>
@@ -2410,7 +2548,8 @@ export default function App() {
                               <div className="flex items-center gap-1.5">
                                 <button
                                   type="submit"
-                                  className="px-2.5 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold inline-flex items-center gap-1"
+                                  disabled={Boolean(editDuplicateMatch)}
+                                  className="px-2.5 py-1 rounded-lg bg-emerald-600 hover:bg-emerald-700 disabled:opacity-45 disabled:cursor-not-allowed text-white text-xs font-bold inline-flex items-center gap-1"
                                 >
                                   <Check size={13} />
                                   <span>Salva</span>
@@ -2427,13 +2566,27 @@ export default function App() {
                             </div>
 
                             <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                              <AutoResizeTextarea
-                                minRows={2}
-                                value={editFrench}
-                                onChange={(e) => setEditFrench(e.target.value)}
-                                placeholder="Parola o concetto francese"
-                                className="w-full px-3 py-2 rounded-lg border border-slate-300 bg-white text-xs font-bold text-slate-900 focus:outline-none focus:border-indigo-500"
-                              />
+                              <div>
+                                <AutoResizeTextarea
+                                  minRows={2}
+                                  value={editFrench}
+                                  onChange={(e) => setEditFrench(e.target.value)}
+                                  placeholder="Parola o concetto francese"
+                                  className={`w-full px-3 py-2 rounded-lg border bg-white text-xs font-bold text-slate-900 focus:outline-none ${
+                                    editDuplicateMatch
+                                      ? 'border-rose-400 focus:border-rose-600'
+                                      : 'border-slate-300 focus:border-indigo-500'
+                                  }`}
+                                />
+                                {editDuplicateMatch && (
+                                  <p className="mt-1 text-[11px] font-bold text-rose-700 flex items-center gap-1">
+                                    <AlertTriangle size={12} />
+                                    <span>
+                                      Già presente come #{editDuplicateMatch.number}
+                                    </span>
+                                  </p>
+                                )}
+                              </div>
                               <AutoResizeTextarea
                                 minRows={2}
                                 value={editMeaning}
